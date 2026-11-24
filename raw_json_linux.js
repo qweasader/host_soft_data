@@ -281,6 +281,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 200150,
               "version": "3.71.1"
+            },
+            {
+              "signature": 200150,
+              "version": "3.72.0"
             }
           ],
           "labels": [],
@@ -1554,6 +1558,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 200096,
               "version": "159.0"
+            },
+            {
+              "signature": 200096,
+              "version": "160.0"
             }
           ],
           "labels": [],
@@ -1793,6 +1801,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 200098,
               "version": "3.2.6"
+            },
+            {
+              "signature": 200098,
+              "version": "3.2.8"
             }
           ],
           "labels": [],
@@ -1954,6 +1966,64 @@ SUPPORT_CHARTS = {
                       "notes": ""
                     },
                     "name": "GetInstallationDirectories"
+                  },
+                  "105": {
+                    "id": 105,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "include_services": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "components": {
+                            "_supported": true,
+                            "_optional": false,
+                            "path": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "version": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "description": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "services": {
+                            "_supported": false,
+                            "_optional": true,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "path": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "state": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "md5": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetComponents"
                   }
                 }
               }
@@ -4436,7 +4506,12 @@ SUPPORT_CHARTS = {
                     "id": 100,
                     "meta_data": {
                       "param_support": {
-                        "input": [],
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
                         "output": {
                           "version": {
                             "_supported": true,
@@ -4447,11 +4522,11 @@ SUPPORT_CHARTS = {
                             "_optional": false,
                             "name": {
                               "_supported": false,
-                              "_optional": true
+                              "_optional": false
                             },
                             "bitness": {
                               "_supported": false,
-                              "_optional": true
+                              "_optional": false
                             }
                           },
                           "language": {
@@ -4465,6 +4540,14 @@ SUPPORT_CHARTS = {
                               "_supported": true,
                               "_optional": false
                             }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
                           }
                         }
                       },
@@ -5647,7 +5730,12 @@ SUPPORT_CHARTS = {
                     "id": 100,
                     "meta_data": {
                       "param_support": {
-                        "input": [],
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
                         "output": {
                           "version": {
                             "_supported": true,
@@ -5658,11 +5746,11 @@ SUPPORT_CHARTS = {
                             "_optional": false,
                             "name": {
                               "_supported": false,
-                              "_optional": true
+                              "_optional": false
                             },
                             "bitness": {
                               "_supported": false,
-                              "_optional": true
+                              "_optional": false
                             }
                           },
                           "language": {
@@ -5676,6 +5764,14 @@ SUPPORT_CHARTS = {
                               "_supported": true,
                               "_optional": false
                             }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
                           }
                         }
                       },
@@ -9490,7 +9586,12 @@ SUPPORT_CHARTS = {
                     "id": 100,
                     "meta_data": {
                       "param_support": {
-                        "input": [],
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
                         "output": {
                           "version": {
                             "_supported": true,
@@ -9501,11 +9602,11 @@ SUPPORT_CHARTS = {
                             "_optional": false,
                             "name": {
                               "_supported": false,
-                              "_optional": true
+                              "_optional": false
                             },
                             "bitness": {
                               "_supported": false,
-                              "_optional": true
+                              "_optional": false
                             }
                           },
                           "language": {
@@ -9519,6 +9620,14 @@ SUPPORT_CHARTS = {
                               "_supported": true,
                               "_optional": false
                             }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
                           }
                         }
                       },
@@ -10639,6 +10748,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 200206,
               "version": "1.143.1"
+            },
+            {
+              "signature": 200206,
+              "version": "1.146.0"
+            },
+            {
+              "signature": 200206,
+              "version": "1.147.0"
             }
           ],
           "labels": [],
@@ -11310,6 +11427,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 200165,
               "version": "26.8.2"
+            },
+            {
+              "signature": 200165,
+              "version": "26.8.3.1"
+            },
+            {
+              "signature": 200165,
+              "version": "26.8.3"
             }
           ],
           "labels": [],
@@ -13937,6 +14062,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 200041,
               "version": "3.3.6"
+            },
+            {
+              "signature": 200041,
+              "version": "3.3.7"
             }
           ],
           "labels": [],
@@ -14720,6 +14849,9 @@ SUPPORT_CHARTS = {
                                 "update_rollup": false,
                                 "update": false,
                                 "upgrade": false,
+                                "driver": false,
+                                "driver_set": false,
+                                "hotfix": false,
                                 "unknown": false
                               }
                             },
@@ -14772,6 +14904,10 @@ SUPPORT_CHARTS = {
                               "_optional": true
                             },
                             "source": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "phased": {
                               "_supported": false,
                               "_optional": true
                             },
@@ -14859,6 +14995,14 @@ SUPPORT_CHARTS = {
                           "restart_action": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "auto_repair": {
+                            "_supported": false,
+                            "_optional": true,
+                            "_values": {
+                              "none": false,
+                              "auto": false
+                            }
                           }
                         },
                         "output": {
@@ -14886,7 +15030,8 @@ SUPPORT_CHARTS = {
                                 "download_failed": false,
                                 "cache_failed": false,
                                 "install_failed": false,
-                                "installed": false
+                                "installed": false,
+                                "canceled": false
                               }
                             },
                             "reboot_required": {
@@ -15023,7 +15168,13 @@ SUPPORT_CHARTS = {
                                 "critical_update": false,
                                 "update": false,
                                 "driver": false,
+                                "driver_set": false,
                                 "service_pack": false,
+                                "definition_update": false,
+                                "feature_pack": false,
+                                "hotfix": false,
+                                "tool": false,
+                                "upgrade": false,
                                 "unknown": false
                               }
                             },
@@ -15447,6 +15598,14 @@ SUPPORT_CHARTS = {
                           "restart_action": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "auto_repair": {
+                            "_supported": false,
+                            "_optional": true,
+                            "_values": {
+                              "none": false,
+                              "auto": false
+                            }
                           }
                         },
                         "output": {
@@ -15474,7 +15633,8 @@ SUPPORT_CHARTS = {
                                 "download_failed": false,
                                 "cache_failed": false,
                                 "install_failed": false,
-                                "installed": false
+                                "installed": false,
+                                "canceled": false
                               }
                             },
                             "reboot_required": {
@@ -15611,7 +15771,13 @@ SUPPORT_CHARTS = {
                                 "critical_update": false,
                                 "update": false,
                                 "driver": false,
+                                "driver_set": false,
                                 "service_pack": false,
+                                "definition_update": false,
+                                "feature_pack": false,
+                                "hotfix": false,
+                                "tool": false,
+                                "upgrade": false,
                                 "unknown": false
                               }
                             },
@@ -15862,6 +16028,9 @@ SUPPORT_CHARTS = {
                                 "update_rollup": false,
                                 "update": false,
                                 "upgrade": false,
+                                "driver": false,
+                                "driver_set": false,
+                                "hotfix": false,
                                 "unknown": false
                               }
                             },
@@ -15914,6 +16083,10 @@ SUPPORT_CHARTS = {
                               "_optional": true
                             },
                             "source": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "phased": {
                               "_supported": false,
                               "_optional": true
                             },
@@ -16131,7 +16304,8 @@ SUPPORT_CHARTS = {
                                 "moderate": false,
                                 "important": false,
                                 "critical": false,
-                                "unknown": false
+                                "unknown": false,
+                                "not_available": false
                               }
                             },
                             "category": {
@@ -16143,7 +16317,13 @@ SUPPORT_CHARTS = {
                                 "critical_update": false,
                                 "update": false,
                                 "driver": false,
+                                "driver_set": false,
                                 "service_pack": false,
+                                "definition_update": false,
+                                "feature_pack": false,
+                                "hotfix": false,
+                                "tool": false,
+                                "upgrade": false,
                                 "unknown": false
                               }
                             },
@@ -16156,6 +16336,18 @@ SUPPORT_CHARTS = {
                               "_optional": true
                             },
                             "type": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "group": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "version": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "source": {
                               "_supported": false,
                               "_optional": true
                             }
@@ -16273,7 +16465,16 @@ SUPPORT_CHARTS = {
                     "id": 1012,
                     "meta_data": {
                       "param_support": {
-                        "input": [],
+                        "input": {
+                          "retrieve_agent_info": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "assessment_queries": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
                         "output": {
                           "enabled": {
                             "_supported": true,
@@ -16281,16 +16482,23 @@ SUPPORT_CHARTS = {
                           },
                           "status": {
                             "_supported": false,
-                            "_optional": true,
-                            "_values": {
-                              "good": false,
-                              "poor": false,
-                              "unmonitored": false
-                            }
+                            "_optional": true
+                          },
+                          "startup_type": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "agent_id": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "assessment_results": {
+                            "_supported": false,
+                            "_optional": true
                           }
                         }
                       },
-                      "admin_required": false,
+                      "admin_required": true,
                       "notes": ""
                     },
                     "name": "GetAgentState"
@@ -16300,6 +16508,18 @@ SUPPORT_CHARTS = {
                     "meta_data": {
                       "param_support": {
                         "input": {
+                          "timeout": {
+                            "_supported": true,
+                            "_optional": true
+                          },
+                          "fetch_update_repository": {
+                            "_supported": true,
+                            "_optional": true
+                          },
+                          "mode": {
+                            "_supported": false,
+                            "_optional": true
+                          },
                           "username": {
                             "_supported": false,
                             "_optional": true
@@ -16308,7 +16528,11 @@ SUPPORT_CHARTS = {
                             "_supported": false,
                             "_optional": true
                           },
-                          "timeout": {
+                          "token": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "retry_internet_services": {
                             "_supported": false,
                             "_optional": true
                           }
@@ -16329,10 +16553,6 @@ SUPPORT_CHARTS = {
                               "_supported": true,
                               "_optional": false
                             },
-                            "vendor": {
-                              "_supported": false,
-                              "_optional": true
-                            },
                             "severity": {
                               "_supported": true,
                               "_optional": false,
@@ -16341,7 +16561,7 @@ SUPPORT_CHARTS = {
                                 "moderate": false,
                                 "important": false,
                                 "critical": false,
-                                "unknown": false
+                                "unknown": true
                               }
                             },
                             "category": {
@@ -16351,17 +16571,37 @@ SUPPORT_CHARTS = {
                                 "security_update": false,
                                 "update_rollup": false,
                                 "critical_update": false,
-                                "update": false,
+                                "update": true,
                                 "driver": false,
                                 "service_pack": false,
                                 "unknown": false
                               }
                             },
-                            "security_update_id": {
+                            "version": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "installed_version": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "vendor": {
                               "_supported": false,
                               "_optional": true
                             },
                             "kb_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "security_update_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "revision": {
                               "_supported": false,
                               "_optional": true
                             },
@@ -16373,7 +16613,7 @@ SUPPORT_CHARTS = {
                               "_supported": false,
                               "_optional": true
                             },
-                            "reboot_required": {
+                            "type": {
                               "_supported": false,
                               "_optional": true
                             }
@@ -16381,7 +16621,7 @@ SUPPORT_CHARTS = {
                         }
                       },
                       "admin_required": false,
-                      "notes": ""
+                      "notes": "fetch_update_repository requires elevation (-22 otherwise)"
                     },
                     "name": "GetMissingPatches"
                   },
@@ -21323,11 +21563,48 @@ SUPPORT_CHARTS = {
                     "id": 100,
                     "meta_data": {
                       "param_support": {
-                        "input": [],
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
                         "output": {
                           "version": {
                             "_supported": true,
                             "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
                           }
                         }
                       },
@@ -21411,10 +21688,6 @@ SUPPORT_CHARTS = {
             {
               "signature": 200071,
               "version": "7.2.5.6661"
-            },
-            {
-              "signature": 200071,
-              "version": "7.2.5"
             }
           ],
           "labels": [
@@ -21929,6 +22202,18 @@ SUPPORT_CHARTS = {
             {
               "signature": 200219,
               "version": "7.18.0.18"
+            },
+            {
+              "signature": 200219,
+              "version": "7.19.0.13"
+            },
+            {
+              "signature": 200219,
+              "version": "7.19.1.15"
+            },
+            {
+              "signature": 200219,
+              "version": "7.19.1"
             }
           ],
           "labels": [],
@@ -22786,6 +23071,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 200150,
               "version": "3.71.1"
+            },
+            {
+              "signature": 200150,
+              "version": "3.72.0"
             }
           ],
           "labels": [],
@@ -23384,10 +23673,6 @@ SUPPORT_CHARTS = {
             {
               "signature": 200071,
               "version": "7.2.5.6661"
-            },
-            {
-              "signature": 200071,
-              "version": "7.2.5"
             }
           ],
           "labels": [
@@ -25109,6 +25394,18 @@ SUPPORT_CHARTS = {
             {
               "signature": 200002,
               "version": "157.0.8103.38"
+            },
+            {
+              "signature": 200002,
+              "version": "157.0.8103.50"
+            },
+            {
+              "signature": 200002,
+              "version": "157.0.8103.78"
+            },
+            {
+              "signature": 200002,
+              "version": "158.0.8127.36"
             }
           ],
           "labels": [],
@@ -25658,6 +25955,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 200003,
               "version": "159.0.1"
+            },
+            {
+              "signature": 200003,
+              "version": "160.0.1"
             }
           ],
           "labels": [],
@@ -25836,25 +26137,11 @@ SUPPORT_CHARTS = {
                     "id": 104,
                     "meta_data": {
                       "param_support": {
-                        "input": {
-                          "instance_id": {
-                            "_supported": false,
-                            "_optional": true
-                          }
-                        },
-                        "output": {
-                          "main": {
-                            "_supported": true,
-                            "_optional": false
-                          },
-                          "directories": {
-                            "_supported": true,
-                            "_optional": false
-                          }
-                        }
+                        "main": true,
+                        "directories": true
                       },
                       "admin_required": false,
-                      "notes": ""
+                      "notes": "MDESDK-14632: added a fallback for Mozilla's official Linux tarball install (/opt/firefox), using an already-registered file_path fact (REF._id(36))."
                     },
                     "name": "GetInstallationDirectories"
                   },
@@ -26356,6 +26643,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 200146,
               "version": "153.6.0"
+            },
+            {
+              "signature": 200146,
+              "version": "153.7.0"
             }
           ],
           "labels": [],
@@ -26556,7 +26847,7 @@ SUPPORT_CHARTS = {
                         }
                       },
                       "admin_required": false,
-                      "notes": ""
+                      "notes": "Fix for MDESDK-14005: the /home/<user>/<anyname>/firefox fallback branch (which is what matches a tarball/manual install, e.g. /home/automation/Downloads/firefox) pushed the find-derived folder path straight into main/directories without the trailing path separator the method contract requires (\"Every path MUST end with the system file separator\"). The earlier hardcoded fileDirs candidates (/usr/bin/, /snap/bin/, ...) already carry their own trailing slash, so this only affected the home-directory fallback. Fixed by appending \"/\" to that one captured folder value before use. Verified via invoke_script against a live Firefox ESR 153.7.0 tarball install on ubuntu_24_04_x64 -- all three privilege modes unaffected (install-dir resolution does not depend on mode)."
                     },
                     "name": "GetInstallationDirectories"
                   },
@@ -26622,45 +26913,15 @@ SUPPORT_CHARTS = {
                     "id": 2000,
                     "meta_data": {
                       "param_support": {
-                        "input": {
-                          "default_language": {
-                            "_supported": false,
-                            "_optional": true
-                          }
-                        },
-                        "output": {
-                          "plugins": {
-                            "_supported": true,
-                            "_optional": false,
-                            "id": {
-                              "_supported": false,
-                              "_optional": true
-                            },
-                            "name": {
-                              "_supported": true,
-                              "_optional": false
-                            },
-                            "version": {
-                              "_supported": true,
-                              "_optional": false
-                            },
-                            "type": {
-                              "_supported": true,
-                              "_optional": false,
-                              "_values": {
-                                "extension": false,
-                                "toolbar": false
-                              }
-                            },
-                            "details": {
-                              "_supported": false,
-                              "_optional": true
-                            }
-                          }
-                        }
+                        "plugins": true,
+                        "plugins[].name": true,
+                        "plugins[].version": true,
+                        "plugins[].type": true,
+                        "plugins[].id": false,
+                        "plugins[].details": false
                       },
                       "admin_required": false,
-                      "notes": ""
+                      "notes": "Fix for MDESDK-14005: getAddOns() read addons.json as the installed-extension inventory, but addons.json is the add-on-store metadata cache (populated only after the store has fetched metadata for an id) -- on a profile whose metadata was never fetched it is an empty array even though real extensions/themes are installed, so only the GMP plugin entries (sourced separately from prefs.js) were ever returned. Added an additional source that reads extensions.json -> addons[] (the real inventory, same file the win/mac GetPlugins scripts already use as their primary source) with the same location filter (skip app-system-defaults, app-system-addons, and non-theme app-builtin), deduped against the addons.json pass by id so nothing is double-reported. The addons.json pass is untouched and still runs first. Verified live: went from 1 entry (GMP plugin only) to the full 11 (6 extensions + 4 themes + 1 GMP plugin), matching extensions.json ground truth exactly, on Firefox ESR 153.7.0 (ubuntu_24_04_x64)."
                     },
                     "name": "GetPlugins"
                   }
@@ -40567,6 +40828,18 @@ SUPPORT_CHARTS = {
             {
               "signature": 200002,
               "version": "157.0.8103.38"
+            },
+            {
+              "signature": 200002,
+              "version": "157.0.8103.50"
+            },
+            {
+              "signature": 200002,
+              "version": "157.0.8103.78"
+            },
+            {
+              "signature": 200002,
+              "version": "158.0.8127.36"
             }
           ],
           "labels": [],
@@ -41116,6 +41389,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 200003,
               "version": "159.0.1"
+            },
+            {
+              "signature": 200003,
+              "version": "160.0.1"
             }
           ],
           "labels": [],
@@ -41294,25 +41571,11 @@ SUPPORT_CHARTS = {
                     "id": 104,
                     "meta_data": {
                       "param_support": {
-                        "input": {
-                          "instance_id": {
-                            "_supported": false,
-                            "_optional": true
-                          }
-                        },
-                        "output": {
-                          "main": {
-                            "_supported": true,
-                            "_optional": false
-                          },
-                          "directories": {
-                            "_supported": true,
-                            "_optional": false
-                          }
-                        }
+                        "main": true,
+                        "directories": true
                       },
                       "admin_required": false,
-                      "notes": ""
+                      "notes": "MDESDK-14632: added a fallback for Mozilla's official Linux tarball install (/opt/firefox), using an already-registered file_path fact (REF._id(36))."
                     },
                     "name": "GetInstallationDirectories"
                   },
@@ -41781,6 +42044,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 200146,
               "version": "153.6.0"
+            },
+            {
+              "signature": 200146,
+              "version": "153.7.0"
             }
           ],
           "labels": [],
@@ -41981,7 +42248,7 @@ SUPPORT_CHARTS = {
                         }
                       },
                       "admin_required": false,
-                      "notes": ""
+                      "notes": "Fix for MDESDK-14005: the /home/<user>/<anyname>/firefox fallback branch (which is what matches a tarball/manual install, e.g. /home/automation/Downloads/firefox) pushed the find-derived folder path straight into main/directories without the trailing path separator the method contract requires (\"Every path MUST end with the system file separator\"). The earlier hardcoded fileDirs candidates (/usr/bin/, /snap/bin/, ...) already carry their own trailing slash, so this only affected the home-directory fallback. Fixed by appending \"/\" to that one captured folder value before use. Verified via invoke_script against a live Firefox ESR 153.7.0 tarball install on ubuntu_24_04_x64 -- all three privilege modes unaffected (install-dir resolution does not depend on mode)."
                     },
                     "name": "GetInstallationDirectories"
                   },
@@ -42047,45 +42314,15 @@ SUPPORT_CHARTS = {
                     "id": 2000,
                     "meta_data": {
                       "param_support": {
-                        "input": {
-                          "default_language": {
-                            "_supported": false,
-                            "_optional": true
-                          }
-                        },
-                        "output": {
-                          "plugins": {
-                            "_supported": true,
-                            "_optional": false,
-                            "id": {
-                              "_supported": false,
-                              "_optional": true
-                            },
-                            "name": {
-                              "_supported": true,
-                              "_optional": false
-                            },
-                            "version": {
-                              "_supported": true,
-                              "_optional": false
-                            },
-                            "type": {
-                              "_supported": true,
-                              "_optional": false,
-                              "_values": {
-                                "extension": false,
-                                "toolbar": false
-                              }
-                            },
-                            "details": {
-                              "_supported": false,
-                              "_optional": true
-                            }
-                          }
-                        }
+                        "plugins": true,
+                        "plugins[].name": true,
+                        "plugins[].version": true,
+                        "plugins[].type": true,
+                        "plugins[].id": false,
+                        "plugins[].details": false
                       },
                       "admin_required": false,
-                      "notes": ""
+                      "notes": "Fix for MDESDK-14005: getAddOns() read addons.json as the installed-extension inventory, but addons.json is the add-on-store metadata cache (populated only after the store has fetched metadata for an id) -- on a profile whose metadata was never fetched it is an empty array even though real extensions/themes are installed, so only the GMP plugin entries (sourced separately from prefs.js) were ever returned. Added an additional source that reads extensions.json -> addons[] (the real inventory, same file the win/mac GetPlugins scripts already use as their primary source) with the same location filter (skip app-system-defaults, app-system-addons, and non-theme app-builtin), deduped against the addons.json pass by id so nothing is double-reported. The addons.json pass is untouched and still runs first. Verified live: went from 1 entry (GMP plugin only) to the full 11 (6 extensions + 4 themes + 1 GMP plugin), matching extensions.json ground truth exactly, on Firefox ESR 153.7.0 (ubuntu_24_04_x64)."
                     },
                     "name": "GetPlugins"
                   }
@@ -45907,7 +46144,12 @@ SUPPORT_CHARTS = {
                     "id": 100,
                     "meta_data": {
                       "param_support": {
-                        "input": [],
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
                         "output": {
                           "version": {
                             "_supported": true,
@@ -45918,11 +46160,11 @@ SUPPORT_CHARTS = {
                             "_optional": false,
                             "name": {
                               "_supported": false,
-                              "_optional": true
+                              "_optional": false
                             },
                             "bitness": {
                               "_supported": false,
-                              "_optional": true
+                              "_optional": false
                             }
                           },
                           "language": {
@@ -45936,6 +46178,14 @@ SUPPORT_CHARTS = {
                               "_supported": true,
                               "_optional": false
                             }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
                           }
                         }
                       },
@@ -46208,6 +46458,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 200210,
               "version": "8.34.0"
+            },
+            {
+              "signature": 200210,
+              "version": "8.35.0"
+            },
+            {
+              "signature": 200210,
+              "version": "8.36.0"
             }
           ],
           "labels": [],
@@ -46681,6 +46939,6 @@ SUPPORT_CHARTS = {
       "name": "CLOUD_STORAGE"
     }
   },
-  "timestamp": "1794223765",
+  "timestamp": "1795425448",
   "support_chart_type": "CATEGORY"
 }
