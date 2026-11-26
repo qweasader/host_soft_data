@@ -1404,6 +1404,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100015,
               "version": "159.0"
+            },
+            {
+              "signature": 100015,
+              "version": "160.0"
             }
           ],
           "labels": [],
@@ -3973,6 +3977,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100318,
               "version": "26.8.2.2"
+            },
+            {
+              "signature": 100318,
+              "version": "26.8.3.1"
             }
           ],
           "labels": [
@@ -10021,6 +10029,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 100450,
               "version": "1.3.8.620"
+            },
+            {
+              "signature": 100450,
+              "version": "1.3.9.2055"
+            },
+            {
+              "signature": 100450,
+              "version": "1.3.10.2586"
             }
           ],
           "labels": [],
@@ -11328,6 +11344,18 @@ SUPPORT_CHARTS = {
             {
               "signature": 100483,
               "version": "1.145.2"
+            },
+            {
+              "signature": 100483,
+              "version": "1.145.3"
+            },
+            {
+              "signature": 100483,
+              "version": "1.146.0"
+            },
+            {
+              "signature": 100483,
+              "version": "1.147.0"
             }
           ],
           "labels": [],
@@ -25251,6 +25279,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 100363,
               "version": "7.4.7.1928"
+            },
+            {
+              "signature": 100363,
+              "version": "8.0.0.0078"
+            },
+            {
+              "signature": 100363,
+              "version": "8.0.1"
             }
           ],
           "labels": [],
@@ -25293,11 +25329,30 @@ SUPPORT_CHARTS = {
                     "id": 1000,
                     "meta_data": {
                       "param_support": {
-                        "input": [],
+                        "input": {
+                          "skip_connection_check": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
                         "output": {
                           "enabled": {
                             "_supported": true,
                             "_optional": false
+                          },
+                          "state": {
+                            "_supported": false,
+                            "_optional": true,
+                            "_values": {
+                              "enabled": false,
+                              "disabled": false,
+                              "initializing": false,
+                              "unknown": false
+                            }
+                          },
+                          "has_internet_connectivity": {
+                            "_supported": false,
+                            "_optional": true
                           },
                           "details": {
                             "_supported": true,
@@ -25321,6 +25376,22 @@ SUPPORT_CHARTS = {
                                 "_supported": false,
                                 "_optional": true
                               }
+                            }
+                          },
+                          "managed_by_3rd_party_products": {
+                            "_supported": false,
+                            "_optional": true,
+                            "product_name": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "remediation_path": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "signature": {
+                              "_supported": false,
+                              "_optional": true
                             }
                           }
                         }
@@ -28036,6 +28107,20 @@ SUPPORT_CHARTS = {
                             "_supported": true,
                             "_optional": false
                           },
+                          "state": {
+                            "_supported": false,
+                            "_optional": true,
+                            "_values": {
+                              "enabled": false,
+                              "disabled": false,
+                              "initializing": false,
+                              "unknown": false
+                            }
+                          },
+                          "has_internet_connectivity": {
+                            "_supported": false,
+                            "_optional": true
+                          },
                           "details": {
                             "_supported": true,
                             "_optional": false,
@@ -28058,6 +28143,22 @@ SUPPORT_CHARTS = {
                                 "_supported": false,
                                 "_optional": true
                               }
+                            }
+                          },
+                          "managed_by_3rd_party_products": {
+                            "_supported": false,
+                            "_optional": true,
+                            "product_name": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "remediation_path": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "signature": {
+                              "_supported": false,
+                              "_optional": true
                             }
                           }
                         }
@@ -31213,6 +31314,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100449,
               "version": "7.19.0"
+            },
+            {
+              "signature": 100449,
+              "version": "7.19.1"
             }
           ],
           "labels": [],
@@ -35200,6 +35305,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100405,
               "version": "46.10.0.36042"
+            },
+            {
+              "signature": 100405,
+              "version": "46.11.0.36194"
             }
           ],
           "labels": [],
@@ -36979,6 +37088,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 100148,
               "version": "278.4.3944"
+            },
+            {
+              "signature": 100148,
+              "version": "279.4.5723"
+            },
+            {
+              "signature": 100148,
+              "version": "280.4.5053"
             }
           ],
           "labels": [],
@@ -38249,6 +38366,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 100159,
               "version": "26.195.1006.0007"
+            },
+            {
+              "signature": 100159,
+              "version": "26.198.1011.0006"
+            },
+            {
+              "signature": 100159,
+              "version": "26.204.1019.0009"
             }
           ],
           "labels": [],
@@ -46778,6 +46903,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100269,
               "version": "8.26.10.200054"
+            },
+            {
+              "signature": 100269,
+              "version": "8.26.11.200058"
             }
           ],
           "labels": [],
@@ -48864,6 +48993,22 @@ SUPPORT_CHARTS = {
             {
               "signature": 100004,
               "version": "157.0.8103.39"
+            },
+            {
+              "signature": 100004,
+              "version": "157.0.8103.51"
+            },
+            {
+              "signature": 100004,
+              "version": "157.0.8103.79"
+            },
+            {
+              "signature": 100004,
+              "version": "158.0.8127.37"
+            },
+            {
+              "signature": 100004,
+              "version": "158.0.8127.89"
             }
           ],
           "labels": [],
@@ -50640,6 +50785,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 100292,
               "version": "159.0.1"
+            },
+            {
+              "signature": 100292,
+              "version": "160.0"
+            },
+            {
+              "signature": 100292,
+              "version": "160.0.1"
             }
           ],
           "labels": [],
@@ -56533,6 +56686,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100269,
               "version": "8.26.10.200054"
+            },
+            {
+              "signature": 100269,
+              "version": "8.26.11.200058"
             }
           ],
           "labels": [],
@@ -59722,6 +59879,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 100363,
               "version": "7.4.7.1928"
+            },
+            {
+              "signature": 100363,
+              "version": "8.0.0.0078"
+            },
+            {
+              "signature": 100363,
+              "version": "8.0.1"
             }
           ],
           "labels": [],
@@ -59764,11 +59929,30 @@ SUPPORT_CHARTS = {
                     "id": 1000,
                     "meta_data": {
                       "param_support": {
-                        "input": [],
+                        "input": {
+                          "skip_connection_check": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
                         "output": {
                           "enabled": {
                             "_supported": true,
                             "_optional": false
+                          },
+                          "state": {
+                            "_supported": false,
+                            "_optional": true,
+                            "_values": {
+                              "enabled": false,
+                              "disabled": false,
+                              "initializing": false,
+                              "unknown": false
+                            }
+                          },
+                          "has_internet_connectivity": {
+                            "_supported": false,
+                            "_optional": true
                           },
                           "details": {
                             "_supported": true,
@@ -59792,6 +59976,22 @@ SUPPORT_CHARTS = {
                                 "_supported": false,
                                 "_optional": true
                               }
+                            }
+                          },
+                          "managed_by_3rd_party_products": {
+                            "_supported": false,
+                            "_optional": true,
+                            "product_name": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "remediation_path": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "signature": {
+                              "_supported": false,
+                              "_optional": true
                             }
                           }
                         }
@@ -62168,6 +62368,22 @@ SUPPORT_CHARTS = {
             {
               "signature": 100474,
               "version": "157.0.4341.42"
+            },
+            {
+              "signature": 100474,
+              "version": "157.0.4341.46"
+            },
+            {
+              "signature": 100474,
+              "version": "157.0.4341.57"
+            },
+            {
+              "signature": 100474,
+              "version": "157.0.4341.60"
+            },
+            {
+              "signature": 100474,
+              "version": "158.0.4370.33"
             }
           ],
           "labels": [],
@@ -79275,6 +79491,11 @@ SUPPORT_CHARTS = {
               "certification": "platinum",
               "signature": 100269,
               "version": "8.26.10.200054"
+            },
+            {
+              "certification": "platinum",
+              "signature": 100269,
+              "version": "8.26.11.200058"
             }
           ],
           "labels": [],
@@ -89936,6 +90157,14 @@ SUPPORT_CHARTS = {
               "certification": "gold",
               "signature": 100363,
               "version": "7.4.7.1928"
+            },
+            {
+              "signature": 100363,
+              "version": "8.0.0.0078"
+            },
+            {
+              "signature": 100363,
+              "version": "8.0.1"
             }
           ],
           "labels": [],
@@ -89978,11 +90207,30 @@ SUPPORT_CHARTS = {
                     "id": 1000,
                     "meta_data": {
                       "param_support": {
-                        "input": [],
+                        "input": {
+                          "skip_connection_check": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
                         "output": {
                           "enabled": {
                             "_supported": true,
                             "_optional": false
+                          },
+                          "state": {
+                            "_supported": false,
+                            "_optional": true,
+                            "_values": {
+                              "enabled": false,
+                              "disabled": false,
+                              "initializing": false,
+                              "unknown": false
+                            }
+                          },
+                          "has_internet_connectivity": {
+                            "_supported": false,
+                            "_optional": true
                           },
                           "details": {
                             "_supported": true,
@@ -90006,6 +90254,22 @@ SUPPORT_CHARTS = {
                                 "_supported": false,
                                 "_optional": true
                               }
+                            }
+                          },
+                          "managed_by_3rd_party_products": {
+                            "_supported": false,
+                            "_optional": true,
+                            "product_name": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "remediation_path": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "signature": {
+                              "_supported": false,
+                              "_optional": true
                             }
                           }
                         }
@@ -91052,6 +91316,20 @@ SUPPORT_CHARTS = {
                             "_supported": true,
                             "_optional": false
                           },
+                          "state": {
+                            "_supported": false,
+                            "_optional": true,
+                            "_values": {
+                              "enabled": false,
+                              "disabled": false,
+                              "initializing": false,
+                              "unknown": false
+                            }
+                          },
+                          "has_internet_connectivity": {
+                            "_supported": false,
+                            "_optional": true
+                          },
                           "details": {
                             "_supported": true,
                             "_optional": false,
@@ -91074,6 +91352,22 @@ SUPPORT_CHARTS = {
                                 "_supported": false,
                                 "_optional": true
                               }
+                            }
+                          },
+                          "managed_by_3rd_party_products": {
+                            "_supported": false,
+                            "_optional": true,
+                            "product_name": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "remediation_path": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "signature": {
+                              "_supported": false,
+                              "_optional": true
                             }
                           }
                         }
@@ -97014,6 +97308,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 100428,
               "version": "5371"
+            },
+            {
+              "signature": 100428,
+              "version": "5372"
+            },
+            {
+              "signature": 100428,
+              "version": "5377"
             }
           ],
           "labels": [],
@@ -107166,6 +107468,22 @@ SUPPORT_CHARTS = {
             {
               "signature": 100004,
               "version": "157.0.8103.39"
+            },
+            {
+              "signature": 100004,
+              "version": "157.0.8103.51"
+            },
+            {
+              "signature": 100004,
+              "version": "157.0.8103.79"
+            },
+            {
+              "signature": 100004,
+              "version": "158.0.8127.37"
+            },
+            {
+              "signature": 100004,
+              "version": "158.0.8127.89"
             }
           ],
           "labels": [],
@@ -108993,6 +109311,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 100292,
               "version": "159.0.1"
+            },
+            {
+              "signature": 100292,
+              "version": "160.0"
+            },
+            {
+              "signature": 100292,
+              "version": "160.0.1"
             }
           ],
           "labels": [],
@@ -110451,6 +110777,22 @@ SUPPORT_CHARTS = {
             {
               "signature": 100474,
               "version": "157.0.4341.42"
+            },
+            {
+              "signature": 100474,
+              "version": "157.0.4341.46"
+            },
+            {
+              "signature": 100474,
+              "version": "157.0.4341.57"
+            },
+            {
+              "signature": 100474,
+              "version": "157.0.4341.60"
+            },
+            {
+              "signature": 100474,
+              "version": "158.0.4370.33"
             }
           ],
           "labels": [],
@@ -121387,6 +121729,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 100363,
               "version": "7.4.7.1928"
+            },
+            {
+              "signature": 100363,
+              "version": "8.0.0.0078"
+            },
+            {
+              "signature": 100363,
+              "version": "8.0.1"
             }
           ],
           "labels": [],
@@ -121429,11 +121779,30 @@ SUPPORT_CHARTS = {
                     "id": 1000,
                     "meta_data": {
                       "param_support": {
-                        "input": [],
+                        "input": {
+                          "skip_connection_check": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
                         "output": {
                           "enabled": {
                             "_supported": true,
                             "_optional": false
+                          },
+                          "state": {
+                            "_supported": false,
+                            "_optional": true,
+                            "_values": {
+                              "enabled": false,
+                              "disabled": false,
+                              "initializing": false,
+                              "unknown": false
+                            }
+                          },
+                          "has_internet_connectivity": {
+                            "_supported": false,
+                            "_optional": true
                           },
                           "details": {
                             "_supported": true,
@@ -121457,6 +121826,22 @@ SUPPORT_CHARTS = {
                                 "_supported": false,
                                 "_optional": true
                               }
+                            }
+                          },
+                          "managed_by_3rd_party_products": {
+                            "_supported": false,
+                            "_optional": true,
+                            "product_name": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "remediation_path": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "signature": {
+                              "_supported": false,
+                              "_optional": true
                             }
                           }
                         }
@@ -127603,6 +127988,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100405,
               "version": "46.10.0.36042"
+            },
+            {
+              "signature": 100405,
+              "version": "46.11.0.36194"
             }
           ],
           "labels": [],
@@ -129518,6 +129907,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 100148,
               "version": "278.4.3944"
+            },
+            {
+              "signature": 100148,
+              "version": "279.4.5723"
+            },
+            {
+              "signature": 100148,
+              "version": "280.4.5053"
             }
           ],
           "labels": [],
@@ -131188,6 +131585,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 100159,
               "version": "26.195.1006.0007"
+            },
+            {
+              "signature": 100159,
+              "version": "26.198.1011.0006"
+            },
+            {
+              "signature": 100159,
+              "version": "26.204.1019.0009"
             }
           ],
           "labels": [],
@@ -132208,6 +132613,6 @@ SUPPORT_CHARTS = {
       "name": "CLOUD_STORAGE"
     }
   },
-  "timestamp": "1794223777",
+  "timestamp": "1795502224",
   "support_chart_type": "CATEGORY"
 }

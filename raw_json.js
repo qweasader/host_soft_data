@@ -632,6 +632,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 184,
               "version": "3.71.1"
+            },
+            {
+              "signature": 184,
+              "version": "3.72.0"
+            },
+            {
+              "signature": 184,
+              "version": "3.72.1"
             }
           ],
           "labels": [],
@@ -3767,7 +3775,12 @@ SUPPORT_CHARTS = {
         },
         "3832": {
           "id": 3832,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4284,
+              "version": "3.66.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Alist",
@@ -3796,7 +3809,12 @@ SUPPORT_CHARTS = {
         },
         "3837": {
           "id": 3837,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4289,
+              "version": "8.8.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "抖音",
@@ -3825,7 +3843,12 @@ SUPPORT_CHARTS = {
         },
         "3859": {
           "id": 3859,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4311,
+              "version": "3.66.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "alist-desktop",
@@ -3905,7 +3928,12 @@ SUPPORT_CHARTS = {
         },
         "4075": {
           "id": 4075,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4533,
+              "version": "2.7.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "qbPortWeaver",
@@ -3938,7 +3966,12 @@ SUPPORT_CHARTS = {
         },
         "4123": {
           "id": 4123,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4581,
+              "version": "2.3.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "VidBee",
@@ -3967,7 +4000,12 @@ SUPPORT_CHARTS = {
         },
         "4157": {
           "id": 4157,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4615,
+              "version": "3.0.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "PicGo",
@@ -4000,7 +4038,12 @@ SUPPORT_CHARTS = {
         },
         "4202": {
           "id": 4202,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4660,
+              "version": "0.33.6"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "XerahS",
@@ -4029,7 +4072,12 @@ SUPPORT_CHARTS = {
         },
         "4395": {
           "id": 4395,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4854,
+              "version": "2.7.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "SFTPGo",
@@ -4062,7 +4110,12 @@ SUPPORT_CHARTS = {
         },
         "4413": {
           "id": 4413,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4872,
+              "version": "4.1.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Rayburst",
@@ -4091,7 +4144,12 @@ SUPPORT_CHARTS = {
         },
         "4429": {
           "id": 4429,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4890,
+              "version": "4.5.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Ghost Downloader",
@@ -4120,7 +4178,12 @@ SUPPORT_CHARTS = {
         },
         "4472": {
           "id": 4472,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4933,
+              "version": "2.7.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Prowlarr",
@@ -4153,7 +4216,12 @@ SUPPORT_CHARTS = {
         },
         "4478": {
           "id": 4478,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4939,
+              "version": "2.7.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "OnionShare",
@@ -4229,7 +4297,12 @@ SUPPORT_CHARTS = {
         },
         "4557": {
           "id": 4557,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5018,
+              "version": "2.0.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Syncthing",
@@ -4262,7 +4335,12 @@ SUPPORT_CHARTS = {
         },
         "4590": {
           "id": 4590,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5051,
+              "version": "5.1.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "SABnzbd",
@@ -4574,6 +4652,40 @@ SUPPORT_CHARTS = {
             }
           }
         },
+        "5087": {
+          "id": 5087,
+          "tested_points": [
+            {
+              "signature": 5568,
+              "version": "3.1.7"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "闪电藤",
+          "signatures": {
+            "5568": {
+              "signature": 5568,
+              "product": {
+                "id": 5087,
+                "name": "闪电藤"
+              },
+              "vendor": {
+                "id": 3094,
+                "name": "cmlanche"
+              },
+              "categories": {
+                "1": {
+                  "id": 1,
+                  "name": "PUBLIC_FILE_SHARING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "闪电藤",
+              "methods": {}
+            }
+          }
+        },
         "51": {
           "id": 51,
           "tested_points": [
@@ -4667,6 +4779,40 @@ SUPPORT_CHARTS = {
                   }
                 }
               }
+            }
+          }
+        },
+        "5264": {
+          "id": 5264,
+          "tested_points": [
+            {
+              "signature": 5743,
+              "version": "21.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "ShareNot",
+          "signatures": {
+            "5743": {
+              "signature": 5743,
+              "product": {
+                "id": 5264,
+                "name": "ShareNot"
+              },
+              "vendor": {
+                "id": 2298,
+                "name": "ShareX Team"
+              },
+              "categories": {
+                "1": {
+                  "id": 1,
+                  "name": "PUBLIC_FILE_SHARING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "ShareNot",
+              "methods": {}
             }
           }
         },
@@ -47716,6 +47862,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 204,
               "version": "1.3.8.620"
+            },
+            {
+              "signature": 204,
+              "version": "1.3.9.2055"
+            },
+            {
+              "signature": 204,
+              "version": "1.3.10.2586"
             }
           ],
           "labels": [],
@@ -80815,6 +80969,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 3029,
               "version": "16.0.20527.20150"
+            },
+            {
+              "signature": 3029,
+              "version": "16.0.20527.20196"
+            },
+            {
+              "signature": 3029,
+              "version": "16.0.20625.20108"
             }
           ],
           "labels": [],
@@ -81605,6 +81767,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 3033,
               "version": "26.003.22075"
+            },
+            {
+              "signature": 3033,
+              "version": "26.003.22110"
             }
           ],
           "labels": [],
@@ -82113,6 +82279,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 3241,
               "version": "8.9.9"
+            },
+            {
+              "signature": 3241,
+              "version": "8.9.9.1"
             },
             {
               "signature": 4126,
@@ -93818,6 +93988,18 @@ SUPPORT_CHARTS = {
               "version": "1.145.2"
             },
             {
+              "signature": 3202,
+              "version": "1.145.3"
+            },
+            {
+              "signature": 3202,
+              "version": "1.146.0"
+            },
+            {
+              "signature": 3202,
+              "version": "1.147.0"
+            },
+            {
               "signature": 3217,
               "version": "1.31.1"
             },
@@ -94038,6 +94220,14 @@ SUPPORT_CHARTS = {
               "version": "1.145.2"
             },
             {
+              "signature": 3217,
+              "version": "1.146.0"
+            },
+            {
+              "signature": 3217,
+              "version": "1.147.0"
+            },
+            {
               "signature": 3218,
               "version": "1.46.0-insider"
             },
@@ -94240,6 +94430,18 @@ SUPPORT_CHARTS = {
               "version": "1.145.2"
             },
             {
+              "signature": 3800,
+              "version": "1.145.3"
+            },
+            {
+              "signature": 3800,
+              "version": "1.146.0"
+            },
+            {
+              "signature": 3800,
+              "version": "1.147.0"
+            },
+            {
               "signature": 3801,
               "version": "1.88.1"
             },
@@ -94426,6 +94628,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 3801,
               "version": "1.145.2"
+            },
+            {
+              "signature": 3801,
+              "version": "1.146.0"
+            },
+            {
+              "signature": 3801,
+              "version": "1.147.0"
             }
           ],
           "labels": [],
@@ -98987,6 +99197,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 3676,
               "version": "16.0.20430.20182"
+            },
+            {
+              "signature": 3676,
+              "version": "16.0.20527.20196"
             },
             {
               "signature": 3894,
@@ -160250,6 +160464,62 @@ SUPPORT_CHARTS = {
                     "code": -11,
                     "name": "TerminateProcesses"
                   }
+                },
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
                 }
               }
             }
@@ -177846,7 +178116,12 @@ SUPPORT_CHARTS = {
         },
         "3786": {
           "id": 3786,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4236,
+              "version": "157.0.8103.38"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "ChromeDriver",
@@ -178081,7 +178356,12 @@ SUPPORT_CHARTS = {
         },
         "3805": {
           "id": 3805,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4257,
+              "version": "1.3.187"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Jira Ticket CLI",
@@ -178110,7 +178390,12 @@ SUPPORT_CHARTS = {
         },
         "3806": {
           "id": 3806,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4258,
+              "version": "2.151.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Mendeley Reference Manager",
@@ -178139,7 +178424,12 @@ SUPPORT_CHARTS = {
         },
         "3807": {
           "id": 3807,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4259,
+              "version": "2.6.6"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Biome",
@@ -178168,7 +178458,12 @@ SUPPORT_CHARTS = {
         },
         "3808": {
           "id": 3808,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4260,
+              "version": "2.131.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "JFrog CLI",
@@ -178197,7 +178492,12 @@ SUPPORT_CHARTS = {
         },
         "3809": {
           "id": 3809,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4261,
+              "version": "0.66.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "lazygit",
@@ -178260,7 +178560,12 @@ SUPPORT_CHARTS = {
         },
         "3810": {
           "id": 3810,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4262,
+              "version": "2.9.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Heynote",
@@ -178289,7 +178594,12 @@ SUPPORT_CHARTS = {
         },
         "3812": {
           "id": 3812,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4264,
+              "version": "7.2.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "ivySCI",
@@ -178318,7 +178628,12 @@ SUPPORT_CHARTS = {
         },
         "3813": {
           "id": 3813,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4265,
+              "version": "3.15.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "mp3rgui",
@@ -178347,7 +178662,12 @@ SUPPORT_CHARTS = {
         },
         "3814": {
           "id": 3814,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4266,
+              "version": "1.34.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Kraken Desktop",
@@ -178376,7 +178696,12 @@ SUPPORT_CHARTS = {
         },
         "3815": {
           "id": 3815,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4267,
+              "version": "0.23.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "rv",
@@ -178405,7 +178730,12 @@ SUPPORT_CHARTS = {
         },
         "3817": {
           "id": 3817,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4269,
+              "version": "1.31.8"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "nginx",
@@ -178434,7 +178764,12 @@ SUPPORT_CHARTS = {
         },
         "3818": {
           "id": 3818,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4270,
+              "version": "2.6.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "AusweisApp",
@@ -178463,7 +178798,12 @@ SUPPORT_CHARTS = {
         },
         "3823": {
           "id": 3823,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4275,
+              "version": "3.4.0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Vovsoft VCF Editor",
@@ -178492,7 +178832,12 @@ SUPPORT_CHARTS = {
         },
         "3825": {
           "id": 3825,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4277,
+              "version": "1.0.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "miPDFconvert",
@@ -178521,7 +178866,12 @@ SUPPORT_CHARTS = {
         },
         "3826": {
           "id": 3826,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4278,
+              "version": "3.274.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Pulumi",
@@ -178550,7 +178900,12 @@ SUPPORT_CHARTS = {
         },
         "3827": {
           "id": 3827,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4279,
+              "version": "3.1.743"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "ipsw",
@@ -178579,7 +178934,12 @@ SUPPORT_CHARTS = {
         },
         "3828": {
           "id": 3828,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4280,
+              "version": "3.1.743"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "ipswd",
@@ -178608,7 +178968,12 @@ SUPPORT_CHARTS = {
         },
         "3830": {
           "id": 3830,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4282,
+              "version": "1.53.2.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "MongoDB Compass Readonly",
@@ -178637,7 +179002,12 @@ SUPPORT_CHARTS = {
         },
         "3835": {
           "id": 3835,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4287,
+              "version": "9.013"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "3DF Zephyr Free",
@@ -178666,7 +179036,12 @@ SUPPORT_CHARTS = {
         },
         "3836": {
           "id": 3836,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4288,
+              "version": "1.0.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Writ",
@@ -178695,7 +179070,12 @@ SUPPORT_CHARTS = {
         },
         "3840": {
           "id": 3840,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4292,
+              "version": "2.4.0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Vovsoft Batch Image Converter",
@@ -178724,7 +179104,12 @@ SUPPORT_CHARTS = {
         },
         "3842": {
           "id": 3842,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4294,
+              "version": "2.47.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Arelle",
@@ -178753,7 +179138,12 @@ SUPPORT_CHARTS = {
         },
         "3846": {
           "id": 3846,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4298,
+              "version": "11.5.0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "RootsMagic 11",
@@ -178782,7 +179172,12 @@ SUPPORT_CHARTS = {
         },
         "3847": {
           "id": 3847,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4299,
+              "version": "1.1.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "WhatSprintIsItWallpaper",
@@ -178811,7 +179206,12 @@ SUPPORT_CHARTS = {
         },
         "3848": {
           "id": 3848,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4300,
+              "version": "0.6.6"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "FluxDown",
@@ -178840,7 +179240,12 @@ SUPPORT_CHARTS = {
         },
         "3849": {
           "id": 3849,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4301,
+              "version": "2.6.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "IOBend",
@@ -178903,7 +179308,12 @@ SUPPORT_CHARTS = {
         },
         "3852": {
           "id": 3852,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4304,
+              "version": "1.84.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "oxlint",
@@ -178932,7 +179342,12 @@ SUPPORT_CHARTS = {
         },
         "3853": {
           "id": 3853,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4305,
+              "version": "0.54.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "ocm-cli",
@@ -178961,7 +179376,12 @@ SUPPORT_CHARTS = {
         },
         "3855": {
           "id": 3855,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4307,
+              "version": "5.0.65.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "dnGREP",
@@ -179024,7 +179444,12 @@ SUPPORT_CHARTS = {
         },
         "3858": {
           "id": 3858,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4310,
+              "version": "0.69.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "oxfmt",
@@ -179089,7 +179514,12 @@ SUPPORT_CHARTS = {
         },
         "3860": {
           "id": 3860,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4312,
+              "version": "2026.1.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "JetBrains MPS",
@@ -179118,7 +179548,12 @@ SUPPORT_CHARTS = {
         },
         "3861": {
           "id": 3861,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4313,
+              "version": "2.56.0.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "MinGit",
@@ -179147,7 +179582,12 @@ SUPPORT_CHARTS = {
         },
         "3862": {
           "id": 3862,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4314,
+              "version": "18.24.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Atuin",
@@ -179176,7 +179616,12 @@ SUPPORT_CHARTS = {
         },
         "3864": {
           "id": 3864,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4316,
+              "version": "0.64.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "dprint",
@@ -179205,7 +179650,12 @@ SUPPORT_CHARTS = {
         },
         "3867": {
           "id": 3867,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4319,
+              "version": "0.33.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Frame",
@@ -179234,7 +179684,12 @@ SUPPORT_CHARTS = {
         },
         "3869": {
           "id": 3869,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4321,
+              "version": "2.1.9"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "AO3Fetch",
@@ -179297,7 +179752,12 @@ SUPPORT_CHARTS = {
         },
         "3871": {
           "id": 3871,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4323,
+              "version": "3.0.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Git Credential Manager (User)",
@@ -179326,7 +179786,12 @@ SUPPORT_CHARTS = {
         },
         "3872": {
           "id": 3872,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4324,
+              "version": "2.1.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Zoom Toolkit",
@@ -179355,7 +179820,12 @@ SUPPORT_CHARTS = {
         },
         "3874": {
           "id": 3874,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4326,
+              "version": "12.18.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "pnpm",
@@ -179384,7 +179854,12 @@ SUPPORT_CHARTS = {
         },
         "3875": {
           "id": 3875,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4327,
+              "version": "0.49.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Bicep CLI",
@@ -179413,7 +179888,12 @@ SUPPORT_CHARTS = {
         },
         "3876": {
           "id": 3876,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4328,
+              "version": "2.6.3-rc.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Butterfly (Nightly)",
@@ -179442,7 +179922,12 @@ SUPPORT_CHARTS = {
         },
         "3877": {
           "id": 3877,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4329,
+              "version": "1.3.8"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Mindwtr",
@@ -179471,7 +179956,12 @@ SUPPORT_CHARTS = {
         },
         "3878": {
           "id": 3878,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4330,
+              "version": "3.1.77"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "GitKraken CLI",
@@ -179500,7 +179990,12 @@ SUPPORT_CHARTS = {
         },
         "3879": {
           "id": 3879,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4331,
+              "version": "9.6.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Aptos",
@@ -179597,7 +180092,12 @@ SUPPORT_CHARTS = {
         },
         "3881": {
           "id": 3881,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4333,
+              "version": "2.25.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Plezy",
@@ -179626,7 +180126,12 @@ SUPPORT_CHARTS = {
         },
         "3882": {
           "id": 3882,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4334,
+              "version": "9.3.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Bazel",
@@ -179655,7 +180160,12 @@ SUPPORT_CHARTS = {
         },
         "3883": {
           "id": 3883,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4335,
+              "version": "4.47"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Pano Scrobbler",
@@ -179684,7 +180194,12 @@ SUPPORT_CHARTS = {
         },
         "3885": {
           "id": 3885,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4337,
+              "version": "1.26.10"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "ART",
@@ -179713,7 +180228,12 @@ SUPPORT_CHARTS = {
         },
         "3889": {
           "id": 3889,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4341,
+              "version": "3.5.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "BetterTrumpet",
@@ -180037,7 +180557,12 @@ SUPPORT_CHARTS = {
         },
         "3900": {
           "id": 3900,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4352,
+              "version": "10.0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "ONLYOFFICE Desktop Editors",
@@ -180108,7 +180633,12 @@ SUPPORT_CHARTS = {
         },
         "3903": {
           "id": 3903,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4355,
+              "version": "15.7.1821.21"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Power BI Report Builder",
@@ -180137,7 +180667,12 @@ SUPPORT_CHARTS = {
         },
         "3905": {
           "id": 3905,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4357,
+              "version": "10.0.2001"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Microsoft Web Deploy",
@@ -180372,7 +180907,12 @@ SUPPORT_CHARTS = {
         },
         "3913": {
           "id": 3913,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4365,
+              "version": "1.143.17232"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "VSCodium",
@@ -180401,7 +180941,12 @@ SUPPORT_CHARTS = {
         },
         "3914": {
           "id": 3914,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4367,
+              "version": "25.0.5.1021"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Microsoft Build of OpenJDK with Hotspot 25",
@@ -180670,7 +181215,12 @@ SUPPORT_CHARTS = {
         },
         "3923": {
           "id": 3923,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4377,
+              "version": "26.2.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "DBeaver",
@@ -180756,7 +181306,12 @@ SUPPORT_CHARTS = {
         },
         "3925": {
           "id": 3925,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4379,
+              "version": "6.11.7"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Scribe",
@@ -180893,7 +181448,12 @@ SUPPORT_CHARTS = {
         },
         "3930": {
           "id": 3930,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4383,
+              "version": "18.11.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Visual Studio BuildTools 2026",
@@ -181195,6 +181755,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 4391,
               "version": "10.0.11"
+            },
+            {
+              "signature": 5513,
+              "version": "10.0.1526.53008@Commit:8e0f8ed2312954727f8919d7d1c2f78b483b4ee7"
             }
           ],
           "labels": [],
@@ -181388,12 +181952,111 @@ SUPPORT_CHARTS = {
                   }
                 }
               }
+            },
+            "5513": {
+              "signature": 5513,
+              "product": {
+                "id": 3934,
+                "name": "Microsoft .NET Runtime 10.0"
+              },
+              "vendor": {
+                "id": 90,
+                "name": "Microsoft Corporation"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "Microsoft .NET Runtime 10.0 (arm64)",
+              "methods": {
+                "constant": {
+                  "101": {
+                    "id": 101,
+                    "code": -11,
+                    "name": "GetRunningState"
+                  },
+                  "102": {
+                    "id": 102,
+                    "code": -11,
+                    "name": "Run"
+                  },
+                  "103": {
+                    "id": 103,
+                    "code": -11,
+                    "name": "TerminateProcesses"
+                  }
+                },
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             }
           }
         },
         "3935": {
           "id": 3935,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4388,
+              "version": "0.2.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "prem-down",
@@ -181439,7 +182102,12 @@ SUPPORT_CHARTS = {
         },
         "3936": {
           "id": 3936,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4389,
+              "version": "1.33.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "TuneIn",
@@ -181468,7 +182136,12 @@ SUPPORT_CHARTS = {
         },
         "3937": {
           "id": 3937,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4390,
+              "version": "2.0.31"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "AutoHotkey",
@@ -181852,7 +182525,12 @@ SUPPORT_CHARTS = {
         },
         "3940": {
           "id": 3940,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4394,
+              "version": "8.13.0.11251"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "哔哩哔哩直播姬",
@@ -181983,7 +182661,12 @@ SUPPORT_CHARTS = {
         },
         "3942": {
           "id": 3942,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4396,
+              "version": "0.57.7"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Anytype",
@@ -182012,7 +182695,12 @@ SUPPORT_CHARTS = {
         },
         "3943": {
           "id": 3943,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4397,
+              "version": "25.2.9"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "balena-cli",
@@ -182041,7 +182729,12 @@ SUPPORT_CHARTS = {
         },
         "3944": {
           "id": 3944,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4398,
+              "version": "0.15.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "AppFlowy",
@@ -182070,7 +182763,12 @@ SUPPORT_CHARTS = {
         },
         "3945": {
           "id": 3945,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4399,
+              "version": "02.09.01.70"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Bambu Studio",
@@ -182224,7 +182922,12 @@ SUPPORT_CHARTS = {
         },
         "3950": {
           "id": 3950,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4404,
+              "version": "0.116.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "nu",
@@ -182253,7 +182956,12 @@ SUPPORT_CHARTS = {
         },
         "3951": {
           "id": 3951,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4405,
+              "version": "1.128.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "GLab",
@@ -182282,7 +182990,12 @@ SUPPORT_CHARTS = {
         },
         "3952": {
           "id": 3952,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4406,
+              "version": "1.3.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Diff",
@@ -182311,7 +183024,12 @@ SUPPORT_CHARTS = {
         },
         "3954": {
           "id": 3954,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4408,
+              "version": "2.0-preview.9"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "DevToys",
@@ -182340,7 +183058,12 @@ SUPPORT_CHARTS = {
         },
         "3958": {
           "id": 3958,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4412,
+              "version": "26.0.254.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "DxEnterprise",
@@ -182369,7 +183092,12 @@ SUPPORT_CHARTS = {
         },
         "3959": {
           "id": 3959,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4413,
+              "version": "0.0.41"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Dissent",
@@ -182398,7 +183126,12 @@ SUPPORT_CHARTS = {
         },
         "3961": {
           "id": 3961,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4415,
+              "version": "0.2.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "PW Auto Login",
@@ -182427,7 +183160,12 @@ SUPPORT_CHARTS = {
         },
         "3962": {
           "id": 3962,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4416,
+              "version": "3.0.11"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Dopamine 3",
@@ -182677,7 +183415,12 @@ SUPPORT_CHARTS = {
         },
         "3965": {
           "id": 3965,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4419,
+              "version": "1.15.0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "DD-TV",
@@ -182706,7 +183449,12 @@ SUPPORT_CHARTS = {
         },
         "3966": {
           "id": 3966,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4420,
+              "version": "1.17.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Tropy",
@@ -182735,7 +183483,12 @@ SUPPORT_CHARTS = {
         },
         "3967": {
           "id": 3967,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4421,
+              "version": "10.0.8"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Zotero",
@@ -182764,7 +183517,12 @@ SUPPORT_CHARTS = {
         },
         "3968": {
           "id": 3968,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4422,
+              "version": "4.37.2395"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Papers",
@@ -183254,7 +184012,12 @@ SUPPORT_CHARTS = {
         },
         "3974": {
           "id": 3974,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4428,
+              "version": "4.6.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "SnippingTool",
@@ -183283,7 +184046,12 @@ SUPPORT_CHARTS = {
         },
         "3976": {
           "id": 3976,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4430,
+              "version": "1.0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Student Task Manager",
@@ -183312,7 +184080,12 @@ SUPPORT_CHARTS = {
         },
         "3977": {
           "id": 3977,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4431,
+              "version": "0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "MailCheck 2",
@@ -183341,7 +184114,12 @@ SUPPORT_CHARTS = {
         },
         "3978": {
           "id": 3978,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4432,
+              "version": "17.1.1.1225"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Accident Reconstruction Professional",
@@ -183370,7 +184148,12 @@ SUPPORT_CHARTS = {
         },
         "3979": {
           "id": 3979,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4433,
+              "version": "1.110.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "DiscoverWorthy Roost",
@@ -183435,7 +184218,12 @@ SUPPORT_CHARTS = {
         },
         "3981": {
           "id": 3981,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4435,
+              "version": "3.25.113.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Ditto",
@@ -183464,7 +184252,12 @@ SUPPORT_CHARTS = {
         },
         "3985": {
           "id": 3985,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4439,
+              "version": "3.5.29+4.12"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "DjVuLibre DjView",
@@ -183493,7 +184286,12 @@ SUPPORT_CHARTS = {
         },
         "3986": {
           "id": 3986,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4440,
+              "version": "3.16.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "SASM",
@@ -183522,7 +184320,12 @@ SUPPORT_CHARTS = {
         },
         "3987": {
           "id": 3987,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4441,
+              "version": "7.12.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "IconEdit2",
@@ -183551,7 +184354,12 @@ SUPPORT_CHARTS = {
         },
         "3989": {
           "id": 3989,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4443,
+              "version": "2.12.13400"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "DMT Device Enabler",
@@ -183580,7 +184388,12 @@ SUPPORT_CHARTS = {
         },
         "3990": {
           "id": 3990,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4444,
+              "version": "1.5.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Driver Package",
@@ -183609,7 +184422,12 @@ SUPPORT_CHARTS = {
         },
         "3991": {
           "id": 3991,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4445,
+              "version": "2.3.1.1000"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Dokan Library",
@@ -183638,7 +184456,12 @@ SUPPORT_CHARTS = {
         },
         "3993": {
           "id": 3993,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4447,
+              "version": "2.0.10.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "MyoPULL",
@@ -183667,7 +184490,12 @@ SUPPORT_CHARTS = {
         },
         "3994": {
           "id": 3994,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4448,
+              "version": "2.3.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "dev-sidecar",
@@ -183696,7 +184524,12 @@ SUPPORT_CHARTS = {
         },
         "3996": {
           "id": 3996,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4450,
+              "version": "0.11.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Fladder",
@@ -183725,7 +184558,12 @@ SUPPORT_CHARTS = {
         },
         "4000": {
           "id": 4000,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4454,
+              "version": "2.3.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Drawpile",
@@ -183754,7 +184592,12 @@ SUPPORT_CHARTS = {
         },
         "4002": {
           "id": 4002,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4456,
+              "version": "2.0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "FLO",
@@ -183783,7 +184626,12 @@ SUPPORT_CHARTS = {
         },
         "4003": {
           "id": 4003,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4457,
+              "version": "1.7.2.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "WEHAGO",
@@ -183812,7 +184660,12 @@ SUPPORT_CHARTS = {
         },
         "4004": {
           "id": 4004,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4458,
+              "version": "2.19.11.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "dRofus",
@@ -183841,7 +184694,12 @@ SUPPORT_CHARTS = {
         },
         "4009": {
           "id": 4009,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4463,
+              "version": "1.0.0-alpha.8"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "XTester",
@@ -183921,7 +184779,12 @@ SUPPORT_CHARTS = {
         },
         "4010": {
           "id": 4010,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4464,
+              "version": "0.5.3.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Simpltask",
@@ -183950,7 +184813,12 @@ SUPPORT_CHARTS = {
         },
         "4011": {
           "id": 4011,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4465,
+              "version": "0.1.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "QuiverKit",
@@ -183979,7 +184847,12 @@ SUPPORT_CHARTS = {
         },
         "4013": {
           "id": 4013,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4467,
+              "version": "0.0.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "VoxArchive",
@@ -184008,7 +184881,12 @@ SUPPORT_CHARTS = {
         },
         "4014": {
           "id": 4014,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4468,
+              "version": "0.0.19"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Kartend",
@@ -184037,7 +184915,12 @@ SUPPORT_CHARTS = {
         },
         "4016": {
           "id": 4016,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4470,
+              "version": "1.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "FastTube Pro",
@@ -185147,7 +186030,12 @@ SUPPORT_CHARTS = {
         },
         "4020": {
           "id": 4020,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4477,
+              "version": "1.0.11"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Chunes",
@@ -185176,7 +186064,12 @@ SUPPORT_CHARTS = {
         },
         "4024": {
           "id": 4024,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4481,
+              "version": "3.5.0.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "GR2Analyst 3",
@@ -185205,7 +186098,12 @@ SUPPORT_CHARTS = {
         },
         "4025": {
           "id": 4025,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4482,
+              "version": "1.1.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Time Manager",
@@ -185234,7 +186132,12 @@ SUPPORT_CHARTS = {
         },
         "4028": {
           "id": 4028,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4485,
+              "version": "0.27.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Glyph",
@@ -185299,7 +186202,12 @@ SUPPORT_CHARTS = {
         },
         "4030": {
           "id": 4030,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4487,
+              "version": "2026.10.30.1050"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "SuperFEC",
@@ -185328,7 +186236,12 @@ SUPPORT_CHARTS = {
         },
         "4032": {
           "id": 4032,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4489,
+              "version": "0.1.18"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Hoppscotch Agent",
@@ -185357,7 +186270,12 @@ SUPPORT_CHARTS = {
         },
         "4034": {
           "id": 4034,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4491,
+              "version": "0.1.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "ParqForge",
@@ -185386,7 +186304,12 @@ SUPPORT_CHARTS = {
         },
         "4036": {
           "id": 4036,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4493,
+              "version": "2.8.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "YAKC",
@@ -185415,7 +186338,12 @@ SUPPORT_CHARTS = {
         },
         "4037": {
           "id": 4037,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4494,
+              "version": "3.99.639"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "gLabels",
@@ -185444,7 +186372,12 @@ SUPPORT_CHARTS = {
         },
         "4038": {
           "id": 4038,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4495,
+              "version": "1.1.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "ChemScribble",
@@ -185473,7 +186406,12 @@ SUPPORT_CHARTS = {
         },
         "4039": {
           "id": 4039,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4496,
+              "version": "7.7.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "ChemDoodle 3D",
@@ -185538,7 +186476,12 @@ SUPPORT_CHARTS = {
         },
         "4042": {
           "id": 4042,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4499,
+              "version": "1.1.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Word Hunter",
@@ -185567,7 +186510,12 @@ SUPPORT_CHARTS = {
         },
         "4045": {
           "id": 4045,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4502,
+              "version": "2.8.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Monitor Input Switcher",
@@ -185596,7 +186544,12 @@ SUPPORT_CHARTS = {
         },
         "4046": {
           "id": 4046,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4503,
+              "version": "0.0.8.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "HTTP Status Codes for Command Palette",
@@ -185765,6 +186718,12 @@ SUPPORT_CHARTS = {
                     },
                     "name": "TerminateProcesses"
                   }
+                },
+                "removal": {
+                  "40000": {
+                    "id": 40000,
+                    "name": "Uninstall"
+                  }
                 }
               }
             },
@@ -185898,6 +186857,12 @@ SUPPORT_CHARTS = {
                     },
                     "name": "TerminateProcesses"
                   }
+                },
+                "removal": {
+                  "40000": {
+                    "id": 40000,
+                    "name": "Uninstall"
+                  }
                 }
               }
             }
@@ -185905,7 +186870,12 @@ SUPPORT_CHARTS = {
         },
         "4048": {
           "id": 4048,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4506,
+              "version": "1.12.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "MasterGo",
@@ -185934,7 +186904,12 @@ SUPPORT_CHARTS = {
         },
         "4049": {
           "id": 4049,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4507,
+              "version": "0.9.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "SFMC Data Loader",
@@ -185963,7 +186938,12 @@ SUPPORT_CHARTS = {
         },
         "4051": {
           "id": 4051,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4509,
+              "version": "2.2.13"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "InnoUnpacker",
@@ -185992,7 +186972,12 @@ SUPPORT_CHARTS = {
         },
         "4052": {
           "id": 4052,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4510,
+              "version": "0.4.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Recast",
@@ -186021,7 +187006,12 @@ SUPPORT_CHARTS = {
         },
         "4054": {
           "id": 4054,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4512,
+              "version": "2.2.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "HirePilot",
@@ -186050,7 +187040,12 @@ SUPPORT_CHARTS = {
         },
         "4056": {
           "id": 4056,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4514,
+              "version": "1.3.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "IIViewer",
@@ -186079,7 +187074,12 @@ SUPPORT_CHARTS = {
         },
         "4057": {
           "id": 4057,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4515,
+              "version": "2.2.9"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Karuzip",
@@ -186108,7 +187108,12 @@ SUPPORT_CHARTS = {
         },
         "4058": {
           "id": 4058,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4516,
+              "version": "5.12.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Slicer",
@@ -186171,7 +187176,12 @@ SUPPORT_CHARTS = {
         },
         "4060": {
           "id": 4060,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4518,
+              "version": "0.9.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Lumen",
@@ -186200,7 +187210,12 @@ SUPPORT_CHARTS = {
         },
         "4062": {
           "id": 4062,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4520,
+              "version": "1.3.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Manoni",
@@ -186229,7 +187244,12 @@ SUPPORT_CHARTS = {
         },
         "4066": {
           "id": 4066,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4524,
+              "version": "0.1.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "NitTray",
@@ -186292,7 +187312,12 @@ SUPPORT_CHARTS = {
         },
         "4071": {
           "id": 4071,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4529,
+              "version": "0.26.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "OpenLogiNet",
@@ -186321,7 +187346,12 @@ SUPPORT_CHARTS = {
         },
         "4072": {
           "id": 4072,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4530,
+              "version": "3.0.0-beta7"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Robot Runner",
@@ -186350,7 +187380,12 @@ SUPPORT_CHARTS = {
         },
         "4079": {
           "id": 4079,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4537,
+              "version": "1.4.0.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "LibUSB-Win32",
@@ -186415,7 +187450,12 @@ SUPPORT_CHARTS = {
         },
         "4080": {
           "id": 4080,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4538,
+              "version": "0.67.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "NegPy",
@@ -186444,7 +187484,12 @@ SUPPORT_CHARTS = {
         },
         "4081": {
           "id": 4081,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4539,
+              "version": "0.6.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "mdreader",
@@ -186473,7 +187518,12 @@ SUPPORT_CHARTS = {
         },
         "4082": {
           "id": 4082,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4540,
+              "version": "0.1.7"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Koinkat",
@@ -186502,7 +187552,12 @@ SUPPORT_CHARTS = {
         },
         "4084": {
           "id": 4084,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4542,
+              "version": "2026.6.27"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "MECHCAD",
@@ -186531,7 +187586,12 @@ SUPPORT_CHARTS = {
         },
         "4085": {
           "id": 4085,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4543,
+              "version": "3.24.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Meld",
@@ -186560,7 +187620,12 @@ SUPPORT_CHARTS = {
         },
         "4086": {
           "id": 4086,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4544,
+              "version": "0.4.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "memoir",
@@ -186589,7 +187654,12 @@ SUPPORT_CHARTS = {
         },
         "4087": {
           "id": 4087,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4545,
+              "version": "4.1.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "NexusShell",
@@ -186618,7 +187688,12 @@ SUPPORT_CHARTS = {
         },
         "4088": {
           "id": 4088,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4546,
+              "version": "2026.7.8.31"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "MCAD2026",
@@ -186647,7 +187722,12 @@ SUPPORT_CHARTS = {
         },
         "4089": {
           "id": 4089,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4547,
+              "version": "2.0.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Hython",
@@ -186710,7 +187790,12 @@ SUPPORT_CHARTS = {
         },
         "4090": {
           "id": 4090,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4548,
+              "version": "1.1.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "miPDFsign Community",
@@ -186739,7 +187824,12 @@ SUPPORT_CHARTS = {
         },
         "4098": {
           "id": 4098,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4556,
+              "version": "3.26.12"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Infinite Algebra 1",
@@ -186768,7 +187858,12 @@ SUPPORT_CHARTS = {
         },
         "4099": {
           "id": 4099,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4557,
+              "version": "3.26.12"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Infinite Algebra 2",
@@ -186831,7 +187926,12 @@ SUPPORT_CHARTS = {
         },
         "4100": {
           "id": 4100,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4558,
+              "version": "3.26.12"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Infinite Calculus",
@@ -186860,7 +187960,12 @@ SUPPORT_CHARTS = {
         },
         "4101": {
           "id": 4101,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4559,
+              "version": "3.26.12"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Infinite Geometry",
@@ -186889,7 +187994,12 @@ SUPPORT_CHARTS = {
         },
         "4102": {
           "id": 4102,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4560,
+              "version": "3.26.12"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Infinite Grade 6 Math",
@@ -186918,7 +188028,12 @@ SUPPORT_CHARTS = {
         },
         "4104": {
           "id": 4104,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4562,
+              "version": "3.26.12"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Infinite Pre-Algebra",
@@ -186947,7 +188062,12 @@ SUPPORT_CHARTS = {
         },
         "4105": {
           "id": 4105,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4563,
+              "version": "3.26.12"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Infinite Precalculus",
@@ -186976,7 +188096,12 @@ SUPPORT_CHARTS = {
         },
         "4108": {
           "id": 4108,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4566,
+              "version": "6.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Ant Commander Pro",
@@ -187005,7 +188130,12 @@ SUPPORT_CHARTS = {
         },
         "4109": {
           "id": 4109,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4567,
+              "version": "6.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Ant Commander Personal",
@@ -187068,7 +188198,12 @@ SUPPORT_CHARTS = {
         },
         "4111": {
           "id": 4111,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4569,
+              "version": "1.6.7"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Beetroot",
@@ -187097,7 +188232,12 @@ SUPPORT_CHARTS = {
         },
         "4114": {
           "id": 4114,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4572,
+              "version": "3.0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Moonfin",
@@ -187162,7 +188302,12 @@ SUPPORT_CHARTS = {
         },
         "4120": {
           "id": 4120,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4578,
+              "version": "0.64.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Navidrome",
@@ -187191,7 +188336,12 @@ SUPPORT_CHARTS = {
         },
         "4121": {
           "id": 4121,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4579,
+              "version": "0.3.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "AviUtl2 カタログ",
@@ -187254,7 +188404,12 @@ SUPPORT_CHARTS = {
         },
         "4126": {
           "id": 4126,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4584,
+              "version": "1.4.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Zuno",
@@ -187283,7 +188438,12 @@ SUPPORT_CHARTS = {
         },
         "4127": {
           "id": 4127,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4585,
+              "version": "1.104.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "NoteDeck",
@@ -187312,7 +188472,12 @@ SUPPORT_CHARTS = {
         },
         "4129": {
           "id": 4129,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4587,
+              "version": "1.1.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "CajaPDF",
@@ -187375,7 +188540,12 @@ SUPPORT_CHARTS = {
         },
         "4130": {
           "id": 4130,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4588,
+              "version": "0.1.35-alpha"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Nuvio Desktop",
@@ -187404,7 +188574,12 @@ SUPPORT_CHARTS = {
         },
         "4131": {
           "id": 4131,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4589,
+              "version": "1.1.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "GuiaClick",
@@ -187433,7 +188608,12 @@ SUPPORT_CHARTS = {
         },
         "4132": {
           "id": 4132,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4590,
+              "version": "1.1.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "PDFLocal",
@@ -187462,7 +188642,12 @@ SUPPORT_CHARTS = {
         },
         "4136": {
           "id": 4136,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4594,
+              "version": "1.4.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "FanFolder",
@@ -187525,7 +188710,12 @@ SUPPORT_CHARTS = {
         },
         "4141": {
           "id": 4141,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4599,
+              "version": "0.9.6"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "OpenOrienteering Mapper",
@@ -187554,7 +188744,12 @@ SUPPORT_CHARTS = {
         },
         "4144": {
           "id": 4144,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4602,
+              "version": "2.23"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "OPN Companion Application",
@@ -187583,7 +188778,12 @@ SUPPORT_CHARTS = {
         },
         "4145": {
           "id": 4145,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4603,
+              "version": "0.11.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "AccessiWeather",
@@ -187612,7 +188812,12 @@ SUPPORT_CHARTS = {
         },
         "4146": {
           "id": 4146,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4604,
+              "version": "3.96.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Oracle Cloud Infrastructure CLI",
@@ -187641,7 +188846,12 @@ SUPPORT_CHARTS = {
         },
         "4148": {
           "id": 4148,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4606,
+              "version": "0.2.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Dogu",
@@ -188029,7 +189239,12 @@ SUPPORT_CHARTS = {
         },
         "4153": {
           "id": 4153,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4611,
+              "version": "1.6.10.07"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Ghost Trap",
@@ -188058,7 +189273,12 @@ SUPPORT_CHARTS = {
         },
         "4154": {
           "id": 4154,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4612,
+              "version": "4.0.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Letos",
@@ -188087,7 +189307,12 @@ SUPPORT_CHARTS = {
         },
         "4156": {
           "id": 4156,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4614,
+              "version": "0.1.7"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "spedyctl",
@@ -188116,7 +189341,12 @@ SUPPORT_CHARTS = {
         },
         "4159": {
           "id": 4159,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4617,
+              "version": "3.6.6.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "PixPin",
@@ -188179,7 +189409,12 @@ SUPPORT_CHARTS = {
         },
         "4160": {
           "id": 4160,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4618,
+              "version": "3.0.10"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "pkgconf",
@@ -188208,7 +189443,12 @@ SUPPORT_CHARTS = {
         },
         "4161": {
           "id": 4161,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4619,
+              "version": "1.5.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Klip",
@@ -188237,7 +189477,12 @@ SUPPORT_CHARTS = {
         },
         "4162": {
           "id": 4162,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4620,
+              "version": "2.1.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "PowCal",
@@ -188266,7 +189511,12 @@ SUPPORT_CHARTS = {
         },
         "4163": {
           "id": 4163,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4621,
+              "version": "1.0.0-alpha03"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Blink Alpha",
@@ -188295,7 +189545,12 @@ SUPPORT_CHARTS = {
         },
         "4165": {
           "id": 4165,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4623,
+              "version": "4.5.0.551"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "MOTU M-Series Installer",
@@ -188324,7 +189579,12 @@ SUPPORT_CHARTS = {
         },
         "4168": {
           "id": 4168,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4626,
+              "version": "0.3.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Agency Agents",
@@ -188353,7 +189613,12 @@ SUPPORT_CHARTS = {
         },
         "4169": {
           "id": 4169,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4627,
+              "version": "4.5.7"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Processing",
@@ -188416,7 +189681,12 @@ SUPPORT_CHARTS = {
         },
         "4172": {
           "id": 4172,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4630,
+              "version": "1.2.75"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "MyOTGO",
@@ -188445,7 +189715,12 @@ SUPPORT_CHARTS = {
         },
         "4173": {
           "id": 4173,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4631,
+              "version": "1.6.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "star_zip",
@@ -188474,7 +189749,12 @@ SUPPORT_CHARTS = {
         },
         "4176": {
           "id": 4176,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4634,
+              "version": "0.1.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "purerequest",
@@ -188503,7 +189783,12 @@ SUPPORT_CHARTS = {
         },
         "4179": {
           "id": 4179,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4637,
+              "version": "3.1.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Quirkos",
@@ -188532,7 +189817,12 @@ SUPPORT_CHARTS = {
         },
         "4181": {
           "id": 4181,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4639,
+              "version": "5.5.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "RadarOmega",
@@ -188561,7 +189851,12 @@ SUPPORT_CHARTS = {
         },
         "4182": {
           "id": 4182,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4640,
+              "version": "1.5.0.861"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "conneQt Toolbar (EMIS Web)",
@@ -188590,7 +189885,12 @@ SUPPORT_CHARTS = {
         },
         "4185": {
           "id": 4185,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4643,
+              "version": "0.2.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Raudo IPTV",
@@ -188619,7 +189919,12 @@ SUPPORT_CHARTS = {
         },
         "4186": {
           "id": 4186,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4644,
+              "version": "0.53.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Skriuw",
@@ -188648,7 +189953,12 @@ SUPPORT_CHARTS = {
         },
         "4188": {
           "id": 4188,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4646,
+              "version": "6.2.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Sped Fiscal ICMS IPI",
@@ -188713,7 +190023,12 @@ SUPPORT_CHARTS = {
         },
         "4191": {
           "id": 4191,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4649,
+              "version": "0.43.12"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Siki",
@@ -188742,7 +190057,12 @@ SUPPORT_CHARTS = {
         },
         "4193": {
           "id": 4193,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4651,
+              "version": "1.1.28"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "snbt-tr",
@@ -188771,7 +190091,12 @@ SUPPORT_CHARTS = {
         },
         "4194": {
           "id": 4194,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4652,
+              "version": "1.0.0.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "SkipUacTaskCreator",
@@ -188800,7 +190125,12 @@ SUPPORT_CHARTS = {
         },
         "4195": {
           "id": 4195,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4653,
+              "version": "11.12.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "KPOS",
@@ -188863,7 +190193,12 @@ SUPPORT_CHARTS = {
         },
         "4201": {
           "id": 4201,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4659,
+              "version": "0.23.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "AMLL TTML Tool",
@@ -188892,7 +190227,12 @@ SUPPORT_CHARTS = {
         },
         "4205": {
           "id": 4205,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4663,
+              "version": "1.0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Chiri",
@@ -188921,7 +190261,12 @@ SUPPORT_CHARTS = {
         },
         "4207": {
           "id": 4207,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4665,
+              "version": "8.48"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Saturn PCB Toolkit",
@@ -188950,7 +190295,12 @@ SUPPORT_CHARTS = {
         },
         "4209": {
           "id": 4209,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4667,
+              "version": "0.4.6"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "SyncManga",
@@ -188979,7 +190329,12 @@ SUPPORT_CHARTS = {
         },
         "4213": {
           "id": 4213,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4671,
+              "version": "1.1.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Diffract",
@@ -189008,7 +190363,12 @@ SUPPORT_CHARTS = {
         },
         "4214": {
           "id": 4214,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4672,
+              "version": "1.0.54"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Smartsheet",
@@ -189037,7 +190397,12 @@ SUPPORT_CHARTS = {
         },
         "4216": {
           "id": 4216,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4674,
+              "version": "0.30.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Nexa Dir",
@@ -189066,7 +190431,12 @@ SUPPORT_CHARTS = {
         },
         "4217": {
           "id": 4217,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4675,
+              "version": "0.1.34"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "MATRIG",
@@ -189095,7 +190465,12 @@ SUPPORT_CHARTS = {
         },
         "4226": {
           "id": 4226,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4684,
+              "version": "0.11.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "CQOps",
@@ -189124,7 +190499,12 @@ SUPPORT_CHARTS = {
         },
         "4227": {
           "id": 4227,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4685,
+              "version": "0.1.7"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "T3 Code",
@@ -189153,7 +190533,12 @@ SUPPORT_CHARTS = {
         },
         "4228": {
           "id": 4228,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4686,
+              "version": "2026.11.6"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Tandem",
@@ -189182,7 +190567,12 @@ SUPPORT_CHARTS = {
         },
         "4233": {
           "id": 4233,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4691,
+              "version": "2.261019.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "GridTracker2",
@@ -189211,7 +190601,12 @@ SUPPORT_CHARTS = {
         },
         "4237": {
           "id": 4237,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4695,
+              "version": "1.23.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "tldraw offline",
@@ -189240,7 +190635,12 @@ SUPPORT_CHARTS = {
         },
         "4242": {
           "id": 4242,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4700,
+              "version": "0.3.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "tmuxw",
@@ -189269,7 +190669,12 @@ SUPPORT_CHARTS = {
         },
         "4244": {
           "id": 4244,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4702,
+              "version": "1.4.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Keyboard Mouse Interaction",
@@ -189298,7 +190703,12 @@ SUPPORT_CHARTS = {
         },
         "4245": {
           "id": 4245,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4703,
+              "version": "0.2.6"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "PrintBridge",
@@ -189327,7 +190737,12 @@ SUPPORT_CHARTS = {
         },
         "4246": {
           "id": 4246,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4704,
+              "version": "1.4.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Magnify.Snap",
@@ -189356,7 +190771,12 @@ SUPPORT_CHARTS = {
         },
         "4247": {
           "id": 4247,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4705,
+              "version": "2.2.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Voiden",
@@ -189385,7 +190805,12 @@ SUPPORT_CHARTS = {
         },
         "4250": {
           "id": 4250,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4708,
+              "version": "2026.11.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "4KWALL",
@@ -189414,7 +190839,12 @@ SUPPORT_CHARTS = {
         },
         "4251": {
           "id": 4251,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4709,
+              "version": "7.14"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "WSV3 Professional",
@@ -189443,7 +190873,12 @@ SUPPORT_CHARTS = {
         },
         "4252": {
           "id": 4252,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4710,
+              "version": "0.26.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "dotsider",
@@ -189472,7 +190907,12 @@ SUPPORT_CHARTS = {
         },
         "4255": {
           "id": 4255,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4713,
+              "version": "12.0.2.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Wing",
@@ -189501,7 +190941,12 @@ SUPPORT_CHARTS = {
         },
         "4256": {
           "id": 4256,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4714,
+              "version": "2026.1018.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "WrzDJ Bridge",
@@ -189530,7 +190975,12 @@ SUPPORT_CHARTS = {
         },
         "4259": {
           "id": 4259,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4717,
+              "version": "0.9.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Whisperi",
@@ -189593,7 +191043,12 @@ SUPPORT_CHARTS = {
         },
         "4261": {
           "id": 4261,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4719,
+              "version": "1.5.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "PastePaw",
@@ -189622,7 +191077,12 @@ SUPPORT_CHARTS = {
         },
         "4262": {
           "id": 4262,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4720,
+              "version": "1.2.10"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "ElegantClipboard",
@@ -189651,7 +191111,12 @@ SUPPORT_CHARTS = {
         },
         "4263": {
           "id": 4263,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4721,
+              "version": "0.9.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Lunoir",
@@ -189680,7 +191145,12 @@ SUPPORT_CHARTS = {
         },
         "4267": {
           "id": 4267,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4725,
+              "version": "0.20.13"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "agwinterm",
@@ -189713,7 +191183,12 @@ SUPPORT_CHARTS = {
         },
         "4268": {
           "id": 4268,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4726,
+              "version": "5.6.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "shun",
@@ -189818,7 +191293,12 @@ SUPPORT_CHARTS = {
         },
         "4271": {
           "id": 4271,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4729,
+              "version": "0.7.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "MD Plus",
@@ -189847,7 +191327,12 @@ SUPPORT_CHARTS = {
         },
         "4274": {
           "id": 4274,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4732,
+              "version": "4.1.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Discrakt",
@@ -189876,7 +191361,12 @@ SUPPORT_CHARTS = {
         },
         "4276": {
           "id": 4276,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4734,
+              "version": "2.2.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "BentoDesk",
@@ -189939,7 +191429,12 @@ SUPPORT_CHARTS = {
         },
         "4286": {
           "id": 4286,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4744,
+              "version": "0.27.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "AFFiNE",
@@ -189968,7 +191463,12 @@ SUPPORT_CHARTS = {
         },
         "4287": {
           "id": 4287,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4745,
+              "version": "0.23.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "MarkText",
@@ -189997,7 +191497,12 @@ SUPPORT_CHARTS = {
         },
         "4288": {
           "id": 4288,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4746,
+              "version": "1.27.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "starship",
@@ -190026,7 +191531,12 @@ SUPPORT_CHARTS = {
         },
         "4289": {
           "id": 4289,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4747,
+              "version": "2.12.6"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "lx-music-desktop",
@@ -190055,7 +191565,12 @@ SUPPORT_CHARTS = {
         },
         "4290": {
           "id": 4290,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4748,
+              "version": "3.7.22"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Joplin",
@@ -190084,7 +191599,12 @@ SUPPORT_CHARTS = {
         },
         "4292": {
           "id": 4292,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4750,
+              "version": "1.38.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "imhex",
@@ -190113,7 +191633,16 @@ SUPPORT_CHARTS = {
         },
         "4293": {
           "id": 4293,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4751,
+              "version": "1.24.0.0"
+            },
+            {
+              "signature": 4752,
+              "version": "1.13.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Julia",
@@ -190162,7 +191691,12 @@ SUPPORT_CHARTS = {
         },
         "4294": {
           "id": 4294,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4753,
+              "version": "1.10.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Cal",
@@ -190191,7 +191725,12 @@ SUPPORT_CHARTS = {
         },
         "4295": {
           "id": 4295,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4754,
+              "version": "2.0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "NVM for Windows",
@@ -190220,7 +191759,12 @@ SUPPORT_CHARTS = {
         },
         "4296": {
           "id": 4296,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4755,
+              "version": "2.103.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "GitHub CLI",
@@ -190249,7 +191793,12 @@ SUPPORT_CHARTS = {
         },
         "4297": {
           "id": 4297,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4756,
+              "version": "3.8.9"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "SiYuan",
@@ -190278,7 +191827,12 @@ SUPPORT_CHARTS = {
         },
         "4298": {
           "id": 4298,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4757,
+              "version": "12.3.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "mitmproxy",
@@ -190307,7 +191861,12 @@ SUPPORT_CHARTS = {
         },
         "4299": {
           "id": 4299,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4758,
+              "version": "2.0.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Logseq",
@@ -190372,7 +191931,12 @@ SUPPORT_CHARTS = {
         },
         "4301": {
           "id": 4301,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4760,
+              "version": "23.1.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "LLVM",
@@ -190401,7 +191965,12 @@ SUPPORT_CHARTS = {
         },
         "4302": {
           "id": 4302,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4761,
+              "version": "1.11.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Outline",
@@ -190430,7 +191999,12 @@ SUPPORT_CHARTS = {
         },
         "4305": {
           "id": 4305,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4764,
+              "version": "0.45.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Zellij",
@@ -190459,7 +192033,12 @@ SUPPORT_CHARTS = {
         },
         "4306": {
           "id": 4306,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4765,
+              "version": "3.12.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "YouTube Music",
@@ -190488,7 +192067,12 @@ SUPPORT_CHARTS = {
         },
         "4307": {
           "id": 4307,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4766,
+              "version": "6.1.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Podman CLI",
@@ -190517,7 +192101,12 @@ SUPPORT_CHARTS = {
         },
         "4308": {
           "id": 4308,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4767,
+              "version": "5.8.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Podman",
@@ -190546,7 +192135,12 @@ SUPPORT_CHARTS = {
         },
         "4310": {
           "id": 4310,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4769,
+              "version": "2.3.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "k6",
@@ -190575,7 +192169,12 @@ SUPPORT_CHARTS = {
         },
         "4311": {
           "id": 4311,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4770,
+              "version": "26.09.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Anki",
@@ -190604,7 +192203,12 @@ SUPPORT_CHARTS = {
         },
         "4312": {
           "id": 4312,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4771,
+              "version": "15.0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Flameshot",
@@ -190633,7 +192237,12 @@ SUPPORT_CHARTS = {
         },
         "4314": {
           "id": 4314,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4773,
+              "version": "2.4.7"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Koodo Reader",
@@ -190662,7 +192271,12 @@ SUPPORT_CHARTS = {
         },
         "4315": {
           "id": 4315,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4774,
+              "version": "2.43.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "ScreenToGif",
@@ -190691,7 +192305,12 @@ SUPPORT_CHARTS = {
         },
         "4319": {
           "id": 4319,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4778,
+              "version": "0.9.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "D2",
@@ -190720,7 +192339,12 @@ SUPPORT_CHARTS = {
         },
         "4321": {
           "id": 4321,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4780,
+              "version": "4.5.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "QuickLook",
@@ -190749,7 +192373,12 @@ SUPPORT_CHARTS = {
         },
         "4322": {
           "id": 4322,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4781,
+              "version": "0.6.68"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "DBX",
@@ -190846,7 +192475,12 @@ SUPPORT_CHARTS = {
         },
         "4326": {
           "id": 4326,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4785,
+              "version": "0.9.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "OpenLogi",
@@ -190875,7 +192509,12 @@ SUPPORT_CHARTS = {
         },
         "4327": {
           "id": 4327,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4786,
+              "version": "19.3.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Super Productivity",
@@ -190904,7 +192543,12 @@ SUPPORT_CHARTS = {
         },
         "4328": {
           "id": 4328,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4787,
+              "version": "0.28.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "gitui",
@@ -190933,7 +192577,12 @@ SUPPORT_CHARTS = {
         },
         "4329": {
           "id": 4329,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4788,
+              "version": "3.5.5-beta2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "GitHub Desktop Beta",
@@ -190996,7 +192645,12 @@ SUPPORT_CHARTS = {
         },
         "4330": {
           "id": 4330,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4789,
+              "version": "0.22.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "GitButler",
@@ -191025,7 +192679,12 @@ SUPPORT_CHARTS = {
         },
         "4331": {
           "id": 4331,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4790,
+              "version": "3.0.504"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Redis on Windows",
@@ -191054,7 +192713,12 @@ SUPPORT_CHARTS = {
         },
         "4332": {
           "id": 4332,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4791,
+              "version": "2027.8.28"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Tolaria",
@@ -191083,7 +192747,12 @@ SUPPORT_CHARTS = {
         },
         "4336": {
           "id": 4336,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4795,
+              "version": "2026.9.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Yaak",
@@ -191112,7 +192781,12 @@ SUPPORT_CHARTS = {
         },
         "4337": {
           "id": 4337,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4796,
+              "version": "1.11.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "ABDownloadManager",
@@ -191141,7 +192815,12 @@ SUPPORT_CHARTS = {
         },
         "4338": {
           "id": 4338,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4797,
+              "version": "12.1.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "CopyTranslator",
@@ -191170,7 +192849,12 @@ SUPPORT_CHARTS = {
         },
         "4339": {
           "id": 4339,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4798,
+              "version": "1.26.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Mailspring",
@@ -191233,7 +192917,12 @@ SUPPORT_CHARTS = {
         },
         "4342": {
           "id": 4342,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4801,
+              "version": "1.9.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "GitHub Store",
@@ -191262,7 +192951,12 @@ SUPPORT_CHARTS = {
         },
         "4343": {
           "id": 4343,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4802,
+              "version": "2.39.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "AWS Command Line Interface",
@@ -191325,7 +193019,12 @@ SUPPORT_CHARTS = {
         },
         "4350": {
           "id": 4350,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4809,
+              "version": "1.1.35"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Scalar",
@@ -191354,7 +193053,12 @@ SUPPORT_CHARTS = {
         },
         "4358": {
           "id": 4358,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4817,
+              "version": "1.3.8"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Xournal++",
@@ -191383,7 +193087,12 @@ SUPPORT_CHARTS = {
         },
         "4359": {
           "id": 4359,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4818,
+              "version": "26.9.27"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Shotcut",
@@ -191448,7 +193157,12 @@ SUPPORT_CHARTS = {
         },
         "4360": {
           "id": 4360,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4819,
+              "version": "2.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "File Converter",
@@ -191477,7 +193191,12 @@ SUPPORT_CHARTS = {
         },
         "4363": {
           "id": 4363,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4822,
+              "version": "4.7.6.261022093"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "MuseScore",
@@ -191506,7 +193225,12 @@ SUPPORT_CHARTS = {
         },
         "4367": {
           "id": 4367,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4826,
+              "version": "3.4.12"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Notesnook",
@@ -191535,7 +193259,12 @@ SUPPORT_CHARTS = {
         },
         "4368": {
           "id": 4368,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4827,
+              "version": "0.14"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Notepad Next",
@@ -191598,7 +193327,12 @@ SUPPORT_CHARTS = {
         },
         "4370": {
           "id": 4370,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4829,
+              "version": "2.4.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Espanso",
@@ -191627,7 +193361,12 @@ SUPPORT_CHARTS = {
         },
         "4373": {
           "id": 4373,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4832,
+              "version": "10.0.906.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "ImageGlass",
@@ -191656,7 +193395,12 @@ SUPPORT_CHARTS = {
         },
         "4374": {
           "id": 4374,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4833,
+              "version": "4.2.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "QGIS",
@@ -191685,7 +193429,12 @@ SUPPORT_CHARTS = {
         },
         "4378": {
           "id": 4378,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4837,
+              "version": "2.6.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "easytier-gui",
@@ -191714,7 +193463,12 @@ SUPPORT_CHARTS = {
         },
         "4380": {
           "id": 4380,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4839,
+              "version": "4.9.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Zettlr",
@@ -191743,7 +193497,12 @@ SUPPORT_CHARTS = {
         },
         "4383": {
           "id": 4383,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4842,
+              "version": "5.6.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "darktable",
@@ -191772,7 +193531,12 @@ SUPPORT_CHARTS = {
         },
         "4384": {
           "id": 4384,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4843,
+              "version": "1.2.7"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Tiny RDM",
@@ -191801,7 +193565,12 @@ SUPPORT_CHARTS = {
         },
         "4385": {
           "id": 4385,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4844,
+              "version": "1.12.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Tiled",
@@ -191830,7 +193599,12 @@ SUPPORT_CHARTS = {
         },
         "4386": {
           "id": 4386,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4845,
+              "version": "3.10.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "GlazeWM",
@@ -191859,7 +193633,12 @@ SUPPORT_CHARTS = {
         },
         "4387": {
           "id": 4387,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4846,
+              "version": "0.9.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Zeal",
@@ -191888,7 +193667,12 @@ SUPPORT_CHARTS = {
         },
         "4394": {
           "id": 4394,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4853,
+              "version": "8.2.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "WordPress.com",
@@ -191917,7 +193701,12 @@ SUPPORT_CHARTS = {
         },
         "4398": {
           "id": 4398,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4857,
+              "version": "29.1.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Erlang OTP",
@@ -191946,7 +193735,12 @@ SUPPORT_CHARTS = {
         },
         "4399": {
           "id": 4399,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4858,
+              "version": "17.0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "CopyQ",
@@ -192009,7 +193803,12 @@ SUPPORT_CHARTS = {
         },
         "4400": {
           "id": 4400,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4859,
+              "version": "3.1.2+20261016"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "XMake build utility",
@@ -192038,7 +193837,12 @@ SUPPORT_CHARTS = {
         },
         "4401": {
           "id": 4401,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4860,
+              "version": "5.0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Sonic Pi",
@@ -192067,7 +193871,12 @@ SUPPORT_CHARTS = {
         },
         "4403": {
           "id": 4403,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4862,
+              "version": "3.10.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "OpenRefine",
@@ -192130,7 +193939,12 @@ SUPPORT_CHARTS = {
         },
         "4406": {
           "id": 4406,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4865,
+              "version": "0.14.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Rnote",
@@ -192159,7 +193973,12 @@ SUPPORT_CHARTS = {
         },
         "4409": {
           "id": 4409,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4868,
+              "version": "1.47.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "RenderDoc",
@@ -192222,7 +194041,12 @@ SUPPORT_CHARTS = {
         },
         "4412": {
           "id": 4412,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4871,
+              "version": "4.0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "MotrixNext",
@@ -192251,7 +194075,12 @@ SUPPORT_CHARTS = {
         },
         "4416": {
           "id": 4416,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4875,
+              "version": "5.3.4.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Krita",
@@ -192280,7 +194109,12 @@ SUPPORT_CHARTS = {
         },
         "4417": {
           "id": 4417,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4876,
+              "version": "1.2.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Pixelorama",
@@ -192309,7 +194143,12 @@ SUPPORT_CHARTS = {
         },
         "4418": {
           "id": 4418,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4877,
+              "version": "4.0.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "YTDownloader",
@@ -192338,7 +194177,12 @@ SUPPORT_CHARTS = {
         },
         "4419": {
           "id": 4419,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4878,
+              "version": "1.6.7"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "RapidRAW",
@@ -192403,7 +194247,12 @@ SUPPORT_CHARTS = {
         },
         "4420": {
           "id": 4420,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4879,
+              "version": "2.0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Lepton",
@@ -192685,7 +194534,12 @@ SUPPORT_CHARTS = {
         },
         "4422": {
           "id": 4422,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4883,
+              "version": "1.17.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Feishin",
@@ -192714,7 +194568,12 @@ SUPPORT_CHARTS = {
         },
         "4423": {
           "id": 4423,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4884,
+              "version": "26.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Stellarium",
@@ -192743,7 +194602,12 @@ SUPPORT_CHARTS = {
         },
         "4425": {
           "id": 4425,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4886,
+              "version": "11.1.1.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Auto Dark Mode",
@@ -192772,7 +194636,12 @@ SUPPORT_CHARTS = {
         },
         "4426": {
           "id": 4426,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4887,
+              "version": "1.2.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Fluent Reader",
@@ -192801,7 +194670,12 @@ SUPPORT_CHARTS = {
         },
         "4427": {
           "id": 4427,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4888,
+              "version": "2.1.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Keyviz",
@@ -192866,7 +194740,12 @@ SUPPORT_CHARTS = {
         },
         "4430": {
           "id": 4430,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4891,
+              "version": "2.9.7"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "PrusaSlicer",
@@ -192895,7 +194774,12 @@ SUPPORT_CHARTS = {
         },
         "4432": {
           "id": 4432,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4893,
+              "version": "1.7.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Windhawk",
@@ -192924,7 +194808,12 @@ SUPPORT_CHARTS = {
         },
         "4434": {
           "id": 4434,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4895,
+              "version": "1.17.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Twinkle Tray",
@@ -192953,7 +194842,12 @@ SUPPORT_CHARTS = {
         },
         "4436": {
           "id": 4436,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4897,
+              "version": "1.11.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Webstudio",
@@ -192982,7 +194876,12 @@ SUPPORT_CHARTS = {
         },
         "4437": {
           "id": 4437,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4898,
+              "version": "1.14.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "AnxReader",
@@ -193011,7 +194910,12 @@ SUPPORT_CHARTS = {
         },
         "4438": {
           "id": 4438,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4899,
+              "version": "0.0.8"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "MusicFree",
@@ -193040,7 +194944,12 @@ SUPPORT_CHARTS = {
         },
         "4439": {
           "id": 4439,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4900,
+              "version": "3.4.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Redis Insight",
@@ -193105,7 +195014,12 @@ SUPPORT_CHARTS = {
         },
         "4440": {
           "id": 4440,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4901,
+              "version": "0.13.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Lore Desktop",
@@ -193134,7 +195048,12 @@ SUPPORT_CHARTS = {
         },
         "4441": {
           "id": 4441,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4902,
+              "version": "0.12.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Lore",
@@ -193163,7 +195082,12 @@ SUPPORT_CHARTS = {
         },
         "4443": {
           "id": 4443,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4904,
+              "version": "13.0.2.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "MariaDB",
@@ -193192,7 +195116,12 @@ SUPPORT_CHARTS = {
         },
         "4446": {
           "id": 4446,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4907,
+              "version": "4.4.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "CMake",
@@ -193221,7 +195150,12 @@ SUPPORT_CHARTS = {
         },
         "4447": {
           "id": 4447,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4908,
+              "version": "1.30.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Podman Desktop",
@@ -193250,7 +195184,12 @@ SUPPORT_CHARTS = {
         },
         "4448": {
           "id": 4448,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4909,
+              "version": "20251009"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "FontForge",
@@ -193279,7 +195218,12 @@ SUPPORT_CHARTS = {
         },
         "4449": {
           "id": 4449,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4910,
+              "version": "366.261105.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Tuta Mail",
@@ -193308,7 +195252,12 @@ SUPPORT_CHARTS = {
         },
         "4452": {
           "id": 4452,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4913,
+              "version": "3.6.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "GeoLibre Desktop",
@@ -193337,7 +195286,12 @@ SUPPORT_CHARTS = {
         },
         "4453": {
           "id": 4453,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4914,
+              "version": "1.0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Suwayomi Server",
@@ -193366,7 +195320,12 @@ SUPPORT_CHARTS = {
         },
         "4454": {
           "id": 4454,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4915,
+              "version": "1.8.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "OpenToonz",
@@ -193395,7 +195354,12 @@ SUPPORT_CHARTS = {
         },
         "4455": {
           "id": 4455,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4916,
+              "version": "0.39.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Electron Fiddle",
@@ -193424,7 +195388,12 @@ SUPPORT_CHARTS = {
         },
         "4456": {
           "id": 4456,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4917,
+              "version": "5.0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Logisim-evolution",
@@ -193489,7 +195458,12 @@ SUPPORT_CHARTS = {
         },
         "4463": {
           "id": 4463,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4924,
+              "version": "1.1.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "EcoPaste",
@@ -193518,7 +195492,12 @@ SUPPORT_CHARTS = {
         },
         "4465": {
           "id": 4465,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4926,
+              "version": "2025.3.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Enso",
@@ -193547,7 +195526,12 @@ SUPPORT_CHARTS = {
         },
         "4469": {
           "id": 4469,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4930,
+              "version": "14.7.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "NSwagStudio",
@@ -193576,7 +195560,12 @@ SUPPORT_CHARTS = {
         },
         "4470": {
           "id": 4470,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4931,
+              "version": "10.4.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Chez Scheme",
@@ -193605,7 +195594,12 @@ SUPPORT_CHARTS = {
         },
         "4471": {
           "id": 4471,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4932,
+              "version": "7.3.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "DbGate",
@@ -193634,7 +195628,12 @@ SUPPORT_CHARTS = {
         },
         "4473": {
           "id": 4473,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4934,
+              "version": "0.25.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "IPTVnator",
@@ -193663,7 +195662,12 @@ SUPPORT_CHARTS = {
         },
         "4474": {
           "id": 4474,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4935,
+              "version": "2026.5.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Nickvision Parabolic",
@@ -193692,7 +195696,12 @@ SUPPORT_CHARTS = {
         },
         "4475": {
           "id": 4475,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4936,
+              "version": "15.7.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "eSearch",
@@ -193721,7 +195730,12 @@ SUPPORT_CHARTS = {
         },
         "4476": {
           "id": 4476,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4937,
+              "version": "1.18.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Hatch",
@@ -193750,7 +195764,12 @@ SUPPORT_CHARTS = {
         },
         "4477": {
           "id": 4477,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4938,
+              "version": "2.5.6"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Mixxx",
@@ -193779,7 +195798,12 @@ SUPPORT_CHARTS = {
         },
         "4479": {
           "id": 4479,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4940,
+              "version": "5.14.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Ultimaker Cura",
@@ -193844,7 +195868,12 @@ SUPPORT_CHARTS = {
         },
         "4481": {
           "id": 4481,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4942,
+              "version": "3.3.11"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Reqable",
@@ -193873,7 +195902,12 @@ SUPPORT_CHARTS = {
         },
         "4482": {
           "id": 4482,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4943,
+              "version": "3.14.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "SuperCollider",
@@ -193902,7 +195936,12 @@ SUPPORT_CHARTS = {
         },
         "4483": {
           "id": 4483,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4944,
+              "version": "3.4.21"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "SQLiteStudio",
@@ -193931,7 +195970,12 @@ SUPPORT_CHARTS = {
         },
         "4484": {
           "id": 4484,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4945,
+              "version": "1.171.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "AWS SAM Command Line Interface",
@@ -193960,7 +196004,12 @@ SUPPORT_CHARTS = {
         },
         "4485": {
           "id": 4485,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4946,
+              "version": "7.26.602.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Notepad3",
@@ -193989,7 +196038,12 @@ SUPPORT_CHARTS = {
         },
         "4486": {
           "id": 4486,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4947,
+              "version": "0.11.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Gephi",
@@ -194018,7 +196072,12 @@ SUPPORT_CHARTS = {
         },
         "4488": {
           "id": 4488,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4949,
+              "version": "1.12.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Meson Build System",
@@ -194047,7 +196106,12 @@ SUPPORT_CHARTS = {
         },
         "4490": {
           "id": 4490,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4951,
+              "version": "4.1.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "OpenShot Video Editor",
@@ -194076,7 +196140,12 @@ SUPPORT_CHARTS = {
         },
         "4493": {
           "id": 4493,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4954,
+              "version": "2.0.12"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "YouTube Music Desktop App",
@@ -194105,7 +196174,12 @@ SUPPORT_CHARTS = {
         },
         "4495": {
           "id": 4495,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4956,
+              "version": "7.1.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Namida",
@@ -194134,7 +196208,12 @@ SUPPORT_CHARTS = {
         },
         "4498": {
           "id": 4498,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4959,
+              "version": "14.2.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Libation",
@@ -194163,7 +196242,12 @@ SUPPORT_CHARTS = {
         },
         "4499": {
           "id": 4499,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4960,
+              "version": "2.0.26281.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "GVFS",
@@ -194192,7 +196276,12 @@ SUPPORT_CHARTS = {
         },
         "4500": {
           "id": 4500,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4961,
+              "version": "2.6.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "gsudo",
@@ -194221,7 +196310,12 @@ SUPPORT_CHARTS = {
         },
         "4501": {
           "id": 4501,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4962,
+              "version": "1.11.9"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Quarto",
@@ -194250,7 +196344,12 @@ SUPPORT_CHARTS = {
         },
         "4503": {
           "id": 4503,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4964,
+              "version": "1.14.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "PDF Arranger",
@@ -194279,7 +196378,12 @@ SUPPORT_CHARTS = {
         },
         "4505": {
           "id": 4505,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4966,
+              "version": "1.1.24"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Rebased",
@@ -194308,7 +196412,12 @@ SUPPORT_CHARTS = {
         },
         "4506": {
           "id": 4506,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4967,
+              "version": "26.08.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Kdenlive",
@@ -194337,7 +196446,12 @@ SUPPORT_CHARTS = {
         },
         "4508": {
           "id": 4508,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4969,
+              "version": "3.1.6.5079"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Lidarr",
@@ -194366,7 +196480,12 @@ SUPPORT_CHARTS = {
         },
         "4509": {
           "id": 4509,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4970,
+              "version": "2.0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Freelens",
@@ -194395,7 +196514,12 @@ SUPPORT_CHARTS = {
         },
         "4510": {
           "id": 4510,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4971,
+              "version": "5.0.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Liquibase",
@@ -194424,7 +196548,12 @@ SUPPORT_CHARTS = {
         },
         "4511": {
           "id": 4511,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4972,
+              "version": "2.0.8"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "yasb",
@@ -194453,7 +196582,12 @@ SUPPORT_CHARTS = {
         },
         "4512": {
           "id": 4512,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4973,
+              "version": "1.9.35"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Clink",
@@ -194482,7 +196616,12 @@ SUPPORT_CHARTS = {
         },
         "4515": {
           "id": 4515,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4976,
+              "version": "5.0.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Groovy 4",
@@ -194511,7 +196650,12 @@ SUPPORT_CHARTS = {
         },
         "4516": {
           "id": 4516,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4977,
+              "version": "5.1.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Groovy 5",
@@ -194540,7 +196684,12 @@ SUPPORT_CHARTS = {
         },
         "4517": {
           "id": 4517,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4978,
+              "version": "12.4.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "QPDF",
@@ -194569,7 +196718,12 @@ SUPPORT_CHARTS = {
         },
         "4519": {
           "id": 4519,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4980,
+              "version": "8.5.11"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Altair GraphQL Client",
@@ -194632,7 +196786,12 @@ SUPPORT_CHARTS = {
         },
         "4521": {
           "id": 4521,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4982,
+              "version": "8.0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Gitify",
@@ -194661,7 +196820,12 @@ SUPPORT_CHARTS = {
         },
         "4523": {
           "id": 4523,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4984,
+              "version": "6.14.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "TagSpaces",
@@ -194690,7 +196854,12 @@ SUPPORT_CHARTS = {
         },
         "4525": {
           "id": 4525,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4986,
+              "version": "2.24.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Simplenote",
@@ -194719,7 +196888,12 @@ SUPPORT_CHARTS = {
         },
         "4526": {
           "id": 4526,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4987,
+              "version": "1.68"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "AltSnap",
@@ -194748,7 +196922,12 @@ SUPPORT_CHARTS = {
         },
         "4528": {
           "id": 4528,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4989,
+              "version": "2026.9.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Coreutils for Windows",
@@ -194811,7 +196990,12 @@ SUPPORT_CHARTS = {
         },
         "4533": {
           "id": 4533,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4994,
+              "version": "3.3.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "SyncClipboard",
@@ -194840,7 +197024,12 @@ SUPPORT_CHARTS = {
         },
         "4534": {
           "id": 4534,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4995,
+              "version": "1.13.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "MQTTX",
@@ -194869,7 +197058,12 @@ SUPPORT_CHARTS = {
         },
         "4535": {
           "id": 4535,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4996,
+              "version": "1.5.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Arduino CLI",
@@ -194898,7 +197092,12 @@ SUPPORT_CHARTS = {
         },
         "4536": {
           "id": 4536,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4997,
+              "version": "5.7.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "WinDynamicDesktop",
@@ -194961,7 +197160,12 @@ SUPPORT_CHARTS = {
         },
         "4538": {
           "id": 4538,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4999,
+              "version": "2.0.12"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "sbt",
@@ -194990,7 +197194,12 @@ SUPPORT_CHARTS = {
         },
         "4539": {
           "id": 4539,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5000,
+              "version": "1.11.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Pomatez",
@@ -195019,7 +197228,12 @@ SUPPORT_CHARTS = {
         },
         "4543": {
           "id": 4543,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5004,
+              "version": "16.5.0.41350"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Az",
@@ -195048,7 +197262,12 @@ SUPPORT_CHARTS = {
         },
         "4544": {
           "id": 4544,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5005,
+              "version": "4.0.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "F3D",
@@ -195077,7 +197296,12 @@ SUPPORT_CHARTS = {
         },
         "4545": {
           "id": 4545,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5006,
+              "version": "2.12.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "幕境",
@@ -195106,7 +197330,12 @@ SUPPORT_CHARTS = {
         },
         "4546": {
           "id": 4546,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5007,
+              "version": "7.2.4-nightly.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Ferdium Nightly",
@@ -195135,7 +197364,12 @@ SUPPORT_CHARTS = {
         },
         "4548": {
           "id": 4548,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5009,
+              "version": "9.29.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "ueli",
@@ -195164,7 +197398,12 @@ SUPPORT_CHARTS = {
         },
         "4550": {
           "id": 4550,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5011,
+              "version": "1.2.16.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "FxSound",
@@ -195193,7 +197432,12 @@ SUPPORT_CHARTS = {
         },
         "4551": {
           "id": 4551,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5012,
+              "version": "0.24.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Screenbox",
@@ -195222,7 +197466,12 @@ SUPPORT_CHARTS = {
         },
         "4553": {
           "id": 4553,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5014,
+              "version": "3.2.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "libjpeg-turbo SDK for Visual C++",
@@ -195251,7 +197500,12 @@ SUPPORT_CHARTS = {
         },
         "4554": {
           "id": 4554,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5015,
+              "version": "3.2.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "libjpeg-turbo SDK for GCC",
@@ -195280,7 +197534,12 @@ SUPPORT_CHARTS = {
         },
         "4555": {
           "id": 4555,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5016,
+              "version": "1.43.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Janet",
@@ -195309,7 +197568,12 @@ SUPPORT_CHARTS = {
         },
         "4556": {
           "id": 4556,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5017,
+              "version": "0.1.567"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "OpenUTAU Beta",
@@ -195338,7 +197602,12 @@ SUPPORT_CHARTS = {
         },
         "4558": {
           "id": 4558,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5019,
+              "version": "5.17"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "GnuCash",
@@ -195367,7 +197636,12 @@ SUPPORT_CHARTS = {
         },
         "4559": {
           "id": 4559,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5020,
+              "version": "1.4.121"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Kiro",
@@ -195430,7 +197704,12 @@ SUPPORT_CHARTS = {
         },
         "4560": {
           "id": 4560,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5021,
+              "version": "7.50.00"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "gam",
@@ -195459,7 +197738,12 @@ SUPPORT_CHARTS = {
         },
         "4561": {
           "id": 4561,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5022,
+              "version": "2026.11.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Positron",
@@ -195488,7 +197772,12 @@ SUPPORT_CHARTS = {
         },
         "4564": {
           "id": 4564,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5025,
+              "version": "0.10.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "any-listen",
@@ -195517,7 +197806,12 @@ SUPPORT_CHARTS = {
         },
         "4569": {
           "id": 4569,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5030,
+              "version": "0.1.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "doxx",
@@ -195580,7 +197874,12 @@ SUPPORT_CHARTS = {
         },
         "4573": {
           "id": 4573,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5034,
+              "version": "4.9.8"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "TeXstudio",
@@ -195609,7 +197908,12 @@ SUPPORT_CHARTS = {
         },
         "4574": {
           "id": 4574,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5035,
+              "version": "0.9.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "GitHub Stars Manager",
@@ -195638,7 +197942,12 @@ SUPPORT_CHARTS = {
         },
         "4576": {
           "id": 4576,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5037,
+              "version": "5.2.0.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "PicView",
@@ -195667,7 +197976,12 @@ SUPPORT_CHARTS = {
         },
         "4578": {
           "id": 4578,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5039,
+              "version": "3.17"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Helio",
@@ -195696,7 +198010,12 @@ SUPPORT_CHARTS = {
         },
         "4579": {
           "id": 4579,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5040,
+              "version": "2.3.6"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Music Presence",
@@ -195725,7 +198044,12 @@ SUPPORT_CHARTS = {
         },
         "4580": {
           "id": 4580,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5041,
+              "version": "0.6.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "AirPodsDesktop",
@@ -195754,7 +198078,12 @@ SUPPORT_CHARTS = {
         },
         "4585": {
           "id": 4585,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5046,
+              "version": "2.2.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "LRCGET",
@@ -195783,7 +198112,12 @@ SUPPORT_CHARTS = {
         },
         "4586": {
           "id": 4586,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5047,
+              "version": "1.6.28"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Gauge",
@@ -195961,7 +198295,12 @@ SUPPORT_CHARTS = {
         },
         "4591": {
           "id": 4591,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5052,
+              "version": "6.0.8"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "GrampsAIO",
@@ -195990,7 +198329,12 @@ SUPPORT_CHARTS = {
         },
         "4593": {
           "id": 4593,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5054,
+              "version": "2.1.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "LibrePCB",
@@ -196019,7 +198363,12 @@ SUPPORT_CHARTS = {
         },
         "4594": {
           "id": 4594,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5055,
+              "version": "10.0.7"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "KiCad",
@@ -196048,7 +198397,12 @@ SUPPORT_CHARTS = {
         },
         "4595": {
           "id": 4595,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5056,
+              "version": "0.107.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "TriliumNext Notes",
@@ -196077,7 +198431,12 @@ SUPPORT_CHARTS = {
         },
         "4599": {
           "id": 4599,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5060,
+              "version": "3.5.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Thorium",
@@ -196174,7 +198533,12 @@ SUPPORT_CHARTS = {
         },
         "4603": {
           "id": 4603,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5065,
+              "version": "0.13.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Alexandria",
@@ -196203,7 +198567,12 @@ SUPPORT_CHARTS = {
         },
         "4605": {
           "id": 4605,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5067,
+              "version": "5.13.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Qalculate!",
@@ -196266,7 +198635,12 @@ SUPPORT_CHARTS = {
         },
         "4608": {
           "id": 4608,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5070,
+              "version": "15.9.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Universal Media Server",
@@ -196365,7 +198739,12 @@ SUPPORT_CHARTS = {
         },
         "4611": {
           "id": 4611,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5080,
+              "version": "1.99.21"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "webOS Dev Manager",
@@ -196394,7 +198773,12 @@ SUPPORT_CHARTS = {
         },
         "4616": {
           "id": 4616,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5084,
+              "version": "5.4.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Plover",
@@ -196459,7 +198843,12 @@ SUPPORT_CHARTS = {
         },
         "4621": {
           "id": 4621,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5089,
+              "version": "3.3.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Jellyfin MPV Shim",
@@ -196488,7 +198877,12 @@ SUPPORT_CHARTS = {
         },
         "4624": {
           "id": 4624,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5092,
+              "version": "0.12.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "NetPad",
@@ -196517,7 +198911,12 @@ SUPPORT_CHARTS = {
         },
         "4625": {
           "id": 4625,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5093,
+              "version": "0.12.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "NetPad vNext",
@@ -196546,7 +198945,12 @@ SUPPORT_CHARTS = {
         },
         "4626": {
           "id": 4626,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5094,
+              "version": "0.10.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Mayo",
@@ -196575,7 +198979,12 @@ SUPPORT_CHARTS = {
         },
         "4627": {
           "id": 4627,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5095,
+              "version": "3.3.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Gaphor",
@@ -196604,7 +199013,12 @@ SUPPORT_CHARTS = {
         },
         "4628": {
           "id": 4628,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5096,
+              "version": "1.9.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Money Manager EX",
@@ -196633,7 +199047,12 @@ SUPPORT_CHARTS = {
         },
         "4631": {
           "id": 4631,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5099,
+              "version": "5.13.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "win-vind",
@@ -196662,7 +199081,12 @@ SUPPORT_CHARTS = {
         },
         "4634": {
           "id": 4634,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5102,
+              "version": "2.5.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "muffon",
@@ -196691,7 +199115,12 @@ SUPPORT_CHARTS = {
         },
         "4635": {
           "id": 4635,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5103,
+              "version": "3.0.6699"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Far Manager 3",
@@ -196720,7 +199149,12 @@ SUPPORT_CHARTS = {
         },
         "4639": {
           "id": 4639,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5107,
+              "version": "4.1.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "RunJS",
@@ -196749,7 +199183,12 @@ SUPPORT_CHARTS = {
         },
         "4641": {
           "id": 4641,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5110,
+              "version": "1.4.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Dune 3D",
@@ -196778,7 +199217,12 @@ SUPPORT_CHARTS = {
         },
         "4643": {
           "id": 4643,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5112,
+              "version": "5.7.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "KeyStore Explorer",
@@ -196807,7 +199251,12 @@ SUPPORT_CHARTS = {
         },
         "4646": {
           "id": 4646,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5116,
+              "version": "2.1.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "sleek",
@@ -196870,7 +199319,12 @@ SUPPORT_CHARTS = {
         },
         "4650": {
           "id": 4650,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5120,
+              "version": "1.6.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "OpenComic",
@@ -196899,7 +199353,12 @@ SUPPORT_CHARTS = {
         },
         "4654": {
           "id": 4654,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5124,
+              "version": "2.2.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Kalker",
@@ -196928,7 +199387,12 @@ SUPPORT_CHARTS = {
         },
         "4656": {
           "id": 4656,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5126,
+              "version": "0.21.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Microsoft Azure Export for Terraform",
@@ -196957,7 +199421,12 @@ SUPPORT_CHARTS = {
         },
         "4657": {
           "id": 4657,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5127,
+              "version": "2026.9.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Appium Inspector",
@@ -196986,7 +199455,12 @@ SUPPORT_CHARTS = {
         },
         "4658": {
           "id": 4658,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5128,
+              "version": "3.3.6.000"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Icaros",
@@ -197015,7 +199489,12 @@ SUPPORT_CHARTS = {
         },
         "4659": {
           "id": 4659,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5129,
+              "version": "2026.02-01"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Rakudo",
@@ -197080,7 +199559,12 @@ SUPPORT_CHARTS = {
         },
         "4660": {
           "id": 4660,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5130,
+              "version": "5.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "OpenAudible",
@@ -197109,7 +199593,12 @@ SUPPORT_CHARTS = {
         },
         "4662": {
           "id": 4662,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5132,
+              "version": "18.0.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "SchemaCrawler",
@@ -197138,7 +199627,12 @@ SUPPORT_CHARTS = {
         },
         "4666": {
           "id": 4666,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5136,
+              "version": "0.42.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "mpv (shinchiro build)",
@@ -197167,7 +199661,12 @@ SUPPORT_CHARTS = {
         },
         "4669": {
           "id": 4669,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5139,
+              "version": "6.2.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "ParaView",
@@ -197196,7 +199695,12 @@ SUPPORT_CHARTS = {
         },
         "4671": {
           "id": 4671,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5141,
+              "version": "0.9.7.8"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "USBip",
@@ -197259,7 +199763,12 @@ SUPPORT_CHARTS = {
         },
         "4675": {
           "id": 4675,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5148,
+              "version": "1.21.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Amethyst",
@@ -197288,7 +199797,12 @@ SUPPORT_CHARTS = {
         },
         "4676": {
           "id": 4676,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5149,
+              "version": "1.0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Scratch",
@@ -197317,7 +199831,12 @@ SUPPORT_CHARTS = {
         },
         "4677": {
           "id": 4677,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5150,
+              "version": "2.0.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "BreakTimer",
@@ -197346,7 +199865,12 @@ SUPPORT_CHARTS = {
         },
         "4678": {
           "id": 4678,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5151,
+              "version": "3.2.9"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "FFmpeg Batch AV Converter",
@@ -197375,7 +199899,12 @@ SUPPORT_CHARTS = {
         },
         "4679": {
           "id": 4679,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5152,
+              "version": "3.27.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Proton Mail Bridge",
@@ -197404,7 +199933,12 @@ SUPPORT_CHARTS = {
         },
         "4680": {
           "id": 4680,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5153,
+              "version": "0.4.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "lstr",
@@ -197433,7 +199967,12 @@ SUPPORT_CHARTS = {
         },
         "4681": {
           "id": 4681,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5154,
+              "version": "2.1.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "TuxGuitar",
@@ -197462,7 +200001,12 @@ SUPPORT_CHARTS = {
         },
         "4682": {
           "id": 4682,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5155,
+              "version": "5.31.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "WindowTop",
@@ -197491,7 +200035,12 @@ SUPPORT_CHARTS = {
         },
         "4684": {
           "id": 4684,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5157,
+              "version": "1.35.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Bdash",
@@ -197520,7 +200069,12 @@ SUPPORT_CHARTS = {
         },
         "4685": {
           "id": 4685,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5158,
+              "version": "0.2.6"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "xleak",
@@ -197549,7 +200103,12 @@ SUPPORT_CHARTS = {
         },
         "4686": {
           "id": 4686,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5159,
+              "version": "5.14.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "OpenCPN",
@@ -197578,7 +200137,12 @@ SUPPORT_CHARTS = {
         },
         "4687": {
           "id": 4687,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5160,
+              "version": "0.1.28"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Hubble.md",
@@ -197607,7 +200171,12 @@ SUPPORT_CHARTS = {
         },
         "4688": {
           "id": 4688,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5161,
+              "version": "3.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Red Panda C++",
@@ -198082,7 +200651,12 @@ SUPPORT_CHARTS = {
         },
         "4700": {
           "id": 4700,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5173,
+              "version": "0.8.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Windows App Development CLI",
@@ -199971,7 +202545,12 @@ SUPPORT_CHARTS = {
         },
         "4772": {
           "id": 4772,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5245,
+              "version": "4.4.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "MyTonWallet",
@@ -200204,7 +202783,12 @@ SUPPORT_CHARTS = {
         },
         "4781": {
           "id": 4781,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5254,
+              "version": "2.0.0.1736"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "uxplay-windows",
@@ -200539,7 +203123,12 @@ SUPPORT_CHARTS = {
         },
         "4795": {
           "id": 4795,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5268,
+              "version": "1.6.6"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Scribus",
@@ -201209,7 +203798,12 @@ SUPPORT_CHARTS = {
         },
         "4817": {
           "id": 4817,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5290,
+              "version": "3.2.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "DSC v3",
@@ -201374,7 +203968,12 @@ SUPPORT_CHARTS = {
         },
         "4823": {
           "id": 4823,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5296,
+              "version": "6.2.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "RisohEditor",
@@ -201777,7 +204376,12 @@ SUPPORT_CHARTS = {
         },
         "4843": {
           "id": 4843,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5316,
+              "version": "0.6.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Supercell Wx",
@@ -202656,7 +205260,12 @@ SUPPORT_CHARTS = {
         },
         "4894": {
           "id": 4894,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5367,
+              "version": "4.14.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "wmux",
@@ -203325,13 +205934,13 @@ SUPPORT_CHARTS = {
           ],
           "labels": [],
           "languages": [],
-          "name": "Microsoft ODBC Drive 18 for SQL Server",
+          "name": "Microsoft ODBC Driver 18 for SQL Server",
           "signatures": {
             "5447": {
               "signature": 5447,
               "product": {
                 "id": 4971,
-                "name": "Microsoft ODBC Drive 18 for SQL Server"
+                "name": "Microsoft ODBC Driver 18 for SQL Server"
               },
               "vendor": {
                 "id": 90,
@@ -203344,7 +205953,7 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Microsoft ODBC Drive 18 for SQL Server",
+              "sig_name": "Microsoft ODBC Driver 18 for SQL Server",
               "methods": {}
             }
           }
@@ -203393,13 +206002,13 @@ SUPPORT_CHARTS = {
           ],
           "labels": [],
           "languages": [],
-          "name": "Microsoft ODBC Drive 17 for SQL Server",
+          "name": "Microsoft ODBC Driver 17 for SQL Server",
           "signatures": {
             "5453": {
               "signature": 5453,
               "product": {
                 "id": 4977,
-                "name": "Microsoft ODBC Drive 17 for SQL Server"
+                "name": "Microsoft ODBC Driver 17 for SQL Server"
               },
               "vendor": {
                 "id": 90,
@@ -203412,7 +206021,75 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Microsoft ODBC Drive 17 for SQL Server",
+              "sig_name": "Microsoft ODBC Driver 17 for SQL Server",
+              "methods": {}
+            }
+          }
+        },
+        "4987": {
+          "id": 4987,
+          "tested_points": [
+            {
+              "signature": 5463,
+              "version": "2.24"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "SysManage Agent",
+          "signatures": {
+            "5463": {
+              "signature": 5463,
+              "product": {
+                "id": 4987,
+                "name": "SysManage Agent"
+              },
+              "vendor": {
+                "id": 3020,
+                "name": "SysManage"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "SysManage Agent",
+              "methods": {}
+            }
+          }
+        },
+        "4988": {
+          "id": 4988,
+          "tested_points": [
+            {
+              "signature": 5464,
+              "version": "1.1.5"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "KiT",
+          "signatures": {
+            "5464": {
+              "signature": 5464,
+              "product": {
+                "id": 4988,
+                "name": "KiT"
+              },
+              "vendor": {
+                "id": 3021,
+                "name": "MK1 Enterprise"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "KiT",
               "methods": {}
             }
           }
@@ -203447,6 +206124,40 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "Tenorshare Fix Genius",
+              "methods": {}
+            }
+          }
+        },
+        "4995": {
+          "id": 4995,
+          "tested_points": [
+            {
+              "signature": 5471,
+              "version": "0.8.1+bc09071714d210690b2b5696098452ce29b93e9b"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Codex Usage Meter for Windows",
+          "signatures": {
+            "5471": {
+              "signature": 5471,
+              "product": {
+                "id": 4995,
+                "name": "Codex Usage Meter for Windows"
+              },
+              "vendor": {
+                "id": 3027,
+                "name": "aesgalexis"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Codex Usage Meter for Windows",
               "methods": {}
             }
           }
@@ -203487,6 +206198,278 @@ SUPPORT_CHARTS = {
             }
           }
         },
+        "5001": {
+          "id": 5001,
+          "tested_points": [
+            {
+              "signature": 5477,
+              "version": "1.0.8.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Markdown Viewer",
+          "signatures": {
+            "5477": {
+              "signature": 5477,
+              "product": {
+                "id": 5001,
+                "name": "Markdown Viewer"
+              },
+              "vendor": {
+                "id": 3033,
+                "name": "ElgibeSolutions"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Markdown Viewer",
+              "methods": {}
+            }
+          }
+        },
+        "5002": {
+          "id": 5002,
+          "tested_points": [
+            {
+              "signature": 5478,
+              "version": "1.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "SysRecon Pro",
+          "signatures": {
+            "5478": {
+              "signature": 5478,
+              "product": {
+                "id": 5002,
+                "name": "SysRecon Pro"
+              },
+              "vendor": {
+                "id": 3034,
+                "name": "Altamash Khan"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "SysRecon Pro",
+              "methods": {}
+            }
+          }
+        },
+        "5003": {
+          "id": 5003,
+          "tested_points": [
+            {
+              "signature": 5479,
+              "version": "0.3.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "print-util",
+          "signatures": {
+            "5479": {
+              "signature": 5479,
+              "product": {
+                "id": 5003,
+                "name": "print-util"
+              },
+              "vendor": {
+                "id": 3035,
+                "name": "DMS-AI"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "print-util",
+              "methods": {}
+            }
+          }
+        },
+        "5006": {
+          "id": 5006,
+          "tested_points": [
+            {
+              "signature": 5482,
+              "version": "0.1.2"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "LocalDock",
+          "signatures": {
+            "5482": {
+              "signature": 5482,
+              "product": {
+                "id": 5006,
+                "name": "LocalDock"
+              },
+              "vendor": {
+                "id": 3038,
+                "name": "Daiven Reyes"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "LocalDock",
+              "methods": {}
+            }
+          }
+        },
+        "5007": {
+          "id": 5007,
+          "tested_points": [
+            {
+              "signature": 5483,
+              "version": "1.0.1-alpha"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "ard",
+          "signatures": {
+            "5483": {
+              "signature": 5483,
+              "product": {
+                "id": 5007,
+                "name": "ard"
+              },
+              "vendor": {
+                "id": 3039,
+                "name": "mlt-hub"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "ard",
+              "methods": {}
+            }
+          }
+        },
+        "5027": {
+          "id": 5027,
+          "tested_points": [
+            {
+              "signature": 5503,
+              "version": "7.4.8"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Zabbix Agent 2",
+          "signatures": {
+            "5503": {
+              "signature": 5503,
+              "product": {
+                "id": 5027,
+                "name": "Zabbix Agent 2"
+              },
+              "vendor": {
+                "id": 1786,
+                "name": "Zabbix LLC"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Zabbix Agent 2",
+              "methods": {}
+            }
+          }
+        },
+        "5028": {
+          "id": 5028,
+          "tested_points": [
+            {
+              "signature": 5504,
+              "version": "8.9.10"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "AnyLogic Personal Learning Edition",
+          "signatures": {
+            "5504": {
+              "signature": 5504,
+              "product": {
+                "id": 5028,
+                "name": "AnyLogic Personal Learning Edition"
+              },
+              "vendor": {
+                "id": 3053,
+                "name": "AnyLogic North America"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "AnyLogic Personal Learning Edition",
+              "methods": {}
+            }
+          }
+        },
+        "5029": {
+          "id": 5029,
+          "tested_points": [
+            {
+              "signature": 5505,
+              "version": "8.9.10"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "AnyLogic University",
+          "signatures": {
+            "5505": {
+              "signature": 5505,
+              "product": {
+                "id": 5029,
+                "name": "AnyLogic University"
+              },
+              "vendor": {
+                "id": 3053,
+                "name": "AnyLogic North America"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "AnyLogic University",
+              "methods": {}
+            }
+          }
+        },
         "503": {
           "id": 503,
           "tested_points": [
@@ -203517,6 +206500,1464 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "Zip Repair Tool",
+              "methods": {}
+            }
+          }
+        },
+        "5030": {
+          "id": 5030,
+          "tested_points": [
+            {
+              "signature": 5506,
+              "version": "8.9.10"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "AnyLogic Professional",
+          "signatures": {
+            "5506": {
+              "signature": 5506,
+              "product": {
+                "id": 5030,
+                "name": "AnyLogic Professional"
+              },
+              "vendor": {
+                "id": 3053,
+                "name": "AnyLogic North America"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "AnyLogic Professional",
+              "methods": {}
+            }
+          }
+        },
+        "5036": {
+          "id": 5036,
+          "tested_points": [
+            {
+              "signature": 5512,
+              "version": "5.3.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "quobyte-client",
+          "signatures": {
+            "5512": {
+              "signature": 5512,
+              "product": {
+                "id": 5036,
+                "name": "quobyte-client"
+              },
+              "vendor": {
+                "id": 3057,
+                "name": "Quobyte Inc."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "quobyte-client",
+              "methods": {}
+            }
+          }
+        },
+        "5037": {
+          "id": 5037,
+          "tested_points": [
+            {
+              "signature": 5514,
+              "version": "10.0.15+8e0f8ed2312954727f8919d7d1c2f78b483b4ee7"
+            },
+            {
+              "signature": 5515,
+              "version": "10.0.15+8e0f8ed2312954727f8919d7d1c2f78b483b4ee7"
+            },
+            {
+              "signature": 5516,
+              "version": "10.0.15+8e0f8ed2312954727f8919d7d1c2f78b483b4ee7"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Microsoft ASP.NET Core Runtime 10.0",
+          "signatures": {
+            "5514": {
+              "signature": 5514,
+              "product": {
+                "id": 5037,
+                "name": "Microsoft ASP.NET Core Runtime 10.0"
+              },
+              "vendor": {
+                "id": 90,
+                "name": "Microsoft Corporation"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "Microsoft ASP.NET Core Runtime 10.0 (arm64)",
+              "methods": {
+                "constant": {
+                  "101": {
+                    "id": 101,
+                    "code": -11,
+                    "name": "GetRunningState"
+                  },
+                  "102": {
+                    "id": 102,
+                    "code": -11,
+                    "name": "Run"
+                  },
+                  "103": {
+                    "id": 103,
+                    "code": -11,
+                    "name": "TerminateProcesses"
+                  }
+                },
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5515": {
+              "signature": 5515,
+              "product": {
+                "id": 5037,
+                "name": "Microsoft ASP.NET Core Runtime 10.0"
+              },
+              "vendor": {
+                "id": 90,
+                "name": "Microsoft Corporation"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "Microsoft ASP.NET Core Runtime 10.0 (x64)",
+              "methods": {
+                "constant": {
+                  "101": {
+                    "id": 101,
+                    "code": -11,
+                    "name": "GetRunningState"
+                  },
+                  "102": {
+                    "id": 102,
+                    "code": -11,
+                    "name": "Run"
+                  },
+                  "103": {
+                    "id": 103,
+                    "code": -11,
+                    "name": "TerminateProcesses"
+                  }
+                },
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5516": {
+              "signature": 5516,
+              "product": {
+                "id": 5037,
+                "name": "Microsoft ASP.NET Core Runtime 10.0"
+              },
+              "vendor": {
+                "id": 90,
+                "name": "Microsoft Corporation"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "Microsoft ASP.NET Core Runtime 10.0 (x86)",
+              "methods": {
+                "constant": {
+                  "101": {
+                    "id": 101,
+                    "code": -11,
+                    "name": "GetRunningState"
+                  },
+                  "102": {
+                    "id": 102,
+                    "code": -11,
+                    "name": "Run"
+                  },
+                  "103": {
+                    "id": 103,
+                    "code": -11,
+                    "name": "TerminateProcesses"
+                  }
+                },
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "5038": {
+          "id": 5038,
+          "tested_points": [
+            {
+              "signature": 5517,
+              "version": "10.0.15-servicing.26529.108+8e0f8ed2312954727f8919d7d1c2f78b483b4ee7"
+            },
+            {
+              "signature": 5518,
+              "version": "10.0.15-servicing.26529.108+8e0f8ed2312954727f8919d7d1c2f78b483b4ee7"
+            },
+            {
+              "signature": 5519,
+              "version": "10.0.15-servicing.26529.108+8e0f8ed2312954727f8919d7d1c2f78b483b4ee7"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Microsoft .NET Desktop Runtime 10.0",
+          "signatures": {
+            "5517": {
+              "signature": 5517,
+              "product": {
+                "id": 5038,
+                "name": "Microsoft .NET Desktop Runtime 10.0"
+              },
+              "vendor": {
+                "id": 90,
+                "name": "Microsoft Corporation"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "Microsoft .NET Desktop Runtime 10.0 (arm64)",
+              "methods": {
+                "constant": {
+                  "101": {
+                    "id": 101,
+                    "code": -11,
+                    "name": "GetRunningState"
+                  },
+                  "102": {
+                    "id": 102,
+                    "code": -11,
+                    "name": "Run"
+                  },
+                  "103": {
+                    "id": 103,
+                    "code": -11,
+                    "name": "TerminateProcesses"
+                  }
+                },
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5518": {
+              "signature": 5518,
+              "product": {
+                "id": 5038,
+                "name": "Microsoft .NET Desktop Runtime 10.0"
+              },
+              "vendor": {
+                "id": 90,
+                "name": "Microsoft Corporation"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "Microsoft .NET Desktop Runtime 10.0 (x64)",
+              "methods": {
+                "constant": {
+                  "101": {
+                    "id": 101,
+                    "code": -11,
+                    "name": "GetRunningState"
+                  },
+                  "102": {
+                    "id": 102,
+                    "code": -11,
+                    "name": "Run"
+                  },
+                  "103": {
+                    "id": 103,
+                    "code": -11,
+                    "name": "TerminateProcesses"
+                  }
+                },
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5519": {
+              "signature": 5519,
+              "product": {
+                "id": 5038,
+                "name": "Microsoft .NET Desktop Runtime 10.0"
+              },
+              "vendor": {
+                "id": 90,
+                "name": "Microsoft Corporation"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "Microsoft .NET Desktop Runtime 10.0 (x86)",
+              "methods": {
+                "constant": {
+                  "101": {
+                    "id": 101,
+                    "code": -11,
+                    "name": "GetRunningState"
+                  },
+                  "102": {
+                    "id": 102,
+                    "code": -11,
+                    "name": "Run"
+                  },
+                  "103": {
+                    "id": 103,
+                    "code": -11,
+                    "name": "TerminateProcesses"
+                  }
+                },
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "5044": {
+          "id": 5044,
+          "tested_points": [
+            {
+              "signature": 5525,
+              "version": "5.0.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Vovsoft Batch Translator",
+          "signatures": {
+            "5525": {
+              "signature": 5525,
+              "product": {
+                "id": 5044,
+                "name": "Vovsoft Batch Translator"
+              },
+              "vendor": {
+                "id": 1396,
+                "name": "VOVSOFT"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Vovsoft Batch Translator",
+              "methods": {}
+            }
+          }
+        },
+        "5050": {
+          "id": 5050,
+          "tested_points": [
+            {
+              "signature": 5531,
+              "version": "0.1.51+61"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Termalin",
+          "signatures": {
+            "5531": {
+              "signature": 5531,
+              "product": {
+                "id": 5050,
+                "name": "Termalin"
+              },
+              "vendor": {
+                "id": 3064,
+                "name": "Termalin"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Termalin",
+              "methods": {}
+            }
+          }
+        },
+        "5052": {
+          "id": 5052,
+          "tested_points": [
+            {
+              "signature": 5533,
+              "version": "1.3.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Windows AI Removal Tool",
+          "signatures": {
+            "5533": {
+              "signature": 5533,
+              "product": {
+                "id": 5052,
+                "name": "Windows AI Removal Tool"
+              },
+              "vendor": {
+                "id": 3066,
+                "name": "waar19"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Windows AI Removal Tool",
+              "methods": {}
+            }
+          }
+        },
+        "5054": {
+          "id": 5054,
+          "tested_points": [
+            {
+              "signature": 5535,
+              "version": "6.0 patchlevel 4"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "gnuplot",
+          "signatures": {
+            "5535": {
+              "signature": 5535,
+              "product": {
+                "id": 5054,
+                "name": "gnuplot"
+              },
+              "vendor": {
+                "id": 3068,
+                "name": "gnuplot development team"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "gnuplot",
+              "methods": {}
+            }
+          }
+        },
+        "5055": {
+          "id": 5055,
+          "tested_points": [
+            {
+              "signature": 5536,
+              "version": "0.7.4.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Arroxy",
+          "signatures": {
+            "5536": {
+              "signature": 5536,
+              "product": {
+                "id": 5055,
+                "name": "Arroxy"
+              },
+              "vendor": {
+                "id": 3069,
+                "name": "Antonio Orionus"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Arroxy",
+              "methods": {}
+            }
+          }
+        },
+        "5056": {
+          "id": 5056,
+          "tested_points": [
+            {
+              "signature": 5537,
+              "version": "4.4.3"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Electron Cash",
+          "signatures": {
+            "5537": {
+              "signature": 5537,
+              "product": {
+                "id": 5056,
+                "name": "Electron Cash"
+              },
+              "vendor": {
+                "id": 3070,
+                "name": "Electron Cash LLC"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Electron Cash",
+              "methods": {}
+            }
+          }
+        },
+        "5057": {
+          "id": 5057,
+          "tested_points": [
+            {
+              "signature": 5538,
+              "version": "1.1.16"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "WIC for HEIC",
+          "signatures": {
+            "5538": {
+              "signature": 5538,
+              "product": {
+                "id": 5057,
+                "name": "WIC for HEIC"
+              },
+              "vendor": {
+                "id": 3071,
+                "name": "prsyahmi"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "WIC for HEIC",
+              "methods": {}
+            }
+          }
+        },
+        "5058": {
+          "id": 5058,
+          "tested_points": [
+            {
+              "signature": 5539,
+              "version": "2.17.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "grocy-desktop",
+          "signatures": {
+            "5539": {
+              "signature": 5539,
+              "product": {
+                "id": 5058,
+                "name": "grocy-desktop"
+              },
+              "vendor": {
+                "id": 3072,
+                "name": "Bernd Bestel"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "grocy-desktop",
+              "methods": {}
+            }
+          }
+        },
+        "5059": {
+          "id": 5059,
+          "tested_points": [
+            {
+              "signature": 5540,
+              "version": "42.6.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Horosa",
+          "signatures": {
+            "5540": {
+              "signature": 5540,
+              "product": {
+                "id": 5059,
+                "name": "Horosa"
+              },
+              "vendor": {
+                "id": 3073,
+                "name": "Horace-Maxwell"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Horosa",
+              "methods": {}
+            }
+          }
+        },
+        "5060": {
+          "id": 5060,
+          "tested_points": [
+            {
+              "signature": 5541,
+              "version": "4.4.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Stevedore",
+          "signatures": {
+            "5541": {
+              "signature": 5541,
+              "product": {
+                "id": 5060,
+                "name": "Stevedore"
+              },
+              "vendor": {
+                "id": 3074,
+                "name": "Marat Radchenko"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Stevedore",
+              "methods": {}
+            }
+          }
+        },
+        "5062": {
+          "id": 5062,
+          "tested_points": [
+            {
+              "signature": 5543,
+              "version": "3.3.4"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "CorvusSKK",
+          "signatures": {
+            "5543": {
+              "signature": 5543,
+              "product": {
+                "id": 5062,
+                "name": "CorvusSKK"
+              },
+              "vendor": {
+                "id": 3076,
+                "name": "nathancorvussolis"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "CorvusSKK",
+              "methods": {}
+            }
+          }
+        },
+        "5064": {
+          "id": 5064,
+          "tested_points": [
+            {
+              "signature": 5545,
+              "version": "3.31.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "binjr",
+          "signatures": {
+            "5545": {
+              "signature": 5545,
+              "product": {
+                "id": 5064,
+                "name": "binjr"
+              },
+              "vendor": {
+                "id": 3078,
+                "name": "binjr"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "binjr",
+              "methods": {}
+            }
+          }
+        },
+        "5065": {
+          "id": 5065,
+          "tested_points": [
+            {
+              "signature": 5546,
+              "version": "27.03.70"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Elisa",
+          "signatures": {
+            "5546": {
+              "signature": 5546,
+              "product": {
+                "id": 5065,
+                "name": "Elisa"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Elisa",
+              "methods": {}
+            }
+          }
+        },
+        "5067": {
+          "id": 5067,
+          "tested_points": [
+            {
+              "signature": 5548,
+              "version": "1.1.6"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Proton Authenticator",
+          "signatures": {
+            "5548": {
+              "signature": 5548,
+              "product": {
+                "id": 5067,
+                "name": "Proton Authenticator"
+              },
+              "vendor": {
+                "id": 2744,
+                "name": "Proton AG"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Proton Authenticator",
+              "methods": {}
+            }
+          }
+        },
+        "5068": {
+          "id": 5068,
+          "tested_points": [
+            {
+              "signature": 5549,
+              "version": "8.8"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Primecount",
+          "signatures": {
+            "5549": {
+              "signature": 5549,
+              "product": {
+                "id": 5068,
+                "name": "Primecount"
+              },
+              "vendor": {
+                "id": 2781,
+                "name": "Kim Walisch"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Primecount",
+              "methods": {}
+            }
+          }
+        },
+        "5070": {
+          "id": 5070,
+          "tested_points": [
+            {
+              "signature": 5551,
+              "version": "4.5.3.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "LeafView",
+          "signatures": {
+            "5551": {
+              "signature": 5551,
+              "product": {
+                "id": 5070,
+                "name": "LeafView"
+              },
+              "vendor": {
+                "id": 3081,
+                "name": "sprout2000"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "LeafView",
+              "methods": {}
+            }
+          }
+        },
+        "5071": {
+          "id": 5071,
+          "tested_points": [
+            {
+              "signature": 5552,
+              "version": "1.1.0.14"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Streamlink",
+          "signatures": {
+            "5552": {
+              "signature": 5552,
+              "product": {
+                "id": 5071,
+                "name": "Streamlink"
+              },
+              "vendor": {
+                "id": 3082,
+                "name": "Streamlink"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Streamlink",
+              "methods": {}
+            }
+          }
+        },
+        "5072": {
+          "id": 5072,
+          "tested_points": [
+            {
+              "signature": 5553,
+              "version": "0.23.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Oryxis",
+          "signatures": {
+            "5553": {
+              "signature": 5553,
+              "product": {
+                "id": 5072,
+                "name": "Oryxis"
+              },
+              "vendor": {
+                "id": 3083,
+                "name": "Wilson Glasser"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Oryxis",
+              "methods": {}
+            }
+          }
+        },
+        "5073": {
+          "id": 5073,
+          "tested_points": [
+            {
+              "signature": 5554,
+              "version": "26.4"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Python Install Manager",
+          "signatures": {
+            "5554": {
+              "signature": 5554,
+              "product": {
+                "id": 5073,
+                "name": "Python Install Manager"
+              },
+              "vendor": {
+                "id": 555,
+                "name": "Python Software Foundation"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Python Install Manager",
+              "methods": {}
+            }
+          }
+        },
+        "5074": {
+          "id": 5074,
+          "tested_points": [
+            {
+              "signature": 5555,
+              "version": "1.21.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Kreya",
+          "signatures": {
+            "5555": {
+              "signature": 5555,
+              "product": {
+                "id": 5074,
+                "name": "Kreya"
+              },
+              "vendor": {
+                "id": 3084,
+                "name": "riok GmbH"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Kreya",
+              "methods": {}
+            }
+          }
+        },
+        "5075": {
+          "id": 5075,
+          "tested_points": [
+            {
+              "signature": 5556,
+              "version": "14.1+24b61cf0a652a9432ba284ba2df040a0e878bd8b"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Lunacy",
+          "signatures": {
+            "5556": {
+              "signature": 5556,
+              "product": {
+                "id": 5075,
+                "name": "Lunacy"
+              },
+              "vendor": {
+                "id": 3085,
+                "name": "Icons8"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Lunacy",
+              "methods": {}
+            }
+          }
+        },
+        "5076": {
+          "id": 5076,
+          "tested_points": [
+            {
+              "signature": 5557,
+              "version": "0.3.3"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "LeopardWM",
+          "signatures": {
+            "5557": {
+              "signature": 5557,
+              "product": {
+                "id": 5076,
+                "name": "LeopardWM"
+              },
+              "vendor": {
+                "id": 3086,
+                "name": "jcardama"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "LeopardWM",
+              "methods": {}
+            }
+          }
+        },
+        "5078": {
+          "id": 5078,
+          "tested_points": [
+            {
+              "signature": 5559,
+              "version": "1.4"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Win11 Toggle Rounded Corners",
+          "signatures": {
+            "5559": {
+              "signature": 5559,
+              "product": {
+                "id": 5078,
+                "name": "Win11 Toggle Rounded Corners"
+              },
+              "vendor": {
+                "id": 3088,
+                "name": "Rich Ayr"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Win11 Toggle Rounded Corners",
               "methods": {}
             }
           }
@@ -203626,6 +208067,2822 @@ SUPPORT_CHARTS = {
             }
           }
         },
+        "5080": {
+          "id": 5080,
+          "tested_points": [
+            {
+              "signature": 5561,
+              "version": "1.2.896.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Session Manager Plugin",
+          "signatures": {
+            "5561": {
+              "signature": 5561,
+              "product": {
+                "id": 5080,
+                "name": "Session Manager Plugin"
+              },
+              "vendor": {
+                "id": 2433,
+                "name": "Amazon Web Services"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Session Manager Plugin",
+              "methods": {}
+            }
+          }
+        },
+        "5081": {
+          "id": 5081,
+          "tested_points": [
+            {
+              "signature": 5562,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "pyzo",
+          "signatures": {
+            "5562": {
+              "signature": 5562,
+              "product": {
+                "id": 5081,
+                "name": "pyzo"
+              },
+              "vendor": {
+                "id": 3090,
+                "name": "The Pyzo team"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "pyzo",
+              "methods": {}
+            }
+          }
+        },
+        "5082": {
+          "id": 5082,
+          "tested_points": [
+            {
+              "signature": 5563,
+              "version": "2026.4.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Bitwarden Directory Connector",
+          "signatures": {
+            "5563": {
+              "signature": 5563,
+              "product": {
+                "id": 5082,
+                "name": "Bitwarden Directory Connector"
+              },
+              "vendor": {
+                "id": 2058,
+                "name": "Bitwarden Inc."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Bitwarden Directory Connector",
+              "methods": {}
+            }
+          }
+        },
+        "5084": {
+          "id": 5084,
+          "tested_points": [
+            {
+              "signature": 5565,
+              "version": "0.8.4.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "StartLive",
+          "signatures": {
+            "5565": {
+              "signature": 5565,
+              "product": {
+                "id": 5084,
+                "name": "StartLive"
+              },
+              "vendor": {
+                "id": 3092,
+                "name": "Radekyspec"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "StartLive",
+              "methods": {}
+            }
+          }
+        },
+        "5085": {
+          "id": 5085,
+          "tested_points": [
+            {
+              "signature": 5566,
+              "version": "1.9.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Haruna",
+          "signatures": {
+            "5566": {
+              "signature": 5566,
+              "product": {
+                "id": 5085,
+                "name": "Haruna"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Haruna",
+              "methods": {}
+            }
+          }
+        },
+        "5086": {
+          "id": 5086,
+          "tested_points": [
+            {
+              "signature": 5567,
+              "version": "3.5.1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Synergy (64-bit)",
+          "signatures": {
+            "5567": {
+              "signature": 5567,
+              "product": {
+                "id": 5086,
+                "name": "Synergy (64-bit)"
+              },
+              "vendor": {
+                "id": 3093,
+                "name": "Symless Ltd"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Synergy (64-bit)",
+              "methods": {}
+            }
+          }
+        },
+        "5088": {
+          "id": 5088,
+          "tested_points": [
+            {
+              "signature": 5569,
+              "version": "4.3.8+d7aaa2499420d21499432adeaaf41c012fc30f75"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "CubePDF Utility",
+          "signatures": {
+            "5569": {
+              "signature": 5569,
+              "product": {
+                "id": 5088,
+                "name": "CubePDF Utility"
+              },
+              "vendor": {
+                "id": 3095,
+                "name": "CubeSoft"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "CubePDF Utility",
+              "methods": {}
+            }
+          }
+        },
+        "5089": {
+          "id": 5089,
+          "tested_points": [
+            {
+              "signature": 5570,
+              "version": "42.2.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "PaperQuay",
+          "signatures": {
+            "5570": {
+              "signature": 5570,
+              "product": {
+                "id": 5089,
+                "name": "PaperQuay"
+              },
+              "vendor": {
+                "id": 3096,
+                "name": "paperquay"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "PaperQuay",
+              "methods": {}
+            }
+          }
+        },
+        "5091": {
+          "id": 5091,
+          "tested_points": [
+            {
+              "signature": 5572,
+              "version": "0.1.3+c3b69ead3b0f6909dd85ad9e2ac6cab84d1bb808"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "WebSearchShortcut",
+          "signatures": {
+            "5572": {
+              "signature": 5572,
+              "product": {
+                "id": 5091,
+                "name": "WebSearchShortcut"
+              },
+              "vendor": {
+                "id": 3098,
+                "name": "Riri"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "WebSearchShortcut",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture.name": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture.bitness": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "language.code": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "language.name": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": "First script. AppX/MSIX package (winget Riri.WebSearchShortcut) with no Uninstall-hive entry; version read from the main binary's embedded ProductVersion string via C.File_GetVersion, matching this signature's tested_points ground truth."
+                    },
+                    "name": "GetVersion"
+                  },
+                  "101": {
+                    "id": 101,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "running": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": "First script. Process-name match via PROCESS.isRunning([\"WebSearchShortcut.exe\"]); product process is short-lived by design (DCOM server idle-exit) but the script correctly tracks whatever the true state is at invocation time."
+                    },
+                    "name": "GetRunningState"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "5092": {
+          "id": 5092,
+          "tested_points": [
+            {
+              "signature": 5573,
+              "version": "2.6.14"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "PHD 2",
+          "signatures": {
+            "5573": {
+              "signature": 5573,
+              "product": {
+                "id": 5092,
+                "name": "PHD 2"
+              },
+              "vendor": {
+                "id": 3099,
+                "name": "Open PHD Guiding"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "PHD 2",
+              "methods": {}
+            }
+          }
+        },
+        "5093": {
+          "id": 5093,
+          "tested_points": [
+            {
+              "signature": 5574,
+              "version": "1.0.0+e3b9e4a10d9275a581c0af8bd4ff6cc9b54888cd"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Nagi",
+          "signatures": {
+            "5574": {
+              "signature": 5574,
+              "product": {
+                "id": 5093,
+                "name": "Nagi"
+              },
+              "vendor": {
+                "id": 3100,
+                "name": "Anthonyy232"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Nagi",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "version": true,
+                        "architecture.name": true,
+                        "architecture.bitness": true,
+                        "language.code": true,
+                        "language.name": true,
+                        "channel": false,
+                        "release": false
+                      },
+                      "admin_required": false,
+                      "notes": "First script for (5574, 100). Reproduces and fixes MDESDK-14222: signature has no methods entries at all, so the engine's generic fallback answered WAAPI_ERROR_NOT_FOUND (no uninstall registry entry exists — the product ships only as an MSIX/AppX package via winget). Version is now sourced from the package's own AppModel\\PackageRepository\\Packages registration (matches the app's own About/Settings page: 2.0.0.0), falling back to the main exe's file version only as a last resort. Verified in all 3 privilege modes (user/admin/service)."
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "5096": {
+          "id": 5096,
+          "tested_points": [
+            {
+              "signature": 5577,
+              "version": "26.08.3"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Filelight",
+          "signatures": {
+            "5577": {
+              "signature": 5577,
+              "product": {
+                "id": 5096,
+                "name": "Filelight"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Filelight",
+              "methods": {}
+            }
+          }
+        },
+        "5097": {
+          "id": 5097,
+          "tested_points": [
+            {
+              "signature": 5578,
+              "version": "2.2.0+38e0d5a18271e43bda675275067871f8bbb2254d"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "grate",
+          "signatures": {
+            "5578": {
+              "signature": 5578,
+              "product": {
+                "id": 5097,
+                "name": "grate"
+              },
+              "vendor": {
+                "id": 3102,
+                "name": "erikbra"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "grate",
+              "methods": {}
+            }
+          }
+        },
+        "5098": {
+          "id": 5098,
+          "tested_points": [],
+          "labels": [],
+          "languages": [],
+          "name": "Tray Weather",
+          "signatures": {
+            "5579": {
+              "signature": 5579,
+              "product": {
+                "id": 5098,
+                "name": "Tray Weather"
+              },
+              "vendor": {
+                "id": 3103,
+                "name": "Felix de las Pozas Alvarez"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Tray Weather",
+              "methods": {}
+            }
+          }
+        },
+        "5099": {
+          "id": 5099,
+          "tested_points": [
+            {
+              "signature": 5580,
+              "version": "2.5.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Armbian Imager",
+          "signatures": {
+            "5580": {
+              "signature": 5580,
+              "product": {
+                "id": 5099,
+                "name": "Armbian Imager"
+              },
+              "vendor": {
+                "id": 3104,
+                "name": "Armbian"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Armbian Imager",
+              "methods": {}
+            }
+          }
+        },
+        "5100": {
+          "id": 5100,
+          "tested_points": [
+            {
+              "signature": 5581,
+              "version": "27.0.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Advantage Scope",
+          "signatures": {
+            "5581": {
+              "signature": 5581,
+              "product": {
+                "id": 5100,
+                "name": "Advantage Scope"
+              },
+              "vendor": {
+                "id": 3105,
+                "name": "Littleton Robotics"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Advantage Scope",
+              "methods": {}
+            }
+          }
+        },
+        "5101": {
+          "id": 5101,
+          "tested_points": [
+            {
+              "signature": 5582,
+              "version": "2.3.104.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Zeta Resource Editor",
+          "signatures": {
+            "5582": {
+              "signature": 5582,
+              "product": {
+                "id": 5101,
+                "name": "Zeta Resource Editor"
+              },
+              "vendor": {
+                "id": 3106,
+                "name": "Zeta Software GmbH"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Zeta Resource Editor",
+              "methods": {}
+            }
+          }
+        },
+        "5102": {
+          "id": 5102,
+          "tested_points": [
+            {
+              "signature": 5583,
+              "version": "3.9.3.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Kiwix JS",
+          "signatures": {
+            "5583": {
+              "signature": 5583,
+              "product": {
+                "id": 5102,
+                "name": "Kiwix JS"
+              },
+              "vendor": {
+                "id": 3107,
+                "name": "Kiwix"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Kiwix JS",
+              "methods": {}
+            }
+          }
+        },
+        "5103": {
+          "id": 5103,
+          "tested_points": [
+            {
+              "signature": 5584,
+              "version": "3.9.5.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Wikivoyage by Kiwix",
+          "signatures": {
+            "5584": {
+              "signature": 5584,
+              "product": {
+                "id": 5103,
+                "name": "Wikivoyage by Kiwix"
+              },
+              "vendor": {
+                "id": 3107,
+                "name": "Kiwix"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Wikivoyage by Kiwix",
+              "methods": {}
+            }
+          }
+        },
+        "5104": {
+          "id": 5104,
+          "tested_points": [
+            {
+              "signature": 5585,
+              "version": "stable-3.8.5"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "KStars Desktop Planetarium",
+          "signatures": {
+            "5585": {
+              "signature": 5585,
+              "product": {
+                "id": 5104,
+                "name": "KStars Desktop Planetarium"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "KStars Desktop Planetarium",
+              "methods": {}
+            }
+          }
+        },
+        "5105": {
+          "id": 5105,
+          "tested_points": [
+            {
+              "signature": 5586,
+              "version": "1.4.0+7502ca8b1eb97960f4d11fc13ed99aaf85f915a4"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Profile Explorer",
+          "signatures": {
+            "5586": {
+              "signature": 5586,
+              "product": {
+                "id": 5105,
+                "name": "Profile Explorer"
+              },
+              "vendor": {
+                "id": 90,
+                "name": "Microsoft Corporation"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Profile Explorer",
+              "methods": {}
+            }
+          }
+        },
+        "5106": {
+          "id": 5106,
+          "tested_points": [
+            {
+              "signature": 5587,
+              "version": "2.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "octobuild",
+          "signatures": {
+            "5587": {
+              "signature": 5587,
+              "product": {
+                "id": 5106,
+                "name": "octobuild"
+              },
+              "vendor": {
+                "id": 3108,
+                "name": "Artem V. Navrotskiy; Marat Radchenko"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "octobuild",
+              "methods": {
+                "manageability": {
+                  "101": {
+                    "id": 101,
+                    "meta_data": {
+                      "param_support": {
+                        "input": [],
+                        "output": {
+                          "running": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetRunningState"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "5107": {
+          "id": 5107,
+          "tested_points": [
+            {
+              "signature": 5588,
+              "version": "1.5.6-1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Graylog Sidecar",
+          "signatures": {
+            "5588": {
+              "signature": 5588,
+              "product": {
+                "id": 5107,
+                "name": "Graylog Sidecar"
+              },
+              "vendor": {
+                "id": 3109,
+                "name": "Graylog Inc"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Graylog Sidecar",
+              "methods": {}
+            }
+          }
+        },
+        "5108": {
+          "id": 5108,
+          "tested_points": [
+            {
+              "signature": 5589,
+              "version": "0.8.48+565ecfd499924b9a00b20def2573abd3111d3874"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "OddSnap",
+          "signatures": {
+            "5589": {
+              "signature": 5589,
+              "product": {
+                "id": 5108,
+                "name": "OddSnap"
+              },
+              "vendor": {
+                "id": 3110,
+                "name": "JasperDevs"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "OddSnap",
+              "methods": {}
+            }
+          }
+        },
+        "5110": {
+          "id": 5110,
+          "tested_points": [
+            {
+              "signature": 5591,
+              "version": "2.1.5.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Youamp",
+          "signatures": {
+            "5591": {
+              "signature": 5591,
+              "product": {
+                "id": 5110,
+                "name": "Youamp"
+              },
+              "vendor": {
+                "id": 3112,
+                "name": "Copyright (c) 2024 Kirill Zhukov"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Youamp",
+              "methods": {}
+            }
+          }
+        },
+        "5112": {
+          "id": 5112,
+          "tested_points": [
+            {
+              "signature": 5593,
+              "version": "1.1.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Flowkeeper",
+          "signatures": {
+            "5593": {
+              "signature": 5593,
+              "product": {
+                "id": 5112,
+                "name": "Flowkeeper"
+              },
+              "vendor": {
+                "id": 3114,
+                "name": "flowkeeper.org"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Flowkeeper",
+              "methods": {}
+            }
+          }
+        },
+        "5113": {
+          "id": 5113,
+          "tested_points": [
+            {
+              "signature": 5594,
+              "version": "1.6.8+e1d9c9b75965a31268e1ce97ae82741174b8c4cb"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Noctis",
+          "signatures": {
+            "5594": {
+              "signature": 5594,
+              "product": {
+                "id": 5113,
+                "name": "Noctis"
+              },
+              "vendor": {
+                "id": 3115,
+                "name": "heartached"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Noctis",
+              "methods": {}
+            }
+          }
+        },
+        "5115": {
+          "id": 5115,
+          "tested_points": [
+            {
+              "signature": 5596,
+              "version": "3.6.3"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "WinTin++",
+          "signatures": {
+            "5596": {
+              "signature": 5596,
+              "product": {
+                "id": 5115,
+                "name": "WinTin++"
+              },
+              "vendor": {
+                "id": 3117,
+                "name": "TinTin++ Development Team"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "WinTin++",
+              "methods": {}
+            }
+          }
+        },
+        "5116": {
+          "id": 5116,
+          "tested_points": [
+            {
+              "signature": 5597,
+              "version": "6.0.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Website 2 APK Builder Pro",
+          "signatures": {
+            "5597": {
+              "signature": 5597,
+              "product": {
+                "id": 5116,
+                "name": "Website 2 APK Builder Pro"
+              },
+              "vendor": {
+                "id": 3118,
+                "name": "Goyal Softech Pvt. Ltd."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Website 2 APK Builder Pro",
+              "methods": {}
+            }
+          }
+        },
+        "5117": {
+          "id": 5117,
+          "tested_points": [
+            {
+              "signature": 5598,
+              "version": "2.9.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Blink Eye",
+          "signatures": {
+            "5598": {
+              "signature": 5598,
+              "product": {
+                "id": 5117,
+                "name": "Blink Eye"
+              },
+              "vendor": {
+                "id": 3119,
+                "name": "Noman Dhoni"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Blink Eye",
+              "methods": {}
+            }
+          }
+        },
+        "5118": {
+          "id": 5118,
+          "tested_points": [
+            {
+              "signature": 5599,
+              "version": "1.9.2"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "pandoc-plot",
+          "signatures": {
+            "5599": {
+              "signature": 5599,
+              "product": {
+                "id": 5118,
+                "name": "pandoc-plot"
+              },
+              "vendor": {
+                "id": 3120,
+                "name": "Laurent P. René de Cotret"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "pandoc-plot",
+              "methods": {}
+            }
+          }
+        },
+        "5119": {
+          "id": 5119,
+          "tested_points": [
+            {
+              "signature": 5600,
+              "version": "1.5.2"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Inkwell",
+          "signatures": {
+            "5600": {
+              "signature": 5600,
+              "product": {
+                "id": 5119,
+                "name": "Inkwell"
+              },
+              "vendor": {
+                "id": 3121,
+                "name": "4Worlds"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Inkwell",
+              "methods": {}
+            }
+          }
+        },
+        "5120": {
+          "id": 5120,
+          "tested_points": [
+            {
+              "signature": 5601,
+              "version": "0.3.5"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "OverKeys",
+          "signatures": {
+            "5601": {
+              "signature": 5601,
+              "product": {
+                "id": 5120,
+                "name": "OverKeys"
+              },
+              "vendor": {
+                "id": 3122,
+                "name": "Angelo Convento"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "OverKeys",
+              "methods": {}
+            }
+          }
+        },
+        "5121": {
+          "id": 5121,
+          "tested_points": [
+            {
+              "signature": 5602,
+              "version": "1.3.18.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Codex Account Switch",
+          "signatures": {
+            "5602": {
+              "signature": 5602,
+              "product": {
+                "id": 5121,
+                "name": "Codex Account Switch"
+              },
+              "vendor": {
+                "id": 3123,
+                "name": "Xiao Lan"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Codex Account Switch",
+              "methods": {}
+            }
+          }
+        },
+        "5122": {
+          "id": 5122,
+          "tested_points": [
+            {
+              "signature": 5603,
+              "version": "26.198.1011.0006"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Coq",
+          "signatures": {
+            "5603": {
+              "signature": 5603,
+              "product": {
+                "id": 5122,
+                "name": "Coq"
+              },
+              "vendor": {
+                "id": 3124,
+                "name": "The Coq Team"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Coq",
+              "methods": {}
+            }
+          }
+        },
+        "5123": {
+          "id": 5123,
+          "tested_points": [
+            {
+              "signature": 5604,
+              "version": "1.0.14+da1abf229011289af6255d25ff4200d1835e5a14"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "WSA System Control",
+          "signatures": {
+            "5604": {
+              "signature": 5604,
+              "product": {
+                "id": 5123,
+                "name": "WSA System Control"
+              },
+              "vendor": {
+                "id": 3125,
+                "name": "infinitepower18"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "WSA System Control",
+              "methods": {}
+            }
+          }
+        },
+        "5124": {
+          "id": 5124,
+          "tested_points": [
+            {
+              "signature": 5605,
+              "version": "2.6.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "WinMute",
+          "signatures": {
+            "5605": {
+              "signature": 5605,
+              "product": {
+                "id": 5124,
+                "name": "WinMute"
+              },
+              "vendor": {
+                "id": 3126,
+                "name": "LX-Systems"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "WinMute",
+              "methods": {}
+            }
+          }
+        },
+        "5125": {
+          "id": 5125,
+          "tested_points": [
+            {
+              "signature": 5606,
+              "version": "1.1.1786.374"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "VirtualSpace",
+          "signatures": {
+            "5606": {
+              "signature": 5606,
+              "product": {
+                "id": 5125,
+                "name": "VirtualSpace"
+              },
+              "vendor": {
+                "id": 3127,
+                "name": "newlooper.com"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "VirtualSpace",
+              "methods": {}
+            }
+          }
+        },
+        "5126": {
+          "id": 5126,
+          "tested_points": [
+            {
+              "signature": 5607,
+              "version": "12.0.1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "PDFKeeper",
+          "signatures": {
+            "5607": {
+              "signature": 5607,
+              "product": {
+                "id": 5126,
+                "name": "PDFKeeper"
+              },
+              "vendor": {
+                "id": 3128,
+                "name": "Robert F. Frasca"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "PDFKeeper",
+              "methods": {}
+            }
+          }
+        },
+        "5128": {
+          "id": 5128,
+          "tested_points": [
+            {
+              "signature": 5609,
+              "version": "2.6.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "tray-monitor",
+          "signatures": {
+            "5609": {
+              "signature": 5609,
+              "product": {
+                "id": 5128,
+                "name": "tray-monitor"
+              },
+              "vendor": {
+                "id": 3129,
+                "name": "strayge"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "tray-monitor",
+              "methods": {}
+            }
+          }
+        },
+        "5129": {
+          "id": 5129,
+          "tested_points": [
+            {
+              "signature": 5610,
+              "version": "2.24.4.20260918.1254"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Hopsan",
+          "signatures": {
+            "5610": {
+              "signature": 5610,
+              "product": {
+                "id": 5129,
+                "name": "Hopsan"
+              },
+              "vendor": {
+                "id": 3130,
+                "name": "Linköping University"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Hopsan",
+              "methods": {}
+            }
+          }
+        },
+        "5132": {
+          "id": 5132,
+          "tested_points": [
+            {
+              "signature": 5613,
+              "version": "5.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "SageThumbs 2K",
+          "signatures": {
+            "5613": {
+              "signature": 5613,
+              "product": {
+                "id": 5132,
+                "name": "SageThumbs 2K"
+              },
+              "vendor": {
+                "id": 3132,
+                "name": "LunarWerx"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "SageThumbs 2K",
+              "methods": {}
+            }
+          }
+        },
+        "5134": {
+          "id": 5134,
+          "tested_points": [
+            {
+              "signature": 5615,
+              "version": "0.5.35"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "SerialPortAssistant",
+          "signatures": {
+            "5615": {
+              "signature": 5615,
+              "product": {
+                "id": 5134,
+                "name": "SerialPortAssistant"
+              },
+              "vendor": {
+                "id": 3134,
+                "name": "KangLin studio"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "SerialPortAssistant",
+              "methods": {}
+            }
+          }
+        },
+        "5135": {
+          "id": 5135,
+          "tested_points": [
+            {
+              "signature": 5616,
+              "version": "1.7.14"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Clippy",
+          "signatures": {
+            "5616": {
+              "signature": 5616,
+              "product": {
+                "id": 5135,
+                "name": "Clippy"
+              },
+              "vendor": {
+                "id": 3135,
+                "name": "0-don"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Clippy",
+              "methods": {}
+            }
+          }
+        },
+        "5136": {
+          "id": 5136,
+          "tested_points": [
+            {
+              "signature": 5617,
+              "version": "26.11.2"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "AetherSDR",
+          "signatures": {
+            "5617": {
+              "signature": 5617,
+              "product": {
+                "id": 5136,
+                "name": "AetherSDR"
+              },
+              "vendor": {
+                "id": 3136,
+                "name": "AetherSDR Project"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "AetherSDR",
+              "methods": {}
+            }
+          }
+        },
+        "5137": {
+          "id": 5137,
+          "tested_points": [],
+          "labels": [],
+          "languages": [],
+          "name": "Soplang",
+          "signatures": {
+            "5618": {
+              "signature": 5618,
+              "product": {
+                "id": 5137,
+                "name": "Soplang"
+              },
+              "vendor": {
+                "id": 3137,
+                "name": "Soplang Software Foundation"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Soplang",
+              "methods": {}
+            }
+          }
+        },
+        "5138": {
+          "id": 5138,
+          "tested_points": [
+            {
+              "signature": 5619,
+              "version": "1.8.8.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Pixiv-MultiPlatform",
+          "signatures": {
+            "5619": {
+              "signature": 5619,
+              "product": {
+                "id": 5138,
+                "name": "Pixiv-MultiPlatform"
+              },
+              "vendor": {
+                "id": 3138,
+                "name": "kagg886"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Pixiv-MultiPlatform",
+              "methods": {}
+            }
+          }
+        },
+        "5139": {
+          "id": 5139,
+          "tested_points": [
+            {
+              "signature": 5620,
+              "version": "1.13.3"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "fedistar",
+          "signatures": {
+            "5620": {
+              "signature": 5620,
+              "product": {
+                "id": 5139,
+                "name": "fedistar"
+              },
+              "vendor": {
+                "id": 3139,
+                "name": "h3poteto"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "fedistar",
+              "methods": {}
+            }
+          }
+        },
+        "5140": {
+          "id": 5140,
+          "tested_points": [
+            {
+              "signature": 5621,
+              "version": "0.2.12"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Soia",
+          "signatures": {
+            "5621": {
+              "signature": 5621,
+              "product": {
+                "id": 5140,
+                "name": "Soia"
+              },
+              "vendor": {
+                "id": 3140,
+                "name": "FengZeng"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Soia",
+              "methods": {}
+            }
+          }
+        },
+        "5141": {
+          "id": 5141,
+          "tested_points": [
+            {
+              "signature": 5622,
+              "version": "2026.2"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Bookworm",
+          "signatures": {
+            "5622": {
+              "signature": 5622,
+              "product": {
+                "id": 5141,
+                "name": "Bookworm"
+              },
+              "vendor": {
+                "id": 3141,
+                "name": "BlindPandasTeam"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Bookworm",
+              "methods": {}
+            }
+          }
+        },
+        "5142": {
+          "id": 5142,
+          "tested_points": [
+            {
+              "signature": 5623,
+              "version": "3.2.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Rambox",
+          "signatures": {
+            "5623": {
+              "signature": 5623,
+              "product": {
+                "id": 5142,
+                "name": "Rambox"
+              },
+              "vendor": {
+                "id": 3142,
+                "name": "Rambox LLC"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Rambox",
+              "methods": {}
+            }
+          }
+        },
+        "5143": {
+          "id": 5143,
+          "tested_points": [
+            {
+              "signature": 5624,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "mozregression",
+          "signatures": {
+            "5624": {
+              "signature": 5624,
+              "product": {
+                "id": 5143,
+                "name": "mozregression"
+              },
+              "vendor": {
+                "id": 3143,
+                "name": "Mozilla"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "mozregression",
+              "methods": {}
+            }
+          }
+        },
+        "5144": {
+          "id": 5144,
+          "tested_points": [
+            {
+              "signature": 5625,
+              "version": "1.59.4"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "MongoDB Atlas CLI",
+          "signatures": {
+            "5625": {
+              "signature": 5625,
+              "product": {
+                "id": 5144,
+                "name": "MongoDB Atlas CLI"
+              },
+              "vendor": {
+                "id": 1846,
+                "name": "MongoDB, Inc."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "MongoDB Atlas CLI",
+              "methods": {}
+            }
+          }
+        },
+        "5145": {
+          "id": 5145,
+          "tested_points": [
+            {
+              "signature": 5626,
+              "version": "4.0.138.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "LaserWeb",
+          "signatures": {
+            "5626": {
+              "signature": 5626,
+              "product": {
+                "id": 5145,
+                "name": "LaserWeb"
+              },
+              "vendor": {
+                "id": 3144,
+                "name": "github.com/LaserWeb"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "LaserWeb",
+              "methods": {}
+            }
+          }
+        },
+        "5146": {
+          "id": 5146,
+          "tested_points": [
+            {
+              "signature": 5627,
+              "version": "10.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Jubler",
+          "signatures": {
+            "5627": {
+              "signature": 5627,
+              "product": {
+                "id": 5146,
+                "name": "Jubler"
+              },
+              "vendor": {
+                "id": 3145,
+                "name": "Panayotis Katsaloulis"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Jubler",
+              "methods": {}
+            }
+          }
+        },
+        "5150": {
+          "id": 5150,
+          "tested_points": [
+            {
+              "signature": 5631,
+              "version": "3.13.2"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "GitWand",
+          "signatures": {
+            "5631": {
+              "signature": 5631,
+              "product": {
+                "id": 5150,
+                "name": "GitWand"
+              },
+              "vendor": {
+                "id": 3149,
+                "name": "gitwand"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "GitWand",
+              "methods": {}
+            }
+          }
+        },
+        "5151": {
+          "id": 5151,
+          "tested_points": [
+            {
+              "signature": 5632,
+              "version": "0.14.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Moku",
+          "signatures": {
+            "5632": {
+              "signature": 5632,
+              "product": {
+                "id": 5151,
+                "name": "Moku"
+              },
+              "vendor": {
+                "id": 3150,
+                "name": "Youwes09"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Moku",
+              "methods": {}
+            }
+          }
+        },
+        "5152": {
+          "id": 5152,
+          "tested_points": [
+            {
+              "signature": 5633,
+              "version": "1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "gettext + iconv",
+          "signatures": {
+            "5633": {
+              "signature": 5633,
+              "product": {
+                "id": 5152,
+                "name": "gettext + iconv"
+              },
+              "vendor": {
+                "id": 3151,
+                "name": "Michele Locati"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "gettext + iconv",
+              "methods": {}
+            }
+          }
+        },
+        "5153": {
+          "id": 5153,
+          "tested_points": [
+            {
+              "signature": 5634,
+              "version": "2.10.1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "MiniZinc IDE",
+          "signatures": {
+            "5634": {
+              "signature": 5634,
+              "product": {
+                "id": 5153,
+                "name": "MiniZinc IDE"
+              },
+              "vendor": {
+                "id": 3152,
+                "name": "Data61 and Monash University"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "MiniZinc IDE",
+              "methods": {}
+            }
+          }
+        },
+        "5154": {
+          "id": 5154,
+          "tested_points": [
+            {
+              "signature": 5635,
+              "version": "3.9.1.0+build1492"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Alice 3",
+          "signatures": {
+            "5635": {
+              "signature": 5635,
+              "product": {
+                "id": 5154,
+                "name": "Alice 3"
+              },
+              "vendor": {
+                "id": 3153,
+                "name": "Alice Team, Carnegie Mellon University"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Alice 3",
+              "methods": {}
+            }
+          }
+        },
+        "5155": {
+          "id": 5155,
+          "tested_points": [
+            {
+              "signature": 5636,
+              "version": "1.4.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "EduMIPS64",
+          "signatures": {
+            "5636": {
+              "signature": 5636,
+              "product": {
+                "id": 5155,
+                "name": "EduMIPS64"
+              },
+              "vendor": {
+                "id": 3154,
+                "name": "EduMIPS64 Development Team"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "EduMIPS64",
+              "methods": {}
+            }
+          }
+        },
+        "5156": {
+          "id": 5156,
+          "tested_points": [
+            {
+              "signature": 5637,
+              "version": "1.5.3.5"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Elegoo Slicer",
+          "signatures": {
+            "5637": {
+              "signature": 5637,
+              "product": {
+                "id": 5156,
+                "name": "Elegoo Slicer"
+              },
+              "vendor": {
+                "id": 3155,
+                "name": "Elegoo"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Elegoo Slicer",
+              "methods": {}
+            }
+          }
+        },
+        "5158": {
+          "id": 5158,
+          "tested_points": [
+            {
+              "signature": 5639,
+              "version": "4.2.13"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Fldigi",
+          "signatures": {
+            "5639": {
+              "signature": 5639,
+              "product": {
+                "id": 5158,
+                "name": "Fldigi"
+              },
+              "vendor": {
+                "id": 3157,
+                "name": "Fldigi developers"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Fldigi",
+              "methods": {}
+            }
+          }
+        },
+        "5160": {
+          "id": 5160,
+          "tested_points": [
+            {
+              "signature": 5641,
+              "version": "0.0.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "RYCOM",
+          "signatures": {
+            "5641": {
+              "signature": 5641,
+              "product": {
+                "id": 5160,
+                "name": "RYCOM"
+              },
+              "vendor": {
+                "id": 3159,
+                "name": "rymcu"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "RYCOM",
+              "methods": {}
+            }
+          }
+        },
+        "5161": {
+          "id": 5161,
+          "tested_points": [
+            {
+              "signature": 5642,
+              "version": "3.1.77.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "PostyBirb+",
+          "signatures": {
+            "5642": {
+              "signature": 5642,
+              "product": {
+                "id": 5161,
+                "name": "PostyBirb+"
+              },
+              "vendor": {
+                "id": 3160,
+                "name": "Michael DiCarlo"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "PostyBirb+",
+              "methods": {}
+            }
+          }
+        },
+        "5162": {
+          "id": 5162,
+          "tested_points": [
+            {
+              "signature": 5643,
+              "version": "26.6.29.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Requestly",
+          "signatures": {
+            "5643": {
+              "signature": 5643,
+              "product": {
+                "id": 5162,
+                "name": "Requestly"
+              },
+              "vendor": {
+                "id": 3161,
+                "name": "BrowserStack Inc."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Requestly",
+              "methods": {}
+            }
+          }
+        },
+        "5164": {
+          "id": 5164,
+          "tested_points": [
+            {
+              "signature": 5645,
+              "version": "4.0.2"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Saladict",
+          "signatures": {
+            "5645": {
+              "signature": 5645,
+              "product": {
+                "id": 5164,
+                "name": "Saladict"
+              },
+              "vendor": {
+                "id": 3163,
+                "name": "allentown521"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Saladict",
+              "methods": {}
+            }
+          }
+        },
+        "5165": {
+          "id": 5165,
+          "tested_points": [
+            {
+              "signature": 5646,
+              "version": "4.3.1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Elephicon",
+          "signatures": {
+            "5646": {
+              "signature": 5646,
+              "product": {
+                "id": 5165,
+                "name": "Elephicon"
+              },
+              "vendor": {
+                "id": 3081,
+                "name": "sprout2000"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Elephicon",
+              "methods": {}
+            }
+          }
+        },
+        "5167": {
+          "id": 5167,
+          "tested_points": [],
+          "labels": [],
+          "languages": [],
+          "name": "Resizer 2",
+          "signatures": {
+            "5648": {
+              "signature": 5648,
+              "product": {
+                "id": 5167,
+                "name": "Resizer 2"
+              },
+              "vendor": {
+                "id": 3165,
+                "name": "Alve Svarén"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Resizer 2",
+              "methods": {}
+            }
+          }
+        },
+        "5168": {
+          "id": 5168,
+          "tested_points": [
+            {
+              "signature": 5649,
+              "version": "0.7.3"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Tributary",
+          "signatures": {
+            "5649": {
+              "signature": 5649,
+              "product": {
+                "id": 5168,
+                "name": "Tributary"
+              },
+              "vendor": {
+                "id": 3166,
+                "name": "jm2"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Tributary",
+              "methods": {}
+            }
+          }
+        },
+        "5169": {
+          "id": 5169,
+          "tested_points": [
+            {
+              "signature": 5650,
+              "version": "2027.0.0-alpha7"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Elastic",
+          "signatures": {
+            "5650": {
+              "signature": 5650,
+              "product": {
+                "id": 5169,
+                "name": "Elastic"
+              },
+              "vendor": {
+                "id": 3167,
+                "name": "Gold872"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Elastic",
+              "methods": {}
+            }
+          }
+        },
+        "5170": {
+          "id": 5170,
+          "tested_points": [
+            {
+              "signature": 5651,
+              "version": "1.4.7.5524"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Uptooda",
+          "signatures": {
+            "5651": {
+              "signature": 5651,
+              "product": {
+                "id": 5170,
+                "name": "Uptooda"
+              },
+              "vendor": {
+                "id": 3168,
+                "name": "Sergey Svistunov"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Uptooda",
+              "methods": {}
+            }
+          }
+        },
+        "5171": {
+          "id": 5171,
+          "tested_points": [
+            {
+              "signature": 5652,
+              "version": "0.0.10"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "sofast",
+          "signatures": {
+            "5652": {
+              "signature": 5652,
+              "product": {
+                "id": 5171,
+                "name": "sofast"
+              },
+              "vendor": {
+                "id": 3169,
+                "name": "sofast"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "sofast",
+              "methods": {}
+            }
+          }
+        },
+        "5172": {
+          "id": 5172,
+          "tested_points": [
+            {
+              "signature": 5653,
+              "version": "1.2026.05.05"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Scantailor-Experimental",
+          "signatures": {
+            "5653": {
+              "signature": 5653,
+              "product": {
+                "id": 5172,
+                "name": "Scantailor-Experimental"
+              },
+              "vendor": {
+                "id": 3170,
+                "name": "IPEP"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Scantailor-Experimental",
+              "methods": {}
+            }
+          }
+        },
+        "5173": {
+          "id": 5173,
+          "tested_points": [
+            {
+              "signature": 5654,
+              "version": "6.0.1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "BlueJ",
+          "signatures": {
+            "5654": {
+              "signature": 5654,
+              "product": {
+                "id": 5173,
+                "name": "BlueJ"
+              },
+              "vendor": {
+                "id": 3171,
+                "name": "BlueJ Team"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "BlueJ",
+              "methods": {}
+            }
+          }
+        },
+        "5174": {
+          "id": 5174,
+          "tested_points": [
+            {
+              "signature": 5655,
+              "version": "1.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "OmniSearch",
+          "signatures": {
+            "5655": {
+              "signature": 5655,
+              "product": {
+                "id": 5174,
+                "name": "OmniSearch"
+              },
+              "vendor": {
+                "id": 3172,
+                "name": "Pranshul Soni"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "OmniSearch",
+              "methods": {}
+            }
+          }
+        },
+        "5175": {
+          "id": 5175,
+          "tested_points": [
+            {
+              "signature": 5656,
+              "version": "1.0.0+dd44e9324fb6059b8a8a8502c838505e0ece7f36"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Subloader",
+          "signatures": {
+            "5656": {
+              "signature": 5656,
+              "product": {
+                "id": 5175,
+                "name": "Subloader"
+              },
+              "vendor": {
+                "id": 3173,
+                "name": "Valyreon"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Subloader",
+              "methods": {}
+            }
+          }
+        },
+        "5176": {
+          "id": 5176,
+          "tested_points": [
+            {
+              "signature": 5657,
+              "version": "4.0.2.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "mdview",
+          "signatures": {
+            "5657": {
+              "signature": 5657,
+              "product": {
+                "id": 5176,
+                "name": "mdview"
+              },
+              "vendor": {
+                "id": 3174,
+                "name": "Christian Dreier"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "mdview",
+              "methods": {}
+            }
+          }
+        },
+        "5178": {
+          "id": 5178,
+          "tested_points": [
+            {
+              "signature": 5659,
+              "version": "4.0.6.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "eXeLearning",
+          "signatures": {
+            "5659": {
+              "signature": 5659,
+              "product": {
+                "id": 5178,
+                "name": "eXeLearning"
+              },
+              "vendor": {
+                "id": 3176,
+                "name": "INTEF"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "eXeLearning",
+              "methods": {}
+            }
+          }
+        },
+        "5179": {
+          "id": 5179,
+          "tested_points": [
+            {
+              "signature": 5660,
+              "version": "1.27.4"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Tp-Note",
+          "signatures": {
+            "5660": {
+              "signature": 5660,
+              "product": {
+                "id": 5179,
+                "name": "Tp-Note"
+              },
+              "vendor": {
+                "id": 3177,
+                "name": "Jens Getreu"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Tp-Note",
+              "methods": {}
+            }
+          }
+        },
         "518": {
           "id": 518,
           "tested_points": [
@@ -203656,6 +210913,1887 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "McAfee Family Protection",
+              "methods": {}
+            }
+          }
+        },
+        "5180": {
+          "id": 5180,
+          "tested_points": [
+            {
+              "signature": 5661,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "ark",
+          "signatures": {
+            "5661": {
+              "signature": 5661,
+              "product": {
+                "id": 5180,
+                "name": "ark"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "ark",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": false,
+                            "_optional": false,
+                            "code": {
+                              "_supported": false,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": false,
+                              "_optional": false
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": "KDE.Ark first script. ark.exe carries no file-version resource; version comes from the Uninstall DisplayVersion. Language is not exposed by the product/file and stays the n/a default."
+                    },
+                    "name": "GetVersion"
+                  },
+                  "106": {
+                    "id": 106,
+                    "meta_data": {
+                      "param_support": {
+                        "output": {
+                          "uninstall": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": "KDE.Ark first script. Per-user winget install, UninstallString read from HKEY_CURRENT_USER only; no elevation required to read it."
+                    },
+                    "name": "GetUninstallString"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "5181": {
+          "id": 5181,
+          "tested_points": [
+            {
+              "signature": 5662,
+              "version": "26.08.3"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Umbrello",
+          "signatures": {
+            "5662": {
+              "signature": 5662,
+              "product": {
+                "id": 5181,
+                "name": "Umbrello"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Umbrello",
+              "methods": {}
+            }
+          }
+        },
+        "5183": {
+          "id": 5183,
+          "tested_points": [
+            {
+              "signature": 5664,
+              "version": "0.2.10"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Hilbert",
+          "signatures": {
+            "5664": {
+              "signature": 5664,
+              "product": {
+                "id": 5183,
+                "name": "Hilbert"
+              },
+              "vendor": {
+                "id": 3179,
+                "name": "Kazi Abu Rousan"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Hilbert",
+              "methods": {}
+            }
+          }
+        },
+        "5184": {
+          "id": 5184,
+          "tested_points": [
+            {
+              "signature": 5665,
+              "version": "0.8.2.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Foliole",
+          "signatures": {
+            "5665": {
+              "signature": 5665,
+              "product": {
+                "id": 5184,
+                "name": "Foliole"
+              },
+              "vendor": {
+                "id": 3180,
+                "name": "Foliole"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Foliole",
+              "methods": {}
+            }
+          }
+        },
+        "5186": {
+          "id": 5186,
+          "tested_points": [
+            {
+              "signature": 5667,
+              "version": "3.0.0+f67d16907405490b5c0acd8792d0bae7cdd3a8bb"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "IntuneDebugTools",
+          "signatures": {
+            "5667": {
+              "signature": 5667,
+              "product": {
+                "id": 5186,
+                "name": "IntuneDebugTools"
+              },
+              "vendor": {
+                "id": 3182,
+                "name": "MSEndpointMgr"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "IntuneDebugTools",
+              "methods": {}
+            }
+          }
+        },
+        "5187": {
+          "id": 5187,
+          "tested_points": [
+            {
+              "signature": 5668,
+              "version": "0.10.2"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "NexusPilot",
+          "signatures": {
+            "5668": {
+              "signature": 5668,
+              "product": {
+                "id": 5187,
+                "name": "NexusPilot"
+              },
+              "vendor": {
+                "id": 3183,
+                "name": "NexusPilot"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "NexusPilot",
+              "methods": {}
+            }
+          }
+        },
+        "5188": {
+          "id": 5188,
+          "tested_points": [
+            {
+              "signature": 5669,
+              "version": "1.5.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Fufu Tools",
+          "signatures": {
+            "5669": {
+              "signature": 5669,
+              "product": {
+                "id": 5188,
+                "name": "Fufu Tools"
+              },
+              "vendor": {
+                "id": 3184,
+                "name": "Duck Studio"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Fufu Tools",
+              "methods": {}
+            }
+          }
+        },
+        "5189": {
+          "id": 5189,
+          "tested_points": [
+            {
+              "signature": 5670,
+              "version": "1.6.41"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "OpenChrom",
+          "signatures": {
+            "5670": {
+              "signature": 5670,
+              "product": {
+                "id": 5189,
+                "name": "OpenChrom"
+              },
+              "vendor": {
+                "id": 3185,
+                "name": "Lablicate GmbH"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "OpenChrom",
+              "methods": {}
+            }
+          }
+        },
+        "5190": {
+          "id": 5190,
+          "tested_points": [
+            {
+              "signature": 5671,
+              "version": "3.1.11"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Multi CLI Studio",
+          "signatures": {
+            "5671": {
+              "signature": 5671,
+              "product": {
+                "id": 5190,
+                "name": "Multi CLI Studio"
+              },
+              "vendor": {
+                "id": 3186,
+                "name": "local"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Multi CLI Studio",
+              "methods": {}
+            }
+          }
+        },
+        "5191": {
+          "id": 5191,
+          "tested_points": [
+            {
+              "signature": 5672,
+              "version": "2.10.3.15"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Thetis",
+          "signatures": {
+            "5672": {
+              "signature": 5672,
+              "product": {
+                "id": 5191,
+                "name": "Thetis"
+              },
+              "vendor": {
+                "id": 3187,
+                "name": "Richie - MW0LGE"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Thetis",
+              "methods": {}
+            }
+          }
+        },
+        "5192": {
+          "id": 5192,
+          "tested_points": [
+            {
+              "signature": 5673,
+              "version": "1.16.0.5575"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Nelson",
+          "signatures": {
+            "5673": {
+              "signature": 5673,
+              "product": {
+                "id": 5192,
+                "name": "Nelson"
+              },
+              "vendor": {
+                "id": 3188,
+                "name": "Nelson numerical software (Allan CORNET)"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Nelson",
+              "methods": {
+                "manageability": {
+                  "101": {
+                    "id": 101,
+                    "meta_data": {
+                      "param_support": {
+                        "running": true
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetRunningState"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "5193": {
+          "id": 5193,
+          "tested_points": [
+            {
+              "signature": 5674,
+              "version": "10.0.0+b0f34d51fccc69fd334253924abd8d6853fad7aa"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Microsoft .NET - Windows Server Hosting 10.0",
+          "signatures": {
+            "5674": {
+              "signature": 5674,
+              "product": {
+                "id": 5193,
+                "name": "Microsoft .NET - Windows Server Hosting 10.0"
+              },
+              "vendor": {
+                "id": 90,
+                "name": "Microsoft Corporation"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "Microsoft .NET - Windows Server Hosting 10.0",
+              "methods": {
+                "constant": {
+                  "101": {
+                    "id": 101,
+                    "code": -11,
+                    "name": "GetRunningState"
+                  },
+                  "102": {
+                    "id": 102,
+                    "code": -11,
+                    "name": "Run"
+                  },
+                  "103": {
+                    "id": 103,
+                    "code": -11,
+                    "name": "TerminateProcesses"
+                  }
+                },
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "5196": {
+          "id": 5196,
+          "tested_points": [
+            {
+              "signature": 5677,
+              "version": "4.3.2611181024.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "WorkFlowy",
+          "signatures": {
+            "5677": {
+              "signature": 5677,
+              "product": {
+                "id": 5196,
+                "name": "WorkFlowy"
+              },
+              "vendor": {
+                "id": 3191,
+                "name": "WorkFlowy"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "WorkFlowy",
+              "methods": {}
+            }
+          }
+        },
+        "5197": {
+          "id": 5197,
+          "tested_points": [
+            {
+              "signature": 5678,
+              "version": "1.17.0+18f5649e285a5d13bfccaaf5c811e09fbe204bd5"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Pinny Notes",
+          "signatures": {
+            "5678": {
+              "signature": 5678,
+              "product": {
+                "id": 5197,
+                "name": "Pinny Notes"
+              },
+              "vendor": {
+                "id": 3192,
+                "name": "63BeetleSmurf"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Pinny Notes",
+              "methods": {}
+            }
+          }
+        },
+        "5198": {
+          "id": 5198,
+          "tested_points": [
+            {
+              "signature": 5679,
+              "version": "2.0.1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Luniq",
+          "signatures": {
+            "5679": {
+              "signature": 5679,
+              "product": {
+                "id": 5198,
+                "name": "Luniq"
+              },
+              "vendor": {
+                "id": 3193,
+                "name": "saraansx"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Luniq",
+              "methods": {}
+            }
+          }
+        },
+        "5199": {
+          "id": 5199,
+          "tested_points": [
+            {
+              "signature": 5680,
+              "version": "0.14.1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Nitropy",
+          "signatures": {
+            "5680": {
+              "signature": 5680,
+              "product": {
+                "id": 5199,
+                "name": "Nitropy"
+              },
+              "vendor": {
+                "id": 3194,
+                "name": "Nitrokey GmbH"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Nitropy",
+              "methods": {}
+            }
+          }
+        },
+        "5204": {
+          "id": 5204,
+          "tested_points": [
+            {
+              "signature": 5683,
+              "version": "2.7.1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Nitrokey-App",
+          "signatures": {
+            "5683": {
+              "signature": 5683,
+              "product": {
+                "id": 5204,
+                "name": "Nitrokey-App"
+              },
+              "vendor": {
+                "id": 3194,
+                "name": "Nitrokey GmbH"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Nitrokey-App",
+              "methods": {}
+            }
+          }
+        },
+        "5205": {
+          "id": 5205,
+          "tested_points": [
+            {
+              "signature": 5684,
+              "version": "2026.8.1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "SQL Schema Compare",
+          "signatures": {
+            "5684": {
+              "signature": 5684,
+              "product": {
+                "id": 5205,
+                "name": "SQL Schema Compare"
+              },
+              "vendor": {
+                "id": 3197,
+                "name": "TiCodeX"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "SQL Schema Compare",
+              "methods": {}
+            }
+          }
+        },
+        "5206": {
+          "id": 5206,
+          "tested_points": [
+            {
+              "signature": 5685,
+              "version": "2.8.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Imagine",
+          "signatures": {
+            "5685": {
+              "signature": 5685,
+              "product": {
+                "id": 5206,
+                "name": "Imagine"
+              },
+              "vendor": {
+                "id": 3198,
+                "name": "Sejin Chun"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Imagine",
+              "methods": {}
+            }
+          }
+        },
+        "5207": {
+          "id": 5207,
+          "tested_points": [
+            {
+              "signature": 5686,
+              "version": "2.43.2.39596"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "WinSSHTerm",
+          "signatures": {
+            "5686": {
+              "signature": 5686,
+              "product": {
+                "id": 5207,
+                "name": "WinSSHTerm"
+              },
+              "vendor": {
+                "id": 3199,
+                "name": "P-St Software"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "WinSSHTerm",
+              "methods": {}
+            }
+          }
+        },
+        "5208": {
+          "id": 5208,
+          "tested_points": [
+            {
+              "signature": 5687,
+              "version": "1.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "IPTV Checker",
+          "signatures": {
+            "5687": {
+              "signature": 5687,
+              "product": {
+                "id": 5208,
+                "name": "IPTV Checker"
+              },
+              "vendor": {
+                "id": 3200,
+                "name": "Kristoffer Risanger"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "IPTV Checker",
+              "methods": {}
+            }
+          }
+        },
+        "5209": {
+          "id": 5209,
+          "tested_points": [
+            {
+              "signature": 5688,
+              "version": "1.5.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Keeper Secrets Manager",
+          "signatures": {
+            "5688": {
+              "signature": 5688,
+              "product": {
+                "id": 5209,
+                "name": "Keeper Secrets Manager"
+              },
+              "vendor": {
+                "id": 1919,
+                "name": "Keeper Security, Inc."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Keeper Secrets Manager",
+              "methods": {}
+            }
+          }
+        },
+        "5210": {
+          "id": 5210,
+          "tested_points": [
+            {
+              "signature": 5689,
+              "version": "0.43.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "AKS desktop",
+          "signatures": {
+            "5689": {
+              "signature": 5689,
+              "product": {
+                "id": 5210,
+                "name": "AKS desktop"
+              },
+              "vendor": {
+                "id": 2026,
+                "name": "Microsoft"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "AKS desktop",
+              "methods": {}
+            }
+          }
+        },
+        "5211": {
+          "id": 5211,
+          "tested_points": [
+            {
+              "signature": 5690,
+              "version": "1.1.0(27b2fd0)"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Paperback",
+          "signatures": {
+            "5690": {
+              "signature": 5690,
+              "product": {
+                "id": 5211,
+                "name": "Paperback"
+              },
+              "vendor": {
+                "id": 3201,
+                "name": "Quin Gillespie"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Paperback",
+              "methods": {}
+            }
+          }
+        },
+        "5214": {
+          "id": 5214,
+          "tested_points": [
+            {
+              "signature": 5693,
+              "version": "2.3.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "ClipPing",
+          "signatures": {
+            "5693": {
+              "signature": 5693,
+              "product": {
+                "id": 5214,
+                "name": "ClipPing"
+              },
+              "vendor": {
+                "id": 3204,
+                "name": "Kevin Gosse"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "ClipPing",
+              "methods": {}
+            }
+          }
+        },
+        "5215": {
+          "id": 5215,
+          "tested_points": [
+            {
+              "signature": 5694,
+              "version": "1.26.0.1176"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Diffractor",
+          "signatures": {
+            "5694": {
+              "signature": 5694,
+              "product": {
+                "id": 5215,
+                "name": "Diffractor"
+              },
+              "vendor": {
+                "id": 3205,
+                "name": "Diffractor"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Diffractor",
+              "methods": {}
+            }
+          }
+        },
+        "5216": {
+          "id": 5216,
+          "tested_points": [
+            {
+              "signature": 5695,
+              "version": "4.5.2.8454"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Libdigidocpp",
+          "signatures": {
+            "5695": {
+              "signature": 5695,
+              "product": {
+                "id": 5216,
+                "name": "Libdigidocpp"
+              },
+              "vendor": {
+                "id": 1732,
+                "name": "RIA"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Libdigidocpp",
+              "methods": {}
+            }
+          }
+        },
+        "5217": {
+          "id": 5217,
+          "tested_points": [
+            {
+              "signature": 5696,
+              "version": "5.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Font Wizard",
+          "signatures": {
+            "5696": {
+              "signature": 5696,
+              "product": {
+                "id": 5217,
+                "name": "Font Wizard"
+              },
+              "vendor": {
+                "id": 3206,
+                "name": "karnyadavdev"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Font Wizard",
+              "methods": {}
+            }
+          }
+        },
+        "5218": {
+          "id": 5218,
+          "tested_points": [
+            {
+              "signature": 5697,
+              "version": "0.1.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "AdGuard DNS CLI",
+          "signatures": {
+            "5697": {
+              "signature": 5697,
+              "product": {
+                "id": 5218,
+                "name": "AdGuard DNS CLI"
+              },
+              "vendor": {
+                "id": 3207,
+                "name": "Adguard Software Limited"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "AdGuard DNS CLI",
+              "methods": {}
+            }
+          }
+        },
+        "5219": {
+          "id": 5219,
+          "tested_points": [
+            {
+              "signature": 5698,
+              "version": "1.12.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "rscoop",
+          "signatures": {
+            "5698": {
+              "signature": 5698,
+              "product": {
+                "id": 5219,
+                "name": "rscoop"
+              },
+              "vendor": {
+                "id": 3208,
+                "name": "rscoop"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "rscoop",
+              "methods": {}
+            }
+          }
+        },
+        "5221": {
+          "id": 5221,
+          "tested_points": [
+            {
+              "signature": 5700,
+              "version": "2026.1.17526"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Seq",
+          "signatures": {
+            "5700": {
+              "signature": 5700,
+              "product": {
+                "id": 5221,
+                "name": "Seq"
+              },
+              "vendor": {
+                "id": 3210,
+                "name": "Datalust Pty Ltd"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Seq",
+              "methods": {}
+            }
+          }
+        },
+        "5222": {
+          "id": 5222,
+          "tested_points": [
+            {
+              "signature": 5701,
+              "version": "3.0.29"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "MCE Controller",
+          "signatures": {
+            "5701": {
+              "signature": 5701,
+              "product": {
+                "id": 5222,
+                "name": "MCE Controller"
+              },
+              "vendor": {
+                "id": 3211,
+                "name": "Kindel Systems"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "MCE Controller",
+              "methods": {}
+            }
+          }
+        },
+        "5224": {
+          "id": 5224,
+          "tested_points": [
+            {
+              "signature": 5703,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "KLog",
+          "signatures": {
+            "5703": {
+              "signature": 5703,
+              "product": {
+                "id": 5224,
+                "name": "KLog"
+              },
+              "vendor": {
+                "id": 3213,
+                "name": "EA4K"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "KLog",
+              "methods": {}
+            }
+          }
+        },
+        "5225": {
+          "id": 5225,
+          "tested_points": [
+            {
+              "signature": 5704,
+              "version": "1.2.76"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "cronstable",
+          "signatures": {
+            "5704": {
+              "signature": 5704,
+              "product": {
+                "id": 5225,
+                "name": "cronstable"
+              },
+              "vendor": {
+                "id": 3214,
+                "name": "ptweezy"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "cronstable",
+              "methods": {}
+            }
+          }
+        },
+        "5226": {
+          "id": 5226,
+          "tested_points": [
+            {
+              "signature": 5705,
+              "version": "3.1.6+Branch.main.Sha.1cbb5c627ff49841cef9e1107263b8958016d7c9.1cbb5c627ff49841cef9e1107263b8958016d7c9"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "WinPrint",
+          "signatures": {
+            "5705": {
+              "signature": 5705,
+              "product": {
+                "id": 5226,
+                "name": "WinPrint"
+              },
+              "vendor": {
+                "id": 3215,
+                "name": "Kindel"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "WinPrint",
+              "methods": {}
+            }
+          }
+        },
+        "5229": {
+          "id": 5229,
+          "tested_points": [
+            {
+              "signature": 5708,
+              "version": "0.10.6"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Sane Break",
+          "signatures": {
+            "5708": {
+              "signature": 5708,
+              "product": {
+                "id": 5229,
+                "name": "Sane Break"
+              },
+              "vendor": {
+                "id": 3216,
+                "name": "AllanChain"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Sane Break",
+              "methods": {}
+            }
+          }
+        },
+        "5231": {
+          "id": 5231,
+          "tested_points": [
+            {
+              "signature": 5710,
+              "version": "0.38.1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "OpenTubeX",
+          "signatures": {
+            "5710": {
+              "signature": 5710,
+              "product": {
+                "id": 5231,
+                "name": "OpenTubeX"
+              },
+              "vendor": {
+                "id": 3218,
+                "name": "OpenTubeX contributors"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "OpenTubeX",
+              "methods": {}
+            }
+          }
+        },
+        "5232": {
+          "id": 5232,
+          "tested_points": [
+            {
+              "signature": 5711,
+              "version": "1.143.17220-insider"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "VSCodium Insiders",
+          "signatures": {
+            "5711": {
+              "signature": 5711,
+              "product": {
+                "id": 5232,
+                "name": "VSCodium Insiders"
+              },
+              "vendor": {
+                "id": 2064,
+                "name": "VSCodium"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "VSCodium Insiders",
+              "methods": {}
+            }
+          }
+        },
+        "5233": {
+          "id": 5233,
+          "tested_points": [
+            {
+              "signature": 5712,
+              "version": "1.7.3.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "IntunePrepTool",
+          "signatures": {
+            "5712": {
+              "signature": 5712,
+              "product": {
+                "id": 5233,
+                "name": "IntunePrepTool"
+              },
+              "vendor": {
+                "id": 3219,
+                "name": "rink-turksma"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "IntunePrepTool",
+              "methods": {}
+            }
+          }
+        },
+        "5235": {
+          "id": 5235,
+          "tested_points": [
+            {
+              "signature": 5714,
+              "version": "6.3.1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "OONI Probe",
+          "signatures": {
+            "5714": {
+              "signature": 5714,
+              "product": {
+                "id": 5235,
+                "name": "OONI Probe"
+              },
+              "vendor": {
+                "id": 3221,
+                "name": "Open Observatory of Network Interference"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "OONI Probe",
+              "methods": {}
+            }
+          }
+        },
+        "5236": {
+          "id": 5236,
+          "tested_points": [
+            {
+              "signature": 5715,
+              "version": "2.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "bbl",
+          "signatures": {
+            "5715": {
+              "signature": 5715,
+              "product": {
+                "id": 5236,
+                "name": "bbl"
+              },
+              "vendor": {
+                "id": 3222,
+                "name": "Gnit"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "bbl",
+              "methods": {}
+            }
+          }
+        },
+        "5237": {
+          "id": 5237,
+          "tested_points": [
+            {
+              "signature": 5716,
+              "version": "0.2.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "字玩",
+          "signatures": {
+            "5716": {
+              "signature": 5716,
+              "product": {
+                "id": 5237,
+                "name": "字玩"
+              },
+              "vendor": {
+                "id": 3223,
+                "name": "HiToysMaker"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "字玩",
+              "methods": {}
+            }
+          }
+        },
+        "5238": {
+          "id": 5238,
+          "tested_points": [
+            {
+              "signature": 5717,
+              "version": "4.2.1+7e5913f2896dfc2ccf3bc855118e21a50319fb69"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "BatteryNotifier",
+          "signatures": {
+            "5717": {
+              "signature": 5717,
+              "product": {
+                "id": 5238,
+                "name": "BatteryNotifier"
+              },
+              "vendor": {
+                "id": 3224,
+                "name": "Sandip Choudhary"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "BatteryNotifier",
+              "methods": {}
+            }
+          }
+        },
+        "5239": {
+          "id": 5239,
+          "tested_points": [
+            {
+              "signature": 5718,
+              "version": "2.11.0.4185+81d7a86b8ced66af09d7a931951ceea94c5b5ab4"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "TfsCmdlets",
+          "signatures": {
+            "5718": {
+              "signature": 5718,
+              "product": {
+                "id": 5239,
+                "name": "TfsCmdlets"
+              },
+              "vendor": {
+                "id": 3225,
+                "name": "Igor Abade V. Leite"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "TfsCmdlets",
+              "methods": {}
+            }
+          }
+        },
+        "5240": {
+          "id": 5240,
+          "tested_points": [
+            {
+              "signature": 5719,
+              "version": "2.1.0.75"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "MyMoney.Net",
+          "signatures": {
+            "5719": {
+              "signature": 5719,
+              "product": {
+                "id": 5240,
+                "name": "MyMoney.Net"
+              },
+              "vendor": {
+                "id": 3226,
+                "name": "Chris Lovett"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "MyMoney.Net",
+              "methods": {}
+            }
+          }
+        },
+        "5242": {
+          "id": 5242,
+          "tested_points": [
+            {
+              "signature": 5721,
+              "version": "0.48.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Soup Build",
+          "signatures": {
+            "5721": {
+              "signature": 5721,
+              "product": {
+                "id": 5242,
+                "name": "Soup Build"
+              },
+              "vendor": {
+                "id": 3228,
+                "name": "SoupBuild"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Soup Build",
+              "methods": {}
+            }
+          }
+        },
+        "5245": {
+          "id": 5245,
+          "tested_points": [
+            {
+              "signature": 5724,
+              "version": "0.30.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Spice",
+          "signatures": {
+            "5724": {
+              "signature": 5724,
+              "product": {
+                "id": 5245,
+                "name": "Spice"
+              },
+              "vendor": {
+                "id": 3230,
+                "name": "ChilliBits"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Spice",
+              "methods": {}
+            }
+          }
+        },
+        "5246": {
+          "id": 5246,
+          "tested_points": [
+            {
+              "signature": 5725,
+              "version": "2.2.7"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "The Silver Searcher",
+          "signatures": {
+            "5725": {
+              "signature": 5725,
+              "product": {
+                "id": 5246,
+                "name": "The Silver Searcher"
+              },
+              "vendor": {
+                "id": 3231,
+                "name": "Jean-François Larvoire"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "The Silver Searcher",
+              "methods": {}
+            }
+          }
+        },
+        "5247": {
+          "id": 5247,
+          "tested_points": [
+            {
+              "signature": 5726,
+              "version": "0.3.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Traintastic",
+          "signatures": {
+            "5726": {
+              "signature": 5726,
+              "product": {
+                "id": 5247,
+                "name": "Traintastic"
+              },
+              "vendor": {
+                "id": 3232,
+                "name": "Reinder Feenstra"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Traintastic",
+              "methods": {}
+            }
+          }
+        },
+        "5248": {
+          "id": 5248,
+          "tested_points": [
+            {
+              "signature": 5727,
+              "version": "2.2.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "PawnIO",
+          "signatures": {
+            "5727": {
+              "signature": 5727,
+              "product": {
+                "id": 5248,
+                "name": "PawnIO"
+              },
+              "vendor": {
+                "id": 3233,
+                "name": "namazso"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "PawnIO",
+              "methods": {}
+            }
+          }
+        },
+        "5249": {
+          "id": 5249,
+          "tested_points": [
+            {
+              "signature": 5728,
+              "version": "1.15.58.0+d3e66bb4fce1cd1973ec90304848e76fbf516f8b"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Hourglass",
+          "signatures": {
+            "5728": {
+              "signature": 5728,
+              "product": {
+                "id": 5249,
+                "name": "Hourglass"
+              },
+              "vendor": {
+                "id": 3234,
+                "name": "2021 Chris Dziemborowicz, 2024-2025 Ivan Ivon"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Hourglass",
               "methods": {}
             }
           }
@@ -203694,6 +212832,244 @@ SUPPORT_CHARTS = {
             }
           }
         },
+        "5250": {
+          "id": 5250,
+          "tested_points": [
+            {
+              "signature": 5729,
+              "version": "2.1.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Binance",
+          "signatures": {
+            "5729": {
+              "signature": 5729,
+              "product": {
+                "id": 5250,
+                "name": "Binance"
+              },
+              "vendor": {
+                "id": 3235,
+                "name": "BinanceTech"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Binance",
+              "methods": {}
+            }
+          }
+        },
+        "5251": {
+          "id": 5251,
+          "tested_points": [
+            {
+              "signature": 5730,
+              "version": "4.82.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Confluent CLI",
+          "signatures": {
+            "5730": {
+              "signature": 5730,
+              "product": {
+                "id": 5251,
+                "name": "Confluent CLI"
+              },
+              "vendor": {
+                "id": 3236,
+                "name": "Confluent, Inc."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Confluent CLI",
+              "methods": {}
+            }
+          }
+        },
+        "5252": {
+          "id": 5252,
+          "tested_points": [
+            {
+              "signature": 5731,
+              "version": "1.6.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "marknote",
+          "signatures": {
+            "5731": {
+              "signature": 5731,
+              "product": {
+                "id": 5252,
+                "name": "marknote"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "marknote",
+              "methods": {}
+            }
+          }
+        },
+        "5254": {
+          "id": 5254,
+          "tested_points": [
+            {
+              "signature": 5733,
+              "version": "2.6.2.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "BrightScript Emulator",
+          "signatures": {
+            "5733": {
+              "signature": 5733,
+              "product": {
+                "id": 5254,
+                "name": "BrightScript Emulator"
+              },
+              "vendor": {
+                "id": 3238,
+                "name": "Marcelo Lv Cabral"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "BrightScript Emulator",
+              "methods": {}
+            }
+          }
+        },
+        "5255": {
+          "id": 5255,
+          "tested_points": [
+            {
+              "signature": 5734,
+              "version": "4.407.0.2"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Xibo Player",
+          "signatures": {
+            "5734": {
+              "signature": 5734,
+              "product": {
+                "id": 5255,
+                "name": "Xibo Player"
+              },
+              "vendor": {
+                "id": 3239,
+                "name": "Xibo Signage Ltd"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Xibo Player",
+              "methods": {}
+            }
+          }
+        },
+        "5257": {
+          "id": 5257,
+          "tested_points": [
+            {
+              "signature": 5736,
+              "version": "2.10.3.15"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Thetis (HL2)",
+          "signatures": {
+            "5736": {
+              "signature": 5736,
+              "product": {
+                "id": 5257,
+                "name": "Thetis (HL2)"
+              },
+              "vendor": {
+                "id": 3241,
+                "name": "mi0bot"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Thetis (HL2)",
+              "methods": {}
+            }
+          }
+        },
+        "5258": {
+          "id": 5258,
+          "tested_points": [
+            {
+              "signature": 5737,
+              "version": "1.0.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "DoomTools",
+          "signatures": {
+            "5737": {
+              "signature": 5737,
+              "product": {
+                "id": 5258,
+                "name": "DoomTools"
+              },
+              "vendor": {
+                "id": 3242,
+                "name": "MTrop"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "DoomTools",
+              "methods": {}
+            }
+          }
+        },
         "526": {
           "id": 526,
           "tested_points": [
@@ -203724,6 +213100,1390 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "Norton Utilities",
+              "methods": {}
+            }
+          }
+        },
+        "5260": {
+          "id": 5260,
+          "tested_points": [
+            {
+              "signature": 5739,
+              "version": "1.2.8.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Aevum",
+          "signatures": {
+            "5739": {
+              "signature": 5739,
+              "product": {
+                "id": 5260,
+                "name": "Aevum"
+              },
+              "vendor": {
+                "id": 3244,
+                "name": "Alonera"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Aevum",
+              "methods": {}
+            }
+          }
+        },
+        "5262": {
+          "id": 5262,
+          "tested_points": [
+            {
+              "signature": 5741,
+              "version": "2.6.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "VST MIDI System Synth (Falcomod)",
+          "signatures": {
+            "5741": {
+              "signature": 5741,
+              "product": {
+                "id": 5262,
+                "name": "VST MIDI System Synth (Falcomod)"
+              },
+              "vendor": {
+                "id": 3246,
+                "name": "Falcosoft"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "VST MIDI System Synth (Falcomod)",
+              "methods": {}
+            }
+          }
+        },
+        "5263": {
+          "id": 5263,
+          "tested_points": [
+            {
+              "signature": 5742,
+              "version": "3.6.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Password Tech",
+          "signatures": {
+            "5742": {
+              "signature": 5742,
+              "product": {
+                "id": 5263,
+                "name": "Password Tech"
+              },
+              "vendor": {
+                "id": 3247,
+                "name": "Christian Thöing"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Password Tech",
+              "methods": {}
+            }
+          }
+        },
+        "5265": {
+          "id": 5265,
+          "tested_points": [
+            {
+              "signature": 5744,
+              "version": "8.1.3.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Passky",
+          "signatures": {
+            "5744": {
+              "signature": 5744,
+              "product": {
+                "id": 5265,
+                "name": "Passky"
+              },
+              "vendor": {
+                "id": 3248,
+                "name": "Rabbit Company LLC"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Passky",
+              "methods": {}
+            }
+          }
+        },
+        "5267": {
+          "id": 5267,
+          "tested_points": [
+            {
+              "signature": 5746,
+              "version": "0.1.5"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "lazywslc",
+          "signatures": {
+            "5746": {
+              "signature": 5746,
+              "product": {
+                "id": 5267,
+                "name": "lazywslc"
+              },
+              "vendor": {
+                "id": 3250,
+                "name": "crloewen"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "lazywslc",
+              "methods": {}
+            }
+          }
+        },
+        "5269": {
+          "id": 5269,
+          "tested_points": [
+            {
+              "signature": 5748,
+              "version": "1.47.2.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "ASGARDEX",
+          "signatures": {
+            "5748": {
+              "signature": 5748,
+              "product": {
+                "id": 5269,
+                "name": "ASGARDEX"
+              },
+              "vendor": {
+                "id": 3251,
+                "name": "ASGARDEX Maintainers"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "ASGARDEX",
+              "methods": {}
+            }
+          }
+        },
+        "5270": {
+          "id": 5270,
+          "tested_points": [
+            {
+              "signature": 5749,
+              "version": "26.11.80"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Kasts",
+          "signatures": {
+            "5749": {
+              "signature": 5749,
+              "product": {
+                "id": 5270,
+                "name": "Kasts"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Kasts",
+              "methods": {}
+            }
+          }
+        },
+        "5271": {
+          "id": 5271,
+          "tested_points": [
+            {
+              "signature": 5750,
+              "version": "2.2.5.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "FlexDesigner",
+          "signatures": {
+            "5750": {
+              "signature": 5750,
+              "product": {
+                "id": 5271,
+                "name": "FlexDesigner"
+              },
+              "vendor": {
+                "id": 3252,
+                "name": "ENIAC Technology"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "FlexDesigner",
+              "methods": {}
+            }
+          }
+        },
+        "5272": {
+          "id": 5272,
+          "tested_points": [
+            {
+              "signature": 5751,
+              "version": "0.5.3.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "BPBible",
+          "signatures": {
+            "5751": {
+              "signature": 5751,
+              "product": {
+                "id": 5272,
+                "name": "BPBible"
+              },
+              "vendor": {
+                "id": 3253,
+                "name": "BPBible Development Team"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "BPBible",
+              "methods": {}
+            }
+          }
+        },
+        "5273": {
+          "id": 5273,
+          "tested_points": [
+            {
+              "signature": 5752,
+              "version": "26.10.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Hoppscotch",
+          "signatures": {
+            "5752": {
+              "signature": 5752,
+              "product": {
+                "id": 5273,
+                "name": "Hoppscotch"
+              },
+              "vendor": {
+                "id": 2152,
+                "name": "hoppscotch"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Hoppscotch",
+              "methods": {}
+            }
+          }
+        },
+        "5274": {
+          "id": 5274,
+          "tested_points": [
+            {
+              "signature": 5753,
+              "version": "0.4.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Google Book Scraper",
+          "signatures": {
+            "5753": {
+              "signature": 5753,
+              "product": {
+                "id": 5274,
+                "name": "Google Book Scraper"
+              },
+              "vendor": {
+                "id": 3254,
+                "name": "shloop"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Google Book Scraper",
+              "methods": {}
+            }
+          }
+        },
+        "5276": {
+          "id": 5276,
+          "tested_points": [
+            {
+              "signature": 5755,
+              "version": "1.0.3"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Drawy",
+          "signatures": {
+            "5755": {
+              "signature": 5755,
+              "product": {
+                "id": 5276,
+                "name": "Drawy"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Drawy",
+              "methods": {}
+            }
+          }
+        },
+        "5278": {
+          "id": 5278,
+          "tested_points": [
+            {
+              "signature": 5757,
+              "version": "4.1.5"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Tellico",
+          "signatures": {
+            "5757": {
+              "signature": 5757,
+              "product": {
+                "id": 5278,
+                "name": "Tellico"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Tellico",
+              "methods": {}
+            }
+          }
+        },
+        "5279": {
+          "id": 5279,
+          "tested_points": [
+            {
+              "signature": 5758,
+              "version": "1.2.8.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Power Platform ToolBox",
+          "signatures": {
+            "5758": {
+              "signature": 5758,
+              "product": {
+                "id": 5279,
+                "name": "Power Platform ToolBox"
+              },
+              "vendor": {
+                "id": 3256,
+                "name": "Power Platform ToolBox"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Power Platform ToolBox",
+              "methods": {}
+            }
+          }
+        },
+        "5280": {
+          "id": 5280,
+          "tested_points": [
+            {
+              "signature": 5759,
+              "version": "0.0.7"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "YASB GUI",
+          "signatures": {
+            "5759": {
+              "signature": 5759,
+              "product": {
+                "id": 5280,
+                "name": "YASB GUI"
+              },
+              "vendor": {
+                "id": 2588,
+                "name": "AmN"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "YASB GUI",
+              "methods": {}
+            }
+          }
+        },
+        "5281": {
+          "id": 5281,
+          "tested_points": [
+            {
+              "signature": 5760,
+              "version": "1.0.0+f9c89ed2f58c6de2416ba29bae1138b5373973aa"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Unowhy Tools",
+          "signatures": {
+            "5760": {
+              "signature": 5760,
+              "product": {
+                "id": 5281,
+                "name": "Unowhy Tools"
+              },
+              "vendor": {
+                "id": 3257,
+                "name": "STY Inc. (STY1001)"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Unowhy Tools",
+              "methods": {}
+            }
+          }
+        },
+        "5282": {
+          "id": 5282,
+          "tested_points": [
+            {
+              "signature": 5761,
+              "version": "0.1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "NetAssistant",
+          "signatures": {
+            "5761": {
+              "signature": 5761,
+              "product": {
+                "id": 5282,
+                "name": "NetAssistant"
+              },
+              "vendor": {
+                "id": 3258,
+                "name": "SunJary"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "NetAssistant",
+              "methods": {}
+            }
+          }
+        },
+        "5283": {
+          "id": 5283,
+          "tested_points": [
+            {
+              "signature": 5762,
+              "version": "2.2.11.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Snaptium",
+          "signatures": {
+            "5762": {
+              "signature": 5762,
+              "product": {
+                "id": 5283,
+                "name": "Snaptium"
+              },
+              "vendor": {
+                "id": 3259,
+                "name": "Snaptium Team"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Snaptium",
+              "methods": {}
+            }
+          }
+        },
+        "5284": {
+          "id": 5284,
+          "tested_points": [
+            {
+              "signature": 5763,
+              "version": "2.2.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "WaveFlow",
+          "signatures": {
+            "5763": {
+              "signature": 5763,
+              "product": {
+                "id": 5284,
+                "name": "WaveFlow"
+              },
+              "vendor": {
+                "id": 3260,
+                "name": "InstaZDLL"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "WaveFlow",
+              "methods": {}
+            }
+          }
+        },
+        "5285": {
+          "id": 5285,
+          "tested_points": [],
+          "labels": [],
+          "languages": [],
+          "name": "GammaLauncher",
+          "signatures": {
+            "5764": {
+              "signature": 5764,
+              "product": {
+                "id": 5285,
+                "name": "GammaLauncher"
+              },
+              "vendor": {
+                "id": 3261,
+                "name": "sebescudie"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "GammaLauncher",
+              "methods": {}
+            }
+          }
+        },
+        "5286": {
+          "id": 5286,
+          "tested_points": [
+            {
+              "signature": 5765,
+              "version": "1.2.1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "NoteWizard",
+          "signatures": {
+            "5765": {
+              "signature": 5765,
+              "product": {
+                "id": 5286,
+                "name": "NoteWizard"
+              },
+              "vendor": {
+                "id": 3262,
+                "name": "NoteWizard Team"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "NoteWizard",
+              "methods": {}
+            }
+          }
+        },
+        "5287": {
+          "id": 5287,
+          "tested_points": [
+            {
+              "signature": 5766,
+              "version": "0.6.2"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "DSUManager",
+          "signatures": {
+            "5766": {
+              "signature": 5766,
+              "product": {
+                "id": 5287,
+                "name": "DSUManager"
+              },
+              "vendor": {
+                "id": 3263,
+                "name": "linyifeng"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "DSUManager",
+              "methods": {}
+            }
+          }
+        },
+        "5288": {
+          "id": 5288,
+          "tested_points": [],
+          "labels": [],
+          "languages": [],
+          "name": "PDF-Over",
+          "signatures": {
+            "5767": {
+              "signature": 5767,
+              "product": {
+                "id": 5288,
+                "name": "PDF-Over"
+              },
+              "vendor": {
+                "id": 3264,
+                "name": "A-SIT (Secure Information Technology Center - Austria)"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "PDF-Over",
+              "methods": {}
+            }
+          }
+        },
+        "5290": {
+          "id": 5290,
+          "tested_points": [
+            {
+              "signature": 5769,
+              "version": "50.0.5.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Alchemist",
+          "signatures": {
+            "5769": {
+              "signature": 5769,
+              "product": {
+                "id": 5290,
+                "name": "Alchemist"
+              },
+              "vendor": {
+                "id": 3266,
+                "name": "Unibo"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Alchemist",
+              "methods": {}
+            }
+          }
+        },
+        "5291": {
+          "id": 5291,
+          "tested_points": [
+            {
+              "signature": 5770,
+              "version": "1.9.5"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "KillerScan",
+          "signatures": {
+            "5770": {
+              "signature": 5770,
+              "product": {
+                "id": 5291,
+                "name": "KillerScan"
+              },
+              "vendor": {
+                "id": 3267,
+                "name": "Steve the Killer"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "KillerScan",
+              "methods": {}
+            }
+          }
+        },
+        "5292": {
+          "id": 5292,
+          "tested_points": [
+            {
+              "signature": 5771,
+              "version": "1.5.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "PyAutoActions",
+          "signatures": {
+            "5771": {
+              "signature": 5771,
+              "product": {
+                "id": 5292,
+                "name": "PyAutoActions"
+              },
+              "vendor": {
+                "id": 3268,
+                "name": "7gxycn08"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "PyAutoActions",
+              "methods": {}
+            }
+          }
+        },
+        "5293": {
+          "id": 5293,
+          "tested_points": [
+            {
+              "signature": 5772,
+              "version": "20.0.5.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "TerrSet liberaGIS",
+          "signatures": {
+            "5772": {
+              "signature": 5772,
+              "product": {
+                "id": 5293,
+                "name": "TerrSet liberaGIS"
+              },
+              "vendor": {
+                "id": 3269,
+                "name": "ClarkCGA, Clark University"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "TerrSet liberaGIS",
+              "methods": {}
+            }
+          }
+        },
+        "5294": {
+          "id": 5294,
+          "tested_points": [
+            {
+              "signature": 5773,
+              "version": "8.01.5344"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "ViStart",
+          "signatures": {
+            "5773": {
+              "signature": 5773,
+              "product": {
+                "id": 5294,
+                "name": "ViStart"
+              },
+              "vendor": {
+                "id": 3270,
+                "name": "Lee-Soft.com"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "ViStart",
+              "methods": {}
+            }
+          }
+        },
+        "5295": {
+          "id": 5295,
+          "tested_points": [
+            {
+              "signature": 5774,
+              "version": "1.3.10-preview13"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Microsoft OSConfig",
+          "signatures": {
+            "5774": {
+              "signature": 5774,
+              "product": {
+                "id": 5295,
+                "name": "Microsoft OSConfig"
+              },
+              "vendor": {
+                "id": 90,
+                "name": "Microsoft Corporation"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Microsoft OSConfig",
+              "methods": {}
+            }
+          }
+        },
+        "5296": {
+          "id": 5296,
+          "tested_points": [
+            {
+              "signature": 5775,
+              "version": "3.3.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "OpenSSH_GUI",
+          "signatures": {
+            "5775": {
+              "signature": 5775,
+              "product": {
+                "id": 5296,
+                "name": "OpenSSH_GUI"
+              },
+              "vendor": {
+                "id": 3271,
+                "name": "frequency403"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "OpenSSH_GUI",
+              "methods": {}
+            }
+          }
+        },
+        "5297": {
+          "id": 5297,
+          "tested_points": [
+            {
+              "signature": 5776,
+              "version": "0.3.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Mnemo",
+          "signatures": {
+            "5776": {
+              "signature": 5776,
+              "product": {
+                "id": 5297,
+                "name": "Mnemo"
+              },
+              "vendor": {
+                "id": 3272,
+                "name": "lemueldls"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Mnemo",
+              "methods": {}
+            }
+          }
+        },
+        "5298": {
+          "id": 5298,
+          "tested_points": [
+            {
+              "signature": 5777,
+              "version": "2.31.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Octopus CLI",
+          "signatures": {
+            "5777": {
+              "signature": 5777,
+              "product": {
+                "id": 5298,
+                "name": "Octopus CLI"
+              },
+              "vendor": {
+                "id": 3273,
+                "name": "Octopus Deploy Pty. Ltd."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Octopus CLI",
+              "methods": {}
+            }
+          }
+        },
+        "5299": {
+          "id": 5299,
+          "tested_points": [
+            {
+              "signature": 5778,
+              "version": "2.1.1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Recode Converter",
+          "signatures": {
+            "5778": {
+              "signature": 5778,
+              "product": {
+                "id": 5299,
+                "name": "Recode Converter"
+              },
+              "vendor": {
+                "id": 3274,
+                "name": "murgatt"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Recode Converter",
+              "methods": {}
+            }
+          }
+        },
+        "5300": {
+          "id": 5300,
+          "tested_points": [
+            {
+              "signature": 5779,
+              "version": "4.2.2+06a9ffa7a33801c1da1e27b5b26254b86e5093b1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Mass Image Compressor",
+          "signatures": {
+            "5779": {
+              "signature": 5779,
+              "product": {
+                "id": 5300,
+                "name": "Mass Image Compressor"
+              },
+              "vendor": {
+                "id": 3275,
+                "name": "Cognirush Labs LLP"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Mass Image Compressor",
+              "methods": {}
+            }
+          }
+        },
+        "5302": {
+          "id": 5302,
+          "tested_points": [
+            {
+              "signature": 5781,
+              "version": "25.11.30"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "VookiImageViewer",
+          "signatures": {
+            "5781": {
+              "signature": 5781,
+              "product": {
+                "id": 5302,
+                "name": "VookiImageViewer"
+              },
+              "vendor": {
+                "id": 3277,
+                "name": "Michal Duda"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "VookiImageViewer",
+              "methods": {}
+            }
+          }
+        },
+        "5303": {
+          "id": 5303,
+          "tested_points": [
+            {
+              "signature": 5782,
+              "version": "2.7.0.5"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Orkestra",
+          "signatures": {
+            "5782": {
+              "signature": 5782,
+              "product": {
+                "id": 5303,
+                "name": "Orkestra"
+              },
+              "vendor": {
+                "id": 3278,
+                "name": "Orkestra"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Orkestra",
+              "methods": {}
+            }
+          }
+        },
+        "5304": {
+          "id": 5304,
+          "tested_points": [
+            {
+              "signature": 5783,
+              "version": "0.165.0.3154"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Sumo Logic OpenTelemetry Collector",
+          "signatures": {
+            "5783": {
+              "signature": 5783,
+              "product": {
+                "id": 5304,
+                "name": "Sumo Logic OpenTelemetry Collector"
+              },
+              "vendor": {
+                "id": 3279,
+                "name": "Sumo Logic"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Sumo Logic OpenTelemetry Collector",
+              "methods": {}
+            }
+          }
+        },
+        "5305": {
+          "id": 5305,
+          "tested_points": [
+            {
+              "signature": 5784,
+              "version": "2.5.2"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "nvQuickSite",
+          "signatures": {
+            "5784": {
+              "signature": 5784,
+              "product": {
+                "id": 5305,
+                "name": "nvQuickSite"
+              },
+              "vendor": {
+                "id": 3280,
+                "name": "nvisionative"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "nvQuickSite",
+              "methods": {}
+            }
+          }
+        },
+        "5306": {
+          "id": 5306,
+          "tested_points": [
+            {
+              "signature": 5785,
+              "version": "1.1.0.0(Hotnewrelease)"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Spooky View",
+          "signatures": {
+            "5785": {
+              "signature": 5785,
+              "product": {
+                "id": 5306,
+                "name": "Spooky View"
+              },
+              "vendor": {
+                "id": 3281,
+                "name": "LittleTijn"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Spooky View",
+              "methods": {}
+            }
+          }
+        },
+        "5308": {
+          "id": 5308,
+          "tested_points": [
+            {
+              "signature": 5787,
+              "version": "4.12.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "stormdesk",
+          "signatures": {
+            "5787": {
+              "signature": 5787,
+              "product": {
+                "id": 5308,
+                "name": "stormdesk"
+              },
+              "vendor": {
+                "id": 3282,
+                "name": "d4vid87"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "stormdesk",
+              "methods": {}
+            }
+          }
+        },
+        "5309": {
+          "id": 5309,
+          "tested_points": [
+            {
+              "signature": 5788,
+              "version": "0.9.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Fedra",
+          "signatures": {
+            "5788": {
+              "signature": 5788,
+              "product": {
+                "id": 5309,
+                "name": "Fedra"
+              },
+              "vendor": {
+                "id": 3201,
+                "name": "Quin Gillespie"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Fedra",
               "methods": {}
             }
           }
@@ -203760,6 +214520,676 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "Total Defense PC Tune-Up",
+              "methods": {}
+            }
+          }
+        },
+        "5310": {
+          "id": 5310,
+          "tested_points": [
+            {
+              "signature": 5789,
+              "version": "2.71.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Phrase Strings CLI",
+          "signatures": {
+            "5789": {
+              "signature": 5789,
+              "product": {
+                "id": 5310,
+                "name": "Phrase Strings CLI"
+              },
+              "vendor": {
+                "id": 3283,
+                "name": "Phrase GmbH"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Phrase Strings CLI",
+              "methods": {}
+            }
+          }
+        },
+        "5311": {
+          "id": 5311,
+          "tested_points": [
+            {
+              "signature": 5790,
+              "version": "1.7.9+03872a39b8ad005bad38937175479fa454ec8f26"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "ThreadPilot",
+          "signatures": {
+            "5790": {
+              "signature": 5790,
+              "product": {
+                "id": 5311,
+                "name": "ThreadPilot"
+              },
+              "vendor": {
+                "id": 3284,
+                "name": "Prime Build"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "ThreadPilot",
+              "methods": {}
+            }
+          }
+        },
+        "5312": {
+          "id": 5312,
+          "tested_points": [
+            {
+              "signature": 5791,
+              "version": "1.5.3.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "APKSignerGUI",
+          "signatures": {
+            "5791": {
+              "signature": 5791,
+              "product": {
+                "id": 5312,
+                "name": "APKSignerGUI"
+              },
+              "vendor": {
+                "id": 3285,
+                "name": "heStudio Community"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "APKSignerGUI",
+              "methods": {}
+            }
+          }
+        },
+        "5314": {
+          "id": 5314,
+          "tested_points": [
+            {
+              "signature": 5793,
+              "version": "1.7.4"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Brew Guide",
+          "signatures": {
+            "5793": {
+              "signature": 5793,
+              "product": {
+                "id": 5314,
+                "name": "Brew Guide"
+              },
+              "vendor": {
+                "id": 3287,
+                "name": "chuthree"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Brew Guide",
+              "methods": {}
+            }
+          }
+        },
+        "5315": {
+          "id": 5315,
+          "tested_points": [
+            {
+              "signature": 5794,
+              "version": "24.0.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "電子佛典",
+          "signatures": {
+            "5794": {
+              "signature": 5794,
+              "product": {
+                "id": 5315,
+                "name": "電子佛典"
+              },
+              "vendor": {
+                "id": 3288,
+                "name": "Meng-Yuan Huang"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "電子佛典",
+              "methods": {}
+            }
+          }
+        },
+        "5316": {
+          "id": 5316,
+          "tested_points": [
+            {
+              "signature": 5795,
+              "version": "0.12.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "ArcThumb",
+          "signatures": {
+            "5795": {
+              "signature": 5795,
+              "product": {
+                "id": 5316,
+                "name": "ArcThumb"
+              },
+              "vendor": {
+                "id": 3289,
+                "name": "citrussoda-com"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "ArcThumb",
+              "methods": {}
+            }
+          }
+        },
+        "5318": {
+          "id": 5318,
+          "tested_points": [
+            {
+              "signature": 5797,
+              "version": "1.0.0+f1334ec472621211664d51bb9d1a7c63dd4e84db"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "EUVA-reIDE",
+          "signatures": {
+            "5797": {
+              "signature": 5797,
+              "product": {
+                "id": 5318,
+                "name": "EUVA-reIDE"
+              },
+              "vendor": {
+                "id": 3291,
+                "name": "Euva-Project"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "EUVA-reIDE",
+              "methods": {}
+            }
+          }
+        },
+        "5319": {
+          "id": 5319,
+          "tested_points": [
+            {
+              "signature": 5798,
+              "version": "0.5.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Finestray",
+          "signatures": {
+            "5798": {
+              "signature": 5798,
+              "product": {
+                "id": 5319,
+                "name": "Finestray"
+              },
+              "vendor": {
+                "id": 3292,
+                "name": "Benbuck"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Finestray",
+              "methods": {}
+            }
+          }
+        },
+        "5320": {
+          "id": 5320,
+          "tested_points": [
+            {
+              "signature": 5799,
+              "version": "2.0.3.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Tachidesk-VaadinUI",
+          "signatures": {
+            "5799": {
+              "signature": 5799,
+              "product": {
+                "id": 5320,
+                "name": "Tachidesk-VaadinUI"
+              },
+              "vendor": {
+                "id": 2533,
+                "name": "Suwayomi"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Tachidesk-VaadinUI",
+              "methods": {}
+            }
+          }
+        },
+        "5321": {
+          "id": 5321,
+          "tested_points": [
+            {
+              "signature": 5800,
+              "version": "3.1.1+309bf3eaf454bdf2c01c52d34d4fe087aee9e655"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "ZPL2PDF",
+          "signatures": {
+            "5800": {
+              "signature": 5800,
+              "product": {
+                "id": 5321,
+                "name": "ZPL2PDF"
+              },
+              "vendor": {
+                "id": 3293,
+                "name": "Bruno Campos"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "ZPL2PDF",
+              "methods": {}
+            }
+          }
+        },
+        "5322": {
+          "id": 5322,
+          "tested_points": [
+            {
+              "signature": 5801,
+              "version": "0.1.15+Branch.tags-0.1.15-Branch.main.Sha.ab90a2e5561ad31cb29d990851429a88da413080.Sha.ab90a2e5561ad31cb29d990851429a88da413080"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "TeamMate",
+          "signatures": {
+            "5801": {
+              "signature": 5801,
+              "product": {
+                "id": 5322,
+                "name": "TeamMate"
+              },
+              "vendor": {
+                "id": 3294,
+                "name": "https://github.com/microsoft/teammate"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "TeamMate",
+              "methods": {}
+            }
+          }
+        },
+        "5323": {
+          "id": 5323,
+          "tested_points": [
+            {
+              "signature": 5802,
+              "version": "0.6.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Glaxnimate",
+          "signatures": {
+            "5802": {
+              "signature": 5802,
+              "product": {
+                "id": 5323,
+                "name": "Glaxnimate"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Glaxnimate",
+              "methods": {}
+            }
+          }
+        },
+        "5324": {
+          "id": 5324,
+          "tested_points": [
+            {
+              "signature": 5803,
+              "version": "7"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "DroidCam Client (New)",
+          "signatures": {
+            "5803": {
+              "signature": 5803,
+              "product": {
+                "id": 5324,
+                "name": "DroidCam Client (New)"
+              },
+              "vendor": {
+                "id": 3295,
+                "name": "Dev47Apps"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "DroidCam Client (New)",
+              "methods": {}
+            }
+          }
+        },
+        "5325": {
+          "id": 5325,
+          "tested_points": [
+            {
+              "signature": 5804,
+              "version": "2.2.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "EbookTalker",
+          "signatures": {
+            "5804": {
+              "signature": 5804,
+              "product": {
+                "id": 5325,
+                "name": "EbookTalker"
+              },
+              "vendor": {
+                "id": 3296,
+                "name": "DeXPeriX"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "EbookTalker",
+              "methods": {}
+            }
+          }
+        },
+        "5328": {
+          "id": 5328,
+          "tested_points": [
+            {
+              "signature": 5807,
+              "version": "1.6.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Soundscape",
+          "signatures": {
+            "5807": {
+              "signature": 5807,
+              "product": {
+                "id": 5328,
+                "name": "Soundscape"
+              },
+              "vendor": {
+                "id": 3298,
+                "name": "Denis Danilov"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Soundscape",
+              "methods": {}
+            }
+          }
+        },
+        "5329": {
+          "id": 5329,
+          "tested_points": [],
+          "labels": [],
+          "languages": [],
+          "name": "IngePresupuestos",
+          "signatures": {
+            "5808": {
+              "signature": 5808,
+              "product": {
+                "id": 5329,
+                "name": "IngePresupuestos"
+              },
+              "vendor": {
+                "id": 3299,
+                "name": "Marco Sumari"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "IngePresupuestos",
+              "methods": {}
+            }
+          }
+        },
+        "5330": {
+          "id": 5330,
+          "tested_points": [
+            {
+              "signature": 5809,
+              "version": "0.24.0+git-fdbc337"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Get My IP",
+          "signatures": {
+            "5809": {
+              "signature": 5809,
+              "product": {
+                "id": 5330,
+                "name": "Get My IP"
+              },
+              "vendor": {
+                "id": 3300,
+                "name": "Tim Kennedy"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Get My IP",
+              "methods": {}
+            }
+          }
+        },
+        "5332": {
+          "id": 5332,
+          "tested_points": [
+            {
+              "signature": 5811,
+              "version": "17.0.21.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "IBM Semeru Runtime Open Edition (JRE) 17",
+          "signatures": {
+            "5811": {
+              "signature": 5811,
+              "product": {
+                "id": 5332,
+                "name": "IBM Semeru Runtime Open Edition (JRE) 17"
+              },
+              "vendor": {
+                "id": 1837,
+                "name": "Semeru"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "IBM Semeru Runtime Open Edition (JRE) 17",
+              "methods": {}
+            }
+          }
+        },
+        "5333": {
+          "id": 5333,
+          "tested_points": [
+            {
+              "signature": 5812,
+              "version": "0.6.2"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "1PhoneMirror",
+          "signatures": {
+            "5812": {
+              "signature": 5812,
+              "product": {
+                "id": 5333,
+                "name": "1PhoneMirror"
+              },
+              "vendor": {
+                "id": 3182,
+                "name": "MSEndpointMgr"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "1PhoneMirror",
+              "methods": {}
+            }
+          }
+        },
+        "5334": {
+          "id": 5334,
+          "tested_points": [],
+          "labels": [],
+          "languages": [],
+          "name": "ProcessKiller for Command Palette",
+          "signatures": {
+            "5813": {
+              "signature": 5813,
+              "product": {
+                "id": 5334,
+                "name": "ProcessKiller for Command Palette"
+              },
+              "vendor": {
+                "id": 3302,
+                "name": "8LWXpg"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "ProcessKiller for Command Palette",
               "methods": {}
             }
           }
@@ -204782,11 +216212,39 @@ SUPPORT_CHARTS = {
           "tested_points": [
             {
               "signature": 3721,
-              "version": "1.3"
+              "version": "0.91"
+            },
+            {
+              "signature": 3721,
+              "version": "0.92.0"
+            },
+            {
+              "signature": 3721,
+              "version": "0.92.5"
+            },
+            {
+              "signature": 3721,
+              "version": "1.0.2-2"
+            },
+            {
+              "signature": 3721,
+              "version": "1.1.2"
             },
             {
               "signature": 3721,
               "version": "1.2.2"
+            },
+            {
+              "signature": 3721,
+              "version": "1.3"
+            },
+            {
+              "signature": 3721,
+              "version": "1.3.2"
+            },
+            {
+              "signature": 3721,
+              "version": "1.4.2"
             },
             {
               "signature": 705,
@@ -204906,6 +216364,10 @@ SUPPORT_CHARTS = {
                           "channel": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
                           }
                         }
                       },
@@ -204913,6 +216375,49 @@ SUPPORT_CHARTS = {
                       "notes": ""
                     },
                     "name": "GetVersion"
+                  },
+                  "102": {
+                    "id": 102,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": []
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "Run"
+                  },
+                  "104": {
+                    "id": 104,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "main": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "directories": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetInstallationDirectories"
                   }
                 }
               }
@@ -211118,6 +222623,10 @@ SUPPORT_CHARTS = {
               "version": "159.0"
             },
             {
+              "signature": 3023,
+              "version": "160.0"
+            },
+            {
               "signature": 813,
               "version": "24.5.0"
             },
@@ -211250,6 +222759,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 813,
               "version": "159.0"
+            },
+            {
+              "signature": 813,
+              "version": "160.0"
             }
           ],
           "labels": [],
@@ -222443,7 +233956,12 @@ SUPPORT_CHARTS = {
         },
         "3910": {
           "id": 3910,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4362,
+              "version": "3.2.92.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Microsoft Purview Information Protection",
@@ -222496,6 +234014,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 4381,
               "version": "14.0.21008"
+            },
+            {
+              "signature": 4381,
+              "version": "14.0.21067"
             }
           ],
           "labels": [],
@@ -223149,7 +234671,12 @@ SUPPORT_CHARTS = {
         },
         "4067": {
           "id": 4067,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4525,
+              "version": "4.0.26.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Locklizard Safeguard - PDF Writer",
@@ -223178,7 +234705,12 @@ SUPPORT_CHARTS = {
         },
         "4140": {
           "id": 4140,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4598,
+              "version": "3.6.1135"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "O&O ShutUp10 Premium",
@@ -223207,7 +234739,12 @@ SUPPORT_CHARTS = {
         },
         "4224": {
           "id": 4224,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4682,
+              "version": "1.0.10"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Stript",
@@ -223240,7 +234777,12 @@ SUPPORT_CHARTS = {
         },
         "4604": {
           "id": 4604,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5066,
+              "version": "4.5.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "ExifCleaner",
@@ -223263,6 +234805,44 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "ExifCleaner",
+              "methods": {}
+            }
+          }
+        },
+        "4985": {
+          "id": 4985,
+          "tested_points": [
+            {
+              "signature": 5461,
+              "version": "0.6.21"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Redaxa",
+          "signatures": {
+            "5461": {
+              "signature": 5461,
+              "product": {
+                "id": 4985,
+                "name": "Redaxa"
+              },
+              "vendor": {
+                "id": 3018,
+                "name": "Aurelio Avila"
+              },
+              "categories": {
+                "11": {
+                  "id": 11,
+                  "name": "DATA_LOSS_PREVENTION"
+                },
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Redaxa",
               "methods": {}
             }
           }
@@ -225545,6 +237125,20 @@ SUPPORT_CHARTS = {
             {
               "signature": 1103,
               "version": "1511.2610.22022.0",
+              "release": "Preview"
+            },
+            {
+              "signature": 1103,
+              "version": "1511.2611.5012.0",
+              "release": "Preview"
+            },
+            {
+              "signature": 1103,
+              "version": "1511.2611.5012.0"
+            },
+            {
+              "signature": 1103,
+              "version": "1511.2610.21012.0",
               "release": "Preview"
             }
           ],
@@ -236235,6 +247829,97 @@ SUPPORT_CHARTS = {
                     },
                     "name": "GetRunningState"
                   },
+                  "1012": {
+                    "id": 1012,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "retrieve_agent_info": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "assessment_queries": {
+                            "_supported": false,
+                            "_optional": true,
+                            "data_type": {
+                              "_supported": true,
+                              "_optional": false,
+                              "_values": {
+                                "zta_score": false,
+                                "last_server_connect_time": false
+                              }
+                            },
+                            "credentials": {
+                              "_supported": false,
+                              "_optional": true,
+                              "base_url": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "client_id": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "client_secret": {
+                                "_supported": false,
+                                "_optional": true
+                              }
+                            }
+                          }
+                        },
+                        "output": {
+                          "enabled": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "status": {
+                            "_supported": false,
+                            "_optional": true,
+                            "_values": {
+                              "good": false,
+                              "poor": false,
+                              "unmonitored": false
+                            }
+                          },
+                          "startup_type": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "agent_id": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "assessment_results": {
+                            "_supported": false,
+                            "_optional": true,
+                            "data_type": {
+                              "_supported": true,
+                              "_optional": false,
+                              "_values": {
+                                "zta_score": false,
+                                "last_server_connect_time": false
+                              }
+                            },
+                            "return_code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "value": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "message": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetAgentState"
+                  },
                   "1013": {
                     "id": 1013,
                     "meta_data": {
@@ -237105,7 +248790,12 @@ SUPPORT_CHARTS = {
         },
         "3984": {
           "id": 3984,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4438,
+              "version": "2.0.13"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "DJIAssistant2ForMatrice",
@@ -237138,7 +248828,12 @@ SUPPORT_CHARTS = {
         },
         "4318": {
           "id": 4318,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4777,
+              "version": "1.29.380"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "App Installer",
@@ -237167,7 +248862,12 @@ SUPPORT_CHARTS = {
         },
         "4408": {
           "id": 4408,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4867,
+              "version": "2.7.4.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Chocolatey",
@@ -237196,7 +248896,12 @@ SUPPORT_CHARTS = {
         },
         "4428": {
           "id": 4428,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4889,
+              "version": "2.34.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Conan Package Manager",
@@ -237225,7 +248930,12 @@ SUPPORT_CHARTS = {
         },
         "4451": {
           "id": 4451,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4912,
+              "version": "0.81.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "pixi",
@@ -237254,7 +248964,12 @@ SUPPORT_CHARTS = {
         },
         "4527": {
           "id": 4527,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4988,
+              "version": "5.2.1-057ba4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Galaxy Buds Manager (Unofficial)",
@@ -237283,7 +248998,12 @@ SUPPORT_CHARTS = {
         },
         "4648": {
           "id": 4648,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5118,
+              "version": "2.12.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Winget-AutoUpdate",
@@ -237312,7 +249032,12 @@ SUPPORT_CHARTS = {
         },
         "4664": {
           "id": 4664,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5134,
+              "version": "3.3.0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Chocolatey GUI",
@@ -237335,6 +249060,40 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "Chocolatey GUI",
+              "methods": {}
+            }
+          }
+        },
+        "5032": {
+          "id": 5032,
+          "tested_points": [
+            {
+              "signature": 5508,
+              "version": "2.7.26"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Automox Agent",
+          "signatures": {
+            "5508": {
+              "signature": 5508,
+              "product": {
+                "id": 5032,
+                "name": "Automox Agent"
+              },
+              "vendor": {
+                "id": 3054,
+                "name": "Automox"
+              },
+              "categories": {
+                "12": {
+                  "id": 12,
+                  "name": "PATCH_MANAGEMENT"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Automox Agent",
               "methods": {}
             }
           }
@@ -237635,6 +249394,35 @@ SUPPORT_CHARTS = {
                   }
                 }
               }
+            }
+          }
+        },
+        "5275": {
+          "id": 5275,
+          "tested_points": [],
+          "labels": [],
+          "languages": [],
+          "name": "WinGet Studio (Experimental)",
+          "signatures": {
+            "5754": {
+              "signature": 5754,
+              "product": {
+                "id": 5275,
+                "name": "WinGet Studio (Experimental)"
+              },
+              "vendor": {
+                "id": 90,
+                "name": "Microsoft Corporation"
+              },
+              "categories": {
+                "12": {
+                  "id": 12,
+                  "name": "PATCH_MANAGEMENT"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "WinGet Studio (Experimental)",
+              "methods": {}
             }
           }
         },
@@ -238091,6 +249879,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -242004,7 +253804,12 @@ SUPPORT_CHARTS = {
                     "id": 100,
                     "meta_data": {
                       "param_support": {
-                        "input": [],
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
                         "output": {
                           "version": {
                             "_supported": true,
@@ -242014,25 +253819,33 @@ SUPPORT_CHARTS = {
                             "_supported": true,
                             "_optional": false,
                             "name": {
-                              "_supported": false,
-                              "_optional": true
+                              "_supported": true,
+                              "_optional": false
                             },
                             "bitness": {
-                              "_supported": false,
-                              "_optional": true
+                              "_supported": true,
+                              "_optional": false
                             }
                           },
                           "language": {
-                            "_supported": true,
+                            "_supported": false,
                             "_optional": false,
                             "code": {
-                              "_supported": true,
+                              "_supported": false,
                               "_optional": false
                             },
                             "name": {
-                              "_supported": true,
+                              "_supported": false,
                               "_optional": false
                             }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
                           }
                         }
                       },
@@ -246928,7 +258741,12 @@ SUPPORT_CHARTS = {
         },
         "3888": {
           "id": 3888,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4340,
+              "version": "2.13.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Hysteria",
@@ -246957,7 +258775,12 @@ SUPPORT_CHARTS = {
         },
         "3949": {
           "id": 3949,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4403,
+              "version": "3.11.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "CyberHive Connect",
@@ -246986,7 +258809,12 @@ SUPPORT_CHARTS = {
         },
         "3983": {
           "id": 3983,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4437,
+              "version": "0.6.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Tenebra",
@@ -247015,7 +258843,12 @@ SUPPORT_CHARTS = {
         },
         "4050": {
           "id": 4050,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4508,
+              "version": "1.0.32+1803"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "ClashMi",
@@ -247044,7 +258877,12 @@ SUPPORT_CHARTS = {
         },
         "4064": {
           "id": 4064,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4522,
+              "version": "11.3.3.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "雷神加速器",
@@ -247077,7 +258915,12 @@ SUPPORT_CHARTS = {
         },
         "4075": {
           "id": 4075,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4533,
+              "version": "2.7.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "qbPortWeaver",
@@ -247110,7 +258953,12 @@ SUPPORT_CHARTS = {
         },
         "4110": {
           "id": 4110,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4568,
+              "version": "0.3.12"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Nostr VPN",
@@ -247139,7 +258987,12 @@ SUPPORT_CHARTS = {
         },
         "4125": {
           "id": 4125,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4583,
+              "version": "4.1.0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "NordLayer",
@@ -247168,7 +259021,12 @@ SUPPORT_CHARTS = {
         },
         "4178": {
           "id": 4178,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4636,
+              "version": "6.9.29"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "NekoBox",
@@ -247197,7 +259055,12 @@ SUPPORT_CHARTS = {
         },
         "4212": {
           "id": 4212,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4670,
+              "version": "1.3.30"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Skywire",
@@ -247226,7 +259089,12 @@ SUPPORT_CHARTS = {
         },
         "4249": {
           "id": 4249,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4707,
+              "version": "0.1.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Local MCP Tunnel",
@@ -247255,7 +259123,12 @@ SUPPORT_CHARTS = {
         },
         "4304": {
           "id": 4304,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4763,
+              "version": "1.104.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Tailscale",
@@ -247284,7 +259157,12 @@ SUPPORT_CHARTS = {
         },
         "4313": {
           "id": 4313,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4772,
+              "version": "0.82.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Netbird",
@@ -247313,7 +259191,12 @@ SUPPORT_CHARTS = {
         },
         "4317": {
           "id": 4317,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4776,
+              "version": "2.0.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Mihomo-Party",
@@ -247342,7 +259225,12 @@ SUPPORT_CHARTS = {
         },
         "4353": {
           "id": 4353,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4812,
+              "version": "2026.10.7"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "cloudflared",
@@ -247371,7 +259259,12 @@ SUPPORT_CHARTS = {
         },
         "4357": {
           "id": 4357,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4816,
+              "version": "1.2.25+2802"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Karing",
@@ -247400,7 +259293,12 @@ SUPPORT_CHARTS = {
         },
         "4435": {
           "id": 4435,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4896,
+              "version": "1.5.20"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Firezone",
@@ -247429,7 +259327,12 @@ SUPPORT_CHARTS = {
         },
         "4450": {
           "id": 4450,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4911,
+              "version": "1.26.10"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Sparkle",
@@ -247458,7 +259361,12 @@ SUPPORT_CHARTS = {
         },
         "4457": {
           "id": 4457,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4918,
+              "version": "2026.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Mullvad VPN",
@@ -247487,7 +259395,12 @@ SUPPORT_CHARTS = {
         },
         "4468": {
           "id": 4468,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4929,
+              "version": "1.4.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Throne",
@@ -247516,7 +259429,12 @@ SUPPORT_CHARTS = {
         },
         "4480": {
           "id": 4480,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4941,
+              "version": "1.2.7"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Frpc-Desktop",
@@ -247545,7 +259463,12 @@ SUPPORT_CHARTS = {
         },
         "4518": {
           "id": 4518,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4979,
+              "version": "0.5.15"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Yggdrasil Network",
@@ -247574,7 +259497,12 @@ SUPPORT_CHARTS = {
         },
         "4552": {
           "id": 4552,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5013,
+              "version": "1.274.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "MetaCubeXD",
@@ -247699,6 +259627,74 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "Koala Clash",
+              "methods": {}
+            }
+          }
+        },
+        "5042": {
+          "id": 5042,
+          "tested_points": [
+            {
+              "signature": 5523,
+              "version": "4.0.2-603"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Airwall Agent",
+          "signatures": {
+            "5523": {
+              "signature": 5523,
+              "product": {
+                "id": 5042,
+                "name": "Airwall Agent"
+              },
+              "vendor": {
+                "id": 3059,
+                "name": "Tempered Networks"
+              },
+              "categories": {
+                "13": {
+                  "id": 13,
+                  "name": "VPN_CLIENT"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Airwall Agent",
+              "methods": {}
+            }
+          }
+        },
+        "5063": {
+          "id": 5063,
+          "tested_points": [
+            {
+              "signature": 5544,
+              "version": "2.1.2"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Defguard",
+          "signatures": {
+            "5544": {
+              "signature": 5544,
+              "product": {
+                "id": 5063,
+                "name": "Defguard"
+              },
+              "vendor": {
+                "id": 3077,
+                "name": "Defguard"
+              },
+              "categories": {
+                "13": {
+                  "id": 13,
+                  "name": "VPN_CLIENT"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Defguard",
               "methods": {}
             }
           }
@@ -248479,6 +260475,108 @@ SUPPORT_CHARTS = {
                   }
                 }
               }
+            }
+          }
+        },
+        "5127": {
+          "id": 5127,
+          "tested_points": [
+            {
+              "signature": 5608,
+              "version": "0.1.8"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "NetsGo",
+          "signatures": {
+            "5608": {
+              "signature": 5608,
+              "product": {
+                "id": 5127,
+                "name": "NetsGo"
+              },
+              "vendor": {
+                "id": 2023,
+                "name": "github"
+              },
+              "categories": {
+                "13": {
+                  "id": 13,
+                  "name": "VPN_CLIENT"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "NetsGo",
+              "methods": {}
+            }
+          }
+        },
+        "5148": {
+          "id": 5148,
+          "tested_points": [
+            {
+              "signature": 5629,
+              "version": "0.6.2+e2ff6dae4dea271a907cd6d6e90cc7106f7024c6"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "carton",
+          "signatures": {
+            "5629": {
+              "signature": 5629,
+              "product": {
+                "id": 5148,
+                "name": "carton"
+              },
+              "vendor": {
+                "id": 3147,
+                "name": "Unifan"
+              },
+              "categories": {
+                "13": {
+                  "id": 13,
+                  "name": "VPN_CLIENT"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "carton",
+              "methods": {}
+            }
+          }
+        },
+        "5177": {
+          "id": 5177,
+          "tested_points": [
+            {
+              "signature": 5658,
+              "version": "2.0.50"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Securepoint SSL VPN",
+          "signatures": {
+            "5658": {
+              "signature": 5658,
+              "product": {
+                "id": 5177,
+                "name": "Securepoint SSL VPN"
+              },
+              "vendor": {
+                "id": 3175,
+                "name": "Securepoint GmbH"
+              },
+              "categories": {
+                "13": {
+                  "id": 13,
+                  "name": "VPN_CLIENT"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Securepoint SSL VPN",
+              "methods": {}
             }
           }
         },
@@ -250314,7 +262412,12 @@ SUPPORT_CHARTS = {
         },
         "3870": {
           "id": 3870,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4322,
+              "version": "2.4.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "cv4pve-cli",
@@ -250343,7 +262446,12 @@ SUPPORT_CHARTS = {
         },
         "3918": {
           "id": 3918,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4371,
+              "version": "3.26.826.17182"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "FSLogix",
@@ -250372,7 +262480,12 @@ SUPPORT_CHARTS = {
         },
         "3953": {
           "id": 3953,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4407,
+              "version": "1.25.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "DDEV",
@@ -250401,7 +262514,12 @@ SUPPORT_CHARTS = {
         },
         "3998": {
           "id": 3998,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4452,
+              "version": "5.3.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "usbipd-win",
@@ -250430,7 +262548,12 @@ SUPPORT_CHARTS = {
         },
         "4029": {
           "id": 4029,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4486,
+              "version": "0.4.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "IndepenDesk",
@@ -250459,7 +262582,12 @@ SUPPORT_CHARTS = {
         },
         "4095": {
           "id": 4095,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4553,
+              "version": "1.0.15732.100"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Remote Desktop Services Infrastructure Agent",
@@ -250492,7 +262620,12 @@ SUPPORT_CHARTS = {
         },
         "4206": {
           "id": 4206,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4664,
+              "version": "1.2.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "ViceSharp",
@@ -250525,7 +262658,12 @@ SUPPORT_CHARTS = {
         },
         "4309": {
           "id": 4309,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4768,
+              "version": "1.39.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Kubernetes - Minikube - A Local Kubernetes Development Environment",
@@ -250554,7 +262692,12 @@ SUPPORT_CHARTS = {
         },
         "4323": {
           "id": 4323,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4782,
+              "version": "5.0.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "windows95",
@@ -250583,7 +262726,12 @@ SUPPORT_CHARTS = {
         },
         "4333": {
           "id": 4333,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4792,
+              "version": "1.18.6"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Sandboxie-Plus",
@@ -250616,7 +262764,12 @@ SUPPORT_CHARTS = {
         },
         "4334": {
           "id": 4334,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4793,
+              "version": "5.73.8"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Sandboxie",
@@ -250645,7 +262798,12 @@ SUPPORT_CHARTS = {
         },
         "4344": {
           "id": 4344,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4803,
+              "version": "50.0.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Wasmtime",
@@ -250674,7 +262832,12 @@ SUPPORT_CHARTS = {
         },
         "4355": {
           "id": 4355,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4814,
+              "version": "2.8.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "PCSX2",
@@ -251070,7 +263233,12 @@ SUPPORT_CHARTS = {
         },
         "4565": {
           "id": 4565,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5026,
+              "version": "0.13.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "WSL Dashboard",
@@ -251099,7 +263267,12 @@ SUPPORT_CHARTS = {
         },
         "4572": {
           "id": 4572,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5033,
+              "version": "2026.10.01"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "DOSBox-X",
@@ -251128,7 +263301,12 @@ SUPPORT_CHARTS = {
         },
         "4637": {
           "id": 4637,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5105,
+              "version": "5.61.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "AutomatedLab",
@@ -251157,7 +263335,12 @@ SUPPORT_CHARTS = {
         },
         "4665": {
           "id": 4665,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5135,
+              "version": "0.83.0-7b400"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "DOSBox Staging",
@@ -251190,7 +263373,12 @@ SUPPORT_CHARTS = {
         },
         "4668": {
           "id": 4668,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5138,
+              "version": "9.9.10483"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Shadow",
@@ -252184,6 +264372,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 2866,
               "version": "7.35.20712.0"
+            },
+            {
+              "signature": 2866,
+              "version": "8.11.21510.0"
             }
           ],
           "labels": [
@@ -254183,6 +266375,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 3194,
               "version": "10.0.26300.9711"
+            },
+            {
+              "signature": 3194,
+              "version": "10.0.26300.9974"
             }
           ],
           "labels": [
@@ -256934,7 +269130,12 @@ SUPPORT_CHARTS = {
         },
         "3824": {
           "id": 3824,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4276,
+              "version": "1.18.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Nvidia GPU Exporter",
@@ -256963,7 +269164,12 @@ SUPPORT_CHARTS = {
         },
         "3851": {
           "id": 3851,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4303,
+              "version": "2.0.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "New Relic Infrastructure Agent",
@@ -257192,7 +269398,12 @@ SUPPORT_CHARTS = {
         },
         "3931": {
           "id": 3931,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4384,
+              "version": "1.69.03579.3449"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Azure Connected Machine Agent",
@@ -257317,7 +269528,12 @@ SUPPORT_CHARTS = {
         },
         "3955": {
           "id": 3955,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4409,
+              "version": "4.8.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Dexcom Uploader",
@@ -257346,7 +269562,12 @@ SUPPORT_CHARTS = {
         },
         "3982": {
           "id": 3982,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4436,
+              "version": "1.3.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "DMT840MD Controller Software",
@@ -257375,7 +269596,12 @@ SUPPORT_CHARTS = {
         },
         "4094": {
           "id": 4094,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4552,
+              "version": "2.0.19"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Windows Battery Life Tool",
@@ -257404,7 +269630,12 @@ SUPPORT_CHARTS = {
         },
         "4175": {
           "id": 4175,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4633,
+              "version": "1.60.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "MyTraL",
@@ -257433,7 +269664,12 @@ SUPPORT_CHARTS = {
         },
         "4184": {
           "id": 4184,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4642,
+              "version": "1.5.0.861"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "conneQt Toolbar (TPP SystmOne)",
@@ -257462,7 +269698,12 @@ SUPPORT_CHARTS = {
         },
         "4221": {
           "id": 4221,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4679,
+              "version": "3.15.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "AWS Loggy",
@@ -257491,7 +269732,12 @@ SUPPORT_CHARTS = {
         },
         "4232": {
           "id": 4232,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4690,
+              "version": "1.4.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "alter",
@@ -257524,7 +269770,12 @@ SUPPORT_CHARTS = {
         },
         "4236": {
           "id": 4236,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4694,
+              "version": "2.1.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "timeware Biostar Agent",
@@ -257553,7 +269804,12 @@ SUPPORT_CHARTS = {
         },
         "4258": {
           "id": 4258,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4716,
+              "version": "0.2.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "BumbleHive",
@@ -257582,7 +269838,12 @@ SUPPORT_CHARTS = {
         },
         "4325": {
           "id": 4325,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4784,
+              "version": "5.24.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "osquery",
@@ -257615,7 +269876,12 @@ SUPPORT_CHARTS = {
         },
         "4351": {
           "id": 4351,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4810,
+              "version": "4.0.26255.346"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "System Informer (Canary)",
@@ -257648,7 +269914,12 @@ SUPPORT_CHARTS = {
         },
         "4388": {
           "id": 4388,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4847,
+              "version": "9.5.6"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Beats winlogbeat",
@@ -257677,7 +269948,12 @@ SUPPORT_CHARTS = {
         },
         "4389": {
           "id": 4389,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4848,
+              "version": "9.5.6"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Beats auditbeat",
@@ -257706,7 +269982,12 @@ SUPPORT_CHARTS = {
         },
         "4390": {
           "id": 4390,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4849,
+              "version": "9.5.6"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Beats heartbeat",
@@ -257769,7 +270050,12 @@ SUPPORT_CHARTS = {
         },
         "4392": {
           "id": 4392,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4851,
+              "version": "9.5.6"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Beats packetbeat",
@@ -257798,7 +270084,12 @@ SUPPORT_CHARTS = {
         },
         "4393": {
           "id": 4393,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4852,
+              "version": "9.5.6"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Beats metricbeat",
@@ -257827,7 +270118,12 @@ SUPPORT_CHARTS = {
         },
         "4445": {
           "id": 4445,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4906,
+              "version": "5.1.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "fluent-bit",
@@ -257856,7 +270152,12 @@ SUPPORT_CHARTS = {
         },
         "4489": {
           "id": 4489,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4950,
+              "version": "2.18.2.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Tautulli",
@@ -257885,7 +270186,12 @@ SUPPORT_CHARTS = {
         },
         "4494": {
           "id": 4494,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4955,
+              "version": "1.22.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Stretchly",
@@ -257914,7 +270220,12 @@ SUPPORT_CHARTS = {
         },
         "4575": {
           "id": 4575,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5036,
+              "version": "0.32.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "windows_exporter",
@@ -257943,7 +270254,12 @@ SUPPORT_CHARTS = {
         },
         "4577": {
           "id": 4577,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5038,
+              "version": "1.21.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Alloy",
@@ -258006,7 +270322,12 @@ SUPPORT_CHARTS = {
         },
         "4647": {
           "id": 4647,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5117,
+              "version": "10.8"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Servy",
@@ -258035,7 +270356,12 @@ SUPPORT_CHARTS = {
         },
         "4663": {
           "id": 4663,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5133,
+              "version": "1.11.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Workrave",
@@ -258092,6 +270418,40 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "step-agent",
+              "methods": {}
+            }
+          }
+        },
+        "5195": {
+          "id": 5195,
+          "tested_points": [
+            {
+              "signature": 5676,
+              "version": "2.70.0.11589"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Tidepool Uploader",
+          "signatures": {
+            "5676": {
+              "signature": 5676,
+              "product": {
+                "id": 5195,
+                "name": "Tidepool Uploader"
+              },
+              "vendor": {
+                "id": 3190,
+                "name": "Tidepool Project"
+              },
+              "categories": {
+                "15": {
+                  "id": 15,
+                  "name": "HEALTH_AGENT"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Tidepool Uploader",
               "methods": {}
             }
           }
@@ -263456,6 +275816,10 @@ SUPPORT_CHARTS = {
               "version": "26276.513.5241.9675"
             },
             {
+              "signature": 3797,
+              "version": "26288.2004.5269.3420"
+            },
+            {
               "signature": 3799,
               "version": "24060.3102.2733.5911"
             },
@@ -268446,7 +280810,12 @@ SUPPORT_CHARTS = {
         },
         "3863": {
           "id": 3863,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4315,
+              "version": "0.19.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "OpenPubkey SSH",
@@ -268791,7 +281160,12 @@ SUPPORT_CHARTS = {
         },
         "3920": {
           "id": 3920,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4373,
+              "version": "2.7.6.22"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Windows Admin Center (v2)",
@@ -268937,7 +281311,12 @@ SUPPORT_CHARTS = {
         },
         "3956": {
           "id": 3956,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4410,
+              "version": "26.3.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Devolutions Gateway",
@@ -269332,7 +281711,12 @@ SUPPORT_CHARTS = {
         },
         "4095": {
           "id": 4095,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4553,
+              "version": "1.0.15732.100"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Remote Desktop Services Infrastructure Agent",
@@ -269365,7 +281749,12 @@ SUPPORT_CHARTS = {
         },
         "4096": {
           "id": 4096,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4554,
+              "version": "1.8.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Nebula Terminal",
@@ -269398,7 +281787,12 @@ SUPPORT_CHARTS = {
         },
         "4119": {
           "id": 4119,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4577,
+              "version": "0.2.7"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Shell360",
@@ -269427,7 +281821,12 @@ SUPPORT_CHARTS = {
         },
         "4135": {
           "id": 4135,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4593,
+              "version": "1.117.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "ScaleFT",
@@ -269456,7 +281855,12 @@ SUPPORT_CHARTS = {
         },
         "4229": {
           "id": 4229,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4687,
+              "version": "1.0.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "TeleCode",
@@ -269489,7 +281893,12 @@ SUPPORT_CHARTS = {
         },
         "4230": {
           "id": 4230,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4688,
+              "version": "1.0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Ternix",
@@ -269518,7 +281927,12 @@ SUPPORT_CHARTS = {
         },
         "4238": {
           "id": 4238,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4696,
+              "version": "1.1.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "WOL Manager",
@@ -269551,7 +281965,12 @@ SUPPORT_CHARTS = {
         },
         "4361": {
           "id": 4361,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4820,
+              "version": "5.9.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "electerm",
@@ -269580,7 +281999,12 @@ SUPPORT_CHARTS = {
         },
         "4371": {
           "id": 4371,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4830,
+              "version": "24.10"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "XPipe",
@@ -269609,7 +282033,12 @@ SUPPORT_CHARTS = {
         },
         "4404": {
           "id": 4404,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4863,
+              "version": "3.3.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Escrcpy",
@@ -269638,7 +282067,12 @@ SUPPORT_CHARTS = {
         },
         "4444": {
           "id": 4444,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4905,
+              "version": "10.0.0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "OpenSSH Preview",
@@ -269667,7 +282101,12 @@ SUPPORT_CHARTS = {
         },
         "4461": {
           "id": 4461,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4922,
+              "version": "1.16.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "TigerVNC",
@@ -269696,7 +282135,12 @@ SUPPORT_CHARTS = {
         },
         "4496": {
           "id": 4496,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4957,
+              "version": "1.1.90"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Netcatty",
@@ -269725,7 +282169,12 @@ SUPPORT_CHARTS = {
         },
         "4651": {
           "id": 4651,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5121,
+              "version": "4.11.4.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Veyon",
@@ -269884,6 +282333,150 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "tty7",
+              "methods": {}
+            }
+          }
+        },
+        "5031": {
+          "id": 5031,
+          "tested_points": [
+            {
+              "signature": 5507,
+              "version": "2026.3.3.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Devolutions Agent",
+          "signatures": {
+            "5507": {
+              "signature": 5507,
+              "product": {
+                "id": 5031,
+                "name": "Devolutions Agent"
+              },
+              "vendor": {
+                "id": 1815,
+                "name": "Devolutions inc."
+              },
+              "categories": {
+                "16": {
+                  "id": 16,
+                  "name": "REMOTE_CONTROL"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Devolutions Agent",
+              "methods": {}
+            }
+          }
+        },
+        "5095": {
+          "id": 5095,
+          "tested_points": [
+            {
+              "signature": 5576,
+              "version": "2026.10.26.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Devolutions Microsoft RDP Extensions",
+          "signatures": {
+            "5576": {
+              "signature": 5576,
+              "product": {
+                "id": 5095,
+                "name": "Devolutions Microsoft RDP Extensions"
+              },
+              "vendor": {
+                "id": 1935,
+                "name": "Devolutions Inc."
+              },
+              "categories": {
+                "16": {
+                  "id": 16,
+                  "name": "REMOTE_CONTROL"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Devolutions Microsoft RDP Extensions",
+              "methods": {}
+            }
+          }
+        },
+        "5200": {
+          "id": 5200,
+          "tested_points": [
+            {
+              "signature": 5681,
+              "version": "7.5.3.264"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "GlanceGuest",
+          "signatures": {
+            "5681": {
+              "signature": 5681,
+              "product": {
+                "id": 5200,
+                "name": "GlanceGuest"
+              },
+              "vendor": {
+                "id": 3195,
+                "name": "Glance Networks, Inc."
+              },
+              "categories": {
+                "16": {
+                  "id": 16,
+                  "name": "REMOTE_CONTROL"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "GlanceGuest",
+              "methods": {
+                "constant": {
+                  "102": {
+                    "id": 102,
+                    "code": -11,
+                    "name": "Run"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "5227": {
+          "id": 5227,
+          "tested_points": [
+            {
+              "signature": 5706,
+              "version": "7.5.3.264"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Glance",
+          "signatures": {
+            "5706": {
+              "signature": 5706,
+              "product": {
+                "id": 5227,
+                "name": "Glance"
+              },
+              "vendor": {
+                "id": 3195,
+                "name": "Glance Networks, Inc."
+              },
+              "categories": {
+                "16": {
+                  "id": 16,
+                  "name": "REMOTE_CONTROL"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "Glance",
               "methods": {}
             }
           }
@@ -271453,7 +284046,12 @@ SUPPORT_CHARTS = {
         },
         "4031": {
           "id": 4031,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4488,
+              "version": "0.16.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Vega",
@@ -271482,7 +284080,12 @@ SUPPORT_CHARTS = {
         },
         "4106": {
           "id": 4106,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4564,
+              "version": "0.7.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "LanTransfer",
@@ -271511,7 +284114,12 @@ SUPPORT_CHARTS = {
         },
         "4150": {
           "id": 4150,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4608,
+              "version": "1.4.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Oxolan",
@@ -271540,7 +284148,12 @@ SUPPORT_CHARTS = {
         },
         "4177": {
           "id": 4177,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4635,
+              "version": "0.0.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "qBittorrentCompanion",
@@ -271569,7 +284182,12 @@ SUPPORT_CHARTS = {
         },
         "4225": {
           "id": 4225,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4683,
+              "version": "1.0.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "SyntroSend",
@@ -271598,7 +284216,12 @@ SUPPORT_CHARTS = {
         },
         "4284": {
           "id": 4284,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4742,
+              "version": "32.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Bitcoin Core",
@@ -271627,7 +284250,12 @@ SUPPORT_CHARTS = {
         },
         "4352": {
           "id": 4352,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4811,
+              "version": "0.24.3036"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Jackett",
@@ -271656,7 +284284,12 @@ SUPPORT_CHARTS = {
         },
         "4372": {
           "id": 4372,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4831,
+              "version": "6.0.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Radarr",
@@ -271685,7 +284318,12 @@ SUPPORT_CHARTS = {
         },
         "4411": {
           "id": 4411,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4870,
+              "version": "2.7.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Chia",
@@ -271714,7 +284352,12 @@ SUPPORT_CHARTS = {
         },
         "4472": {
           "id": 4472,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4933,
+              "version": "2.7.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Prowlarr",
@@ -271747,7 +284390,12 @@ SUPPORT_CHARTS = {
         },
         "4492": {
           "id": 4492,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4953,
+              "version": "0.50.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "IPFS Desktop",
@@ -271823,7 +284471,12 @@ SUPPORT_CHARTS = {
         },
         "4522": {
           "id": 4522,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4983,
+              "version": "10.0.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Flying Carpet",
@@ -271852,7 +284505,12 @@ SUPPORT_CHARTS = {
         },
         "4530": {
           "id": 4530,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4991,
+              "version": "1.10.11"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Bisq",
@@ -271881,7 +284539,12 @@ SUPPORT_CHARTS = {
         },
         "4557": {
           "id": 4557,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5018,
+              "version": "2.0.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Syncthing",
@@ -271961,7 +284624,12 @@ SUPPORT_CHARTS = {
         },
         "4614": {
           "id": 4614,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5082,
+              "version": "2.8.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Wasabi Wallet",
@@ -271990,7 +284658,12 @@ SUPPORT_CHARTS = {
         },
         "4620": {
           "id": 4620,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5088,
+              "version": "8.2.13"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "BOINC",
@@ -272019,7 +284692,12 @@ SUPPORT_CHARTS = {
         },
         "4644": {
           "id": 4644,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5113,
+              "version": "2.2.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "SyncTrayzor (x64)",
@@ -272048,7 +284726,12 @@ SUPPORT_CHARTS = {
         },
         "4652": {
           "id": 4652,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5122,
+              "version": "4.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "BiglyBT",
@@ -272110,7 +284793,12 @@ SUPPORT_CHARTS = {
         },
         "4661": {
           "id": 4661,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5131,
+              "version": "1.6.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "UniClipboard",
@@ -272549,6 +285237,74 @@ SUPPORT_CHARTS = {
             }
           }
         },
+        "5147": {
+          "id": 5147,
+          "tested_points": [
+            {
+              "signature": 5628,
+              "version": "2.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Minerva",
+          "signatures": {
+            "5628": {
+              "signature": 5628,
+              "product": {
+                "id": 5147,
+                "name": "Minerva"
+              },
+              "vendor": {
+                "id": 3146,
+                "name": "minerva-archive"
+              },
+              "categories": {
+                "17": {
+                  "id": 17,
+                  "name": "P2PA"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Minerva",
+              "methods": {}
+            }
+          }
+        },
+        "5149": {
+          "id": 5149,
+          "tested_points": [
+            {
+              "signature": 5630,
+              "version": "1.9.29.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Salad",
+          "signatures": {
+            "5630": {
+              "signature": 5630,
+              "product": {
+                "id": 5149,
+                "name": "Salad"
+              },
+              "vendor": {
+                "id": 3148,
+                "name": "Salad Technologies"
+              },
+              "categories": {
+                "17": {
+                  "id": 17,
+                  "name": "P2PA"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Salad",
+              "methods": {}
+            }
+          }
+        },
         "52": {
           "id": 52,
           "tested_points": [
@@ -272599,6 +285355,40 @@ SUPPORT_CHARTS = {
                   }
                 }
               }
+            }
+          }
+        },
+        "5230": {
+          "id": 5230,
+          "tested_points": [
+            {
+              "signature": 5709,
+              "version": "0.16.16"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Weaver",
+          "signatures": {
+            "5709": {
+              "signature": 5709,
+              "product": {
+                "id": 5230,
+                "name": "Weaver"
+              },
+              "vendor": {
+                "id": 3217,
+                "name": "Scryer Media"
+              },
+              "categories": {
+                "17": {
+                  "id": 17,
+                  "name": "P2PA"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Weaver",
+              "methods": {}
             }
           }
         },
@@ -275982,6 +288772,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 2059,
               "version": "4.53.280"
+            },
+            {
+              "signature": 2059,
+              "version": "4.53.287"
+            },
+            {
+              "signature": 2059,
+              "version": "4.53.292"
             }
           ],
           "labels": [],
@@ -276942,6 +289740,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 3797,
               "version": "26276.513.5241.9675"
+            },
+            {
+              "signature": 3797,
+              "version": "26288.2004.5269.3420"
             },
             {
               "signature": 3799,
@@ -282382,7 +295184,12 @@ SUPPORT_CHARTS = {
         },
         "3834": {
           "id": 3834,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4286,
+              "version": "1.18.30"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Aircall Workspace",
@@ -282595,7 +295402,12 @@ SUPPORT_CHARTS = {
         },
         "3908": {
           "id": 3908,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4360,
+              "version": "4.19.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Rocket.Chat",
@@ -282877,7 +295689,12 @@ SUPPORT_CHARTS = {
         },
         "3938": {
           "id": 3938,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4392,
+              "version": "8.4.7"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Feishu",
@@ -283276,7 +296093,12 @@ SUPPORT_CHARTS = {
         },
         "4007": {
           "id": 4007,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4461,
+              "version": "6.0.9.3153"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "ClassIn X",
@@ -283305,7 +296127,12 @@ SUPPORT_CHARTS = {
         },
         "4033": {
           "id": 4033,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4490,
+              "version": "7.06.1.83"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "IdeaShare",
@@ -283334,7 +296161,12 @@ SUPPORT_CHARTS = {
         },
         "4092": {
           "id": 4092,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4550,
+              "version": "1.9.26273.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Desktop companion application for Dynamics 365 Contact Center",
@@ -283363,7 +296195,12 @@ SUPPORT_CHARTS = {
         },
         "4198": {
           "id": 4198,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4656,
+              "version": "5.2.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "SeaMeet Snap Recorder",
@@ -283396,7 +296233,12 @@ SUPPORT_CHARTS = {
         },
         "4275": {
           "id": 4275,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4733,
+              "version": "4.5.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "ZohoVoice-Desktop",
@@ -283425,7 +296267,12 @@ SUPPORT_CHARTS = {
         },
         "4541": {
           "id": 4541,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5002,
+              "version": "1.21.9"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Streamlabs Desktop",
@@ -283458,7 +296305,12 @@ SUPPORT_CHARTS = {
         },
         "4629": {
           "id": 4629,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5097,
+              "version": "6.3.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Mattermost",
@@ -284959,7 +297811,12 @@ SUPPORT_CHARTS = {
         },
         "3839": {
           "id": 3839,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4291,
+              "version": "2.1.11"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "PokerTH",
@@ -284988,7 +297845,12 @@ SUPPORT_CHARTS = {
         },
         "3887": {
           "id": 3887,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4339,
+              "version": "0.9.2.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "UndertaleModTool",
@@ -285017,7 +297879,12 @@ SUPPORT_CHARTS = {
         },
         "3957": {
           "id": 3957,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4411,
+              "version": "1.1.1.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "VRCFaceTracking.Avalonia",
@@ -285046,7 +297913,12 @@ SUPPORT_CHARTS = {
         },
         "3988": {
           "id": 3988,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4442,
+              "version": "5.5.24"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "DMMGamePlayer",
@@ -285075,7 +297947,12 @@ SUPPORT_CHARTS = {
         },
         "4001": {
           "id": 4001,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4455,
+              "version": "9.2.7.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "斗鱼直播",
@@ -285104,7 +297981,12 @@ SUPPORT_CHARTS = {
         },
         "4015": {
           "id": 4015,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4469,
+              "version": "2.6.6"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "LegendCTL",
@@ -285133,7 +298015,12 @@ SUPPORT_CHARTS = {
         },
         "4022": {
           "id": 4022,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4479,
+              "version": "0.2.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "lode",
@@ -285162,7 +298049,12 @@ SUPPORT_CHARTS = {
         },
         "4059": {
           "id": 4059,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4517,
+              "version": "1.0.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Accshift",
@@ -285191,7 +298083,12 @@ SUPPORT_CHARTS = {
         },
         "4064": {
           "id": 4064,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4522,
+              "version": "11.3.3.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "雷神加速器",
@@ -285224,7 +298121,12 @@ SUPPORT_CHARTS = {
         },
         "4069": {
           "id": 4069,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4527,
+              "version": "2026.7.1004691"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Logitech G HUB",
@@ -285253,7 +298155,12 @@ SUPPORT_CHARTS = {
         },
         "4091": {
           "id": 4091,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4549,
+              "version": "0.1.24"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Micr",
@@ -285282,7 +298189,12 @@ SUPPORT_CHARTS = {
         },
         "4093": {
           "id": 4093,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4551,
+              "version": "4.0.306"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Microsoft GameInput",
@@ -285311,7 +298223,12 @@ SUPPORT_CHARTS = {
         },
         "4112": {
           "id": 4112,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4570,
+              "version": "0.16.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Modrex",
@@ -285340,7 +298257,12 @@ SUPPORT_CHARTS = {
         },
         "4134": {
           "id": 4134,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4592,
+              "version": "13"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Ogulniega Minecraft",
@@ -285369,7 +298291,12 @@ SUPPORT_CHARTS = {
         },
         "4155": {
           "id": 4155,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4613,
+              "version": "2.67.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Path of Building Community",
@@ -285398,7 +298325,12 @@ SUPPORT_CHARTS = {
         },
         "4158": {
           "id": 4158,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4616,
+              "version": "0.8.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "PingRank.gg",
@@ -285427,7 +298359,12 @@ SUPPORT_CHARTS = {
         },
         "4180": {
           "id": 4180,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4638,
+              "version": "26.11.2-stable"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Quadrant",
@@ -285456,7 +298393,12 @@ SUPPORT_CHARTS = {
         },
         "4196": {
           "id": 4196,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4654,
+              "version": "1.5.7"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "GodotHub",
@@ -285485,7 +298427,12 @@ SUPPORT_CHARTS = {
         },
         "4203": {
           "id": 4203,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4661,
+              "version": "0.4.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Rune",
@@ -285514,7 +298461,12 @@ SUPPORT_CHARTS = {
         },
         "4206": {
           "id": 4206,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4664,
+              "version": "1.2.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "ViceSharp",
@@ -285547,7 +298499,12 @@ SUPPORT_CHARTS = {
         },
         "4211": {
           "id": 4211,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4669,
+              "version": "1.3.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Achievements",
@@ -285576,7 +298533,12 @@ SUPPORT_CHARTS = {
         },
         "4223": {
           "id": 4223,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4681,
+              "version": "1.2.8.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "palctl",
@@ -285605,7 +298567,12 @@ SUPPORT_CHARTS = {
         },
         "4235": {
           "id": 4235,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4693,
+              "version": "1.5.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Tier1Suite",
@@ -285638,7 +298605,12 @@ SUPPORT_CHARTS = {
         },
         "4240": {
           "id": 4240,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4698,
+              "version": "4.14.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "TradeSkillMaster Application",
@@ -285667,7 +298639,12 @@ SUPPORT_CHARTS = {
         },
         "4257": {
           "id": 4257,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4715,
+              "version": "2.2.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "USKMaker",
@@ -285700,7 +298677,12 @@ SUPPORT_CHARTS = {
         },
         "4300": {
           "id": 4300,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4759,
+              "version": "2026.914.233613"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Sunshine",
@@ -285729,7 +298711,12 @@ SUPPORT_CHARTS = {
         },
         "4341": {
           "id": 4341,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4800,
+              "version": "2026.10.11"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "OpenRA",
@@ -285758,7 +298745,12 @@ SUPPORT_CHARTS = {
         },
         "4345": {
           "id": 4345,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4804,
+              "version": "4.4.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Hydra",
@@ -285787,7 +298779,12 @@ SUPPORT_CHARTS = {
         },
         "4346": {
           "id": 4346,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4805,
+              "version": "3.4.14"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "SDL3",
@@ -285816,7 +298813,12 @@ SUPPORT_CHARTS = {
         },
         "4348": {
           "id": 4348,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4807,
+              "version": "0.5.7"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "OpenRCT2",
@@ -285845,7 +298847,12 @@ SUPPORT_CHARTS = {
         },
         "4355": {
           "id": 4355,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4814,
+              "version": "2.8.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "PCSX2",
@@ -285878,7 +298885,12 @@ SUPPORT_CHARTS = {
         },
         "4366": {
           "id": 4366,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4825,
+              "version": "2.5.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Game Cheats Manager",
@@ -285907,7 +298919,12 @@ SUPPORT_CHARTS = {
         },
         "4369": {
           "id": 4369,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4828,
+              "version": "1.20.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "PPSSPP",
@@ -285936,7 +298953,12 @@ SUPPORT_CHARTS = {
         },
         "4376": {
           "id": 4376,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4835,
+              "version": "1.22.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "RetroArch",
@@ -285965,7 +298987,12 @@ SUPPORT_CHARTS = {
         },
         "4377": {
           "id": 4377,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4836,
+              "version": "10.63"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Playnite",
@@ -285994,7 +299021,12 @@ SUPPORT_CHARTS = {
         },
         "4397": {
           "id": 4397,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4856,
+              "version": "2.22.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Heroic",
@@ -286023,7 +299055,12 @@ SUPPORT_CHARTS = {
         },
         "4414": {
           "id": 4414,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4873,
+              "version": "11.1.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Prism Launcher",
@@ -286052,7 +299089,12 @@ SUPPORT_CHARTS = {
         },
         "4442": {
           "id": 4442,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4903,
+              "version": "15.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "OpenTTD",
@@ -286081,7 +299123,12 @@ SUPPORT_CHARTS = {
         },
         "4459": {
           "id": 4459,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4920,
+              "version": "0.11.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Endless Sky",
@@ -286110,7 +299157,12 @@ SUPPORT_CHARTS = {
         },
         "4460": {
           "id": 4460,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4921,
+              "version": "1.2.7.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "DLSS Swapper",
@@ -286139,7 +299191,12 @@ SUPPORT_CHARTS = {
         },
         "4502": {
           "id": 4502,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4963,
+              "version": "5.2.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Blockbench",
@@ -286168,7 +299225,12 @@ SUPPORT_CHARTS = {
         },
         "4504": {
           "id": 4504,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4965,
+              "version": "1.7.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "VCMI",
@@ -286197,7 +299259,12 @@ SUPPORT_CHARTS = {
         },
         "4520": {
           "id": 4520,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4981,
+              "version": "1.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "SuperTuxKart",
@@ -286226,7 +299293,12 @@ SUPPORT_CHARTS = {
         },
         "4529": {
           "id": 4529,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4990,
+              "version": "2026.1.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "opentrack",
@@ -286255,7 +299327,12 @@ SUPPORT_CHARTS = {
         },
         "4540": {
           "id": 4540,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5001,
+              "version": "2.9"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "MCA Selector",
@@ -286284,7 +299361,12 @@ SUPPORT_CHARTS = {
         },
         "4541": {
           "id": 4541,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5002,
+              "version": "1.21.9"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Streamlabs Desktop",
@@ -286317,7 +299399,12 @@ SUPPORT_CHARTS = {
         },
         "4549": {
           "id": 4549,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5010,
+              "version": "0.70.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "CorsixTH",
@@ -286346,7 +299433,12 @@ SUPPORT_CHARTS = {
         },
         "4587": {
           "id": 4587,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5048,
+              "version": "7.0.20"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "XIVLauncher",
@@ -286375,7 +299467,12 @@ SUPPORT_CHARTS = {
         },
         "4588": {
           "id": 4588,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5049,
+              "version": "0.7.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "SuperTux",
@@ -286404,7 +299501,12 @@ SUPPORT_CHARTS = {
         },
         "4598": {
           "id": 4598,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5059,
+              "version": "2.12.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Twine",
@@ -286433,7 +299535,12 @@ SUPPORT_CHARTS = {
         },
         "4615": {
           "id": 4615,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5083,
+              "version": "2.6.0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Intel(R) PresentMon",
@@ -286466,7 +299573,12 @@ SUPPORT_CHARTS = {
         },
         "4632": {
           "id": 4632,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5100,
+              "version": "2.14.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "OpenDeck",
@@ -286495,7 +299607,12 @@ SUPPORT_CHARTS = {
         },
         "4636": {
           "id": 4636,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5104,
+              "version": "5.2.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "TEdit",
@@ -286524,7 +299641,12 @@ SUPPORT_CHARTS = {
         },
         "4642": {
           "id": 4642,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5111,
+              "version": "8.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "PolyMC",
@@ -286553,7 +299675,12 @@ SUPPORT_CHARTS = {
         },
         "4645": {
           "id": 4645,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5114,
+              "version": "3.10.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Blur-AutoClicker",
@@ -286582,7 +299709,12 @@ SUPPORT_CHARTS = {
         },
         "4653": {
           "id": 4653,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5123,
+              "version": "0.15.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "en-croissant",
@@ -286611,7 +299743,12 @@ SUPPORT_CHARTS = {
         },
         "4655": {
           "id": 4655,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5125,
+              "version": "20260907"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Pioneer",
@@ -286640,7 +299777,12 @@ SUPPORT_CHARTS = {
         },
         "4665": {
           "id": 4665,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5135,
+              "version": "0.83.0-7b400"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "DOSBox Staging",
@@ -286673,7 +299815,12 @@ SUPPORT_CHARTS = {
         },
         "4667": {
           "id": 4667,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5137,
+              "version": "1.83.16"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Collapse",
@@ -286702,7 +299849,12 @@ SUPPORT_CHARTS = {
         },
         "4668": {
           "id": 4668,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5138,
+              "version": "9.9.10483"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Shadow",
@@ -286735,7 +299887,12 @@ SUPPORT_CHARTS = {
         },
         "4683": {
           "id": 4683,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5156,
+              "version": "2.2.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Game Save Manager",
@@ -286968,7 +300125,12 @@ SUPPORT_CHARTS = {
         },
         "4733": {
           "id": 4733,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5206,
+              "version": "2.4.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "C-Dogs SDL",
@@ -287297,6 +300459,860 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "PathPlanner",
+              "methods": {}
+            }
+          }
+        },
+        "4993": {
+          "id": 4993,
+          "tested_points": [
+            {
+              "signature": 5469,
+              "version": "0.7.8"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Outcasts Lorekeel",
+          "signatures": {
+            "5469": {
+              "signature": 5469,
+              "product": {
+                "id": 4993,
+                "name": "Outcasts Lorekeel"
+              },
+              "vendor": {
+                "id": 2997,
+                "name": "Outcasts"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                },
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Outcasts Lorekeel",
+              "methods": {}
+            }
+          }
+        },
+        "5061": {
+          "id": 5061,
+          "tested_points": [
+            {
+              "signature": 5542,
+              "version": "1.14.1.4"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "openBVE",
+          "signatures": {
+            "5542": {
+              "signature": 5542,
+              "product": {
+                "id": 5061,
+                "name": "openBVE"
+              },
+              "vendor": {
+                "id": 3075,
+                "name": "The OpenBVE Project"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "openBVE",
+              "methods": {}
+            }
+          }
+        },
+        "5069": {
+          "id": 5069,
+          "tested_points": [
+            {
+              "signature": 5550,
+              "version": "1.12.14.2922-gha-RelWithDebInfo"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "OpenKneeboard",
+          "signatures": {
+            "5550": {
+              "signature": 5550,
+              "product": {
+                "id": 5069,
+                "name": "OpenKneeboard"
+              },
+              "vendor": {
+                "id": 3080,
+                "name": "Fred Emmott"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "OpenKneeboard",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": false,
+                            "_optional": false,
+                            "code": {
+                              "_supported": false,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": false,
+                              "_optional": false
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": "First script for (signature 5550, method 100) -- MDESDK-14229. version: trimmed major.minor.patch from file-version + registry DisplayVersion, highest wins. architecture: from main binary. language: not resolvable via available utils for this product, kept at default n/a."
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "5077": {
+          "id": 5077,
+          "tested_points": [
+            {
+              "signature": 5558,
+              "version": "1.6.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Open Rails",
+          "signatures": {
+            "5558": {
+              "signature": 5558,
+              "product": {
+                "id": 5077,
+                "name": "Open Rails"
+              },
+              "vendor": {
+                "id": 3087,
+                "name": "Open Rails Project"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Open Rails",
+              "methods": {}
+            }
+          }
+        },
+        "5090": {
+          "id": 5090,
+          "tested_points": [
+            {
+              "signature": 5571,
+              "version": "2018.4.23.13225754"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Moonscraper Chart Editor",
+          "signatures": {
+            "5571": {
+              "signature": 5571,
+              "product": {
+                "id": 5090,
+                "name": "Moonscraper Chart Editor"
+              },
+              "vendor": {
+                "id": 3097,
+                "name": "Firefox2000000"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Moonscraper Chart Editor",
+              "methods": {}
+            }
+          }
+        },
+        "5094": {
+          "id": 5094,
+          "tested_points": [],
+          "labels": [],
+          "languages": [],
+          "name": "Odamex",
+          "signatures": {
+            "5575": {
+              "signature": 5575,
+              "product": {
+                "id": 5094,
+                "name": "Odamex"
+              },
+              "vendor": {
+                "id": 3101,
+                "name": "Odamex"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Odamex",
+              "methods": {}
+            }
+          }
+        },
+        "5109": {
+          "id": 5109,
+          "tested_points": [
+            {
+              "signature": 5590,
+              "version": "3.0.75"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "User Interface for Elite Dangerous HUD Mod",
+          "signatures": {
+            "5590": {
+              "signature": 5590,
+              "product": {
+                "id": 5109,
+                "name": "User Interface for Elite Dangerous HUD Mod"
+              },
+              "vendor": {
+                "id": 3111,
+                "name": "BlueMystical"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "User Interface for Elite Dangerous HUD Mod",
+              "methods": {}
+            }
+          }
+        },
+        "5114": {
+          "id": 5114,
+          "tested_points": [
+            {
+              "signature": 5595,
+              "version": "4.2.1+Branch.main.Sha.5c4ba1efb51b5c4888a4b55987f2395d1ccfb3f1.5c4ba1efb51b5c4888a4b55987f2395d1ccfb3f1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "BabySmash!",
+          "signatures": {
+            "5595": {
+              "signature": 5595,
+              "product": {
+                "id": 5114,
+                "name": "BabySmash!"
+              },
+              "vendor": {
+                "id": 3116,
+                "name": "Scott Hanselman"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "BabySmash!",
+              "methods": {}
+            }
+          }
+        },
+        "5159": {
+          "id": 5159,
+          "tested_points": [],
+          "labels": [],
+          "languages": [],
+          "name": "WeakAuras Companion",
+          "signatures": {
+            "5640": {
+              "signature": 5640,
+              "product": {
+                "id": 5159,
+                "name": "WeakAuras Companion"
+              },
+              "vendor": {
+                "id": 3158,
+                "name": "Buds"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "WeakAuras Companion",
+              "methods": {}
+            }
+          }
+        },
+        "5163": {
+          "id": 5163,
+          "tested_points": [
+            {
+              "signature": 5644,
+              "version": "2.0.32.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Achievement Watcher",
+          "signatures": {
+            "5644": {
+              "signature": 5644,
+              "product": {
+                "id": 5163,
+                "name": "Achievement Watcher"
+              },
+              "vendor": {
+                "id": 3162,
+                "name": "Anthony Beaumont"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Achievement Watcher",
+              "methods": {}
+            }
+          }
+        },
+        "5166": {
+          "id": 5166,
+          "tested_points": [
+            {
+              "signature": 5647,
+              "version": "0.16.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Outer Wilds Mod Manager",
+          "signatures": {
+            "5647": {
+              "signature": 5647,
+              "product": {
+                "id": 5166,
+                "name": "Outer Wilds Mod Manager"
+              },
+              "vendor": {
+                "id": 3164,
+                "name": "Outer Wilds Mods"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Outer Wilds Mod Manager",
+              "methods": {}
+            }
+          }
+        },
+        "5185": {
+          "id": 5185,
+          "tested_points": [
+            {
+              "signature": 5666,
+              "version": "0.10.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Lazap",
+          "signatures": {
+            "5666": {
+              "signature": 5666,
+              "product": {
+                "id": 5185,
+                "name": "Lazap"
+              },
+              "vendor": {
+                "id": 3181,
+                "name": "lazap"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Lazap",
+              "methods": {}
+            }
+          }
+        },
+        "5194": {
+          "id": 5194,
+          "tested_points": [
+            {
+              "signature": 5675,
+              "version": "3.8.5.288"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Advanced Combat Tracker",
+          "signatures": {
+            "5675": {
+              "signature": 5675,
+              "product": {
+                "id": 5194,
+                "name": "Advanced Combat Tracker"
+              },
+              "vendor": {
+                "id": 3189,
+                "name": "EQAditu"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Advanced Combat Tracker",
+              "methods": {}
+            }
+          }
+        },
+        "5203": {
+          "id": 5203,
+          "tested_points": [
+            {
+              "signature": 5682,
+              "version": "1.0.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Jerry - Das Schachprogramm",
+          "signatures": {
+            "5682": {
+              "signature": 5682,
+              "product": {
+                "id": 5203,
+                "name": "Jerry - Das Schachprogramm"
+              },
+              "vendor": {
+                "id": 3196,
+                "name": "org.asdfjkl"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Jerry - Das Schachprogramm",
+              "methods": {}
+            }
+          }
+        },
+        "5212": {
+          "id": 5212,
+          "tested_points": [
+            {
+              "signature": 5691,
+              "version": "3.58.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Blood on the Clocktower Online",
+          "signatures": {
+            "5691": {
+              "signature": 5691,
+              "product": {
+                "id": 5212,
+                "name": "Blood on the Clocktower Online"
+              },
+              "vendor": {
+                "id": 3202,
+                "name": "Steffen Baumgart"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Blood on the Clocktower Online",
+              "methods": {}
+            }
+          }
+        },
+        "5213": {
+          "id": 5213,
+          "tested_points": [],
+          "labels": [],
+          "languages": [],
+          "name": "FlyByWire Installer",
+          "signatures": {
+            "5692": {
+              "signature": 5692,
+              "product": {
+                "id": 5213,
+                "name": "FlyByWire Installer"
+              },
+              "vendor": {
+                "id": 3203,
+                "name": "FlyByWire Simulations"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "FlyByWire Installer",
+              "methods": {}
+            }
+          }
+        },
+        "5220": {
+          "id": 5220,
+          "tested_points": [
+            {
+              "signature": 5699,
+              "version": "1.8.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "regolith",
+          "signatures": {
+            "5699": {
+              "signature": 5699,
+              "product": {
+                "id": 5220,
+                "name": "regolith"
+              },
+              "vendor": {
+                "id": 3209,
+                "name": "Bedrock-OSS"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "regolith",
+              "methods": {}
+            }
+          }
+        },
+        "5243": {
+          "id": 5243,
+          "tested_points": [
+            {
+              "signature": 5722,
+              "version": "0.6.4"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "rmcl",
+          "signatures": {
+            "5722": {
+              "signature": 5722,
+              "product": {
+                "id": 5243,
+                "name": "rmcl"
+              },
+              "vendor": {
+                "id": 3229,
+                "name": "objz"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "rmcl",
+              "methods": {}
+            }
+          }
+        },
+        "5244": {
+          "id": 5244,
+          "tested_points": [
+            {
+              "signature": 5723,
+              "version": "0.2.4"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "mcl-launcher",
+          "signatures": {
+            "5723": {
+              "signature": 5723,
+              "product": {
+                "id": 5244,
+                "name": "mcl-launcher"
+              },
+              "vendor": {
+                "id": 3229,
+                "name": "objz"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "mcl-launcher",
+              "methods": {}
+            }
+          }
+        },
+        "5259": {
+          "id": 5259,
+          "tested_points": [
+            {
+              "signature": 5738,
+              "version": "0.1.16"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Shard Launcher",
+          "signatures": {
+            "5738": {
+              "signature": 5738,
+              "product": {
+                "id": 5259,
+                "name": "Shard Launcher"
+              },
+              "vendor": {
+                "id": 3243,
+                "name": "Thomas Marchand"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Shard Launcher",
+              "methods": {}
+            }
+          }
+        },
+        "5277": {
+          "id": 5277,
+          "tested_points": [
+            {
+              "signature": 5756,
+              "version": "1.12.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "crankshaft",
+          "signatures": {
+            "5756": {
+              "signature": 5756,
+              "product": {
+                "id": 5277,
+                "name": "crankshaft"
+              },
+              "vendor": {
+                "id": 3255,
+                "name": "KraXen72"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "crankshaft",
+              "methods": {}
+            }
+          }
+        },
+        "5289": {
+          "id": 5289,
+          "tested_points": [
+            {
+              "signature": 5768,
+              "version": "1.9.1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Hearthstone Deck Tracker",
+          "signatures": {
+            "5768": {
+              "signature": 5768,
+              "product": {
+                "id": 5289,
+                "name": "Hearthstone Deck Tracker"
+              },
+              "vendor": {
+                "id": 3265,
+                "name": "HearthSim"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Hearthstone Deck Tracker",
+              "methods": {}
+            }
+          }
+        },
+        "5326": {
+          "id": 5326,
+          "tested_points": [
+            {
+              "signature": 5805,
+              "version": "3.94"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "VeTube",
+          "signatures": {
+            "5805": {
+              "signature": 5805,
+              "product": {
+                "id": 5326,
+                "name": "VeTube"
+              },
+              "vendor": {
+                "id": 3297,
+                "name": "metalalchemist"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "VeTube",
+              "methods": {}
+            }
+          }
+        },
+        "5327": {
+          "id": 5327,
+          "tested_points": [
+            {
+              "signature": 5806,
+              "version": "master"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "kmines",
+          "signatures": {
+            "5806": {
+              "signature": 5806,
+              "product": {
+                "id": 5327,
+                "name": "kmines"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "kmines",
               "methods": {}
             }
           }
@@ -288411,6 +302427,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 2543,
               "version": "278.4.3944"
+            },
+            {
+              "signature": 2543,
+              "version": "279.4.5723"
+            },
+            {
+              "signature": 2543,
+              "version": "280.4.5053"
             }
           ],
           "labels": [],
@@ -296030,6 +310054,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -302226,6 +316262,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -302803,7 +316851,12 @@ SUPPORT_CHARTS = {
         },
         "3822": {
           "id": 3822,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4274,
+              "version": "3.7.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Rclone UI",
@@ -302904,7 +316957,12 @@ SUPPORT_CHARTS = {
         },
         "3843": {
           "id": 3843,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4295,
+              "version": "1.1.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "FileHistoryClone",
@@ -303130,7 +317188,12 @@ SUPPORT_CHARTS = {
         },
         "4077": {
           "id": 4077,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4535,
+              "version": "26.4.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "MailStore Client",
@@ -303159,7 +317222,12 @@ SUPPORT_CHARTS = {
         },
         "4137": {
           "id": 4137,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4595,
+              "version": "5.1.1020"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "O&O DiskCommander Premium",
@@ -303192,7 +317260,12 @@ SUPPORT_CHARTS = {
         },
         "4138": {
           "id": 4138,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4596,
+              "version": "23.1.26049"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "O&O DiskImage Premium",
@@ -303264,7 +317337,12 @@ SUPPORT_CHARTS = {
         },
         "4183": {
           "id": 4183,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4641,
+              "version": "2.6.1+287"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Supernote Partner",
@@ -303443,7 +317521,12 @@ SUPPORT_CHARTS = {
         },
         "4248": {
           "id": 4248,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4706,
+              "version": "2.11.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Immich Folder Watch",
@@ -303513,7 +317596,12 @@ SUPPORT_CHARTS = {
         },
         "4265": {
           "id": 4265,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4723,
+              "version": "0.2.0-beta"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Windows Care Kit",
@@ -303655,7 +317743,12 @@ SUPPORT_CHARTS = {
         },
         "4354": {
           "id": 4354,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4813,
+              "version": "3.67.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Data Version Control",
@@ -303684,7 +317777,12 @@ SUPPORT_CHARTS = {
         },
         "4365": {
           "id": 4365,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4824,
+              "version": "2.4.0.104"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Duplicati 2",
@@ -303717,7 +317815,12 @@ SUPPORT_CHARTS = {
         },
         "4375": {
           "id": 4375,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4834,
+              "version": "0.23.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "KopiaUI",
@@ -303863,7 +317966,12 @@ SUPPORT_CHARTS = {
         },
         "4464": {
           "id": 4464,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4925,
+              "version": "1.14.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Backrest",
@@ -305351,6 +319459,44 @@ SUPPORT_CHARTS = {
             }
           }
         },
+        "5223": {
+          "id": 5223,
+          "tested_points": [
+            {
+              "signature": 5702,
+              "version": "5.1.1.7694"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Cozy Drive (Beta)",
+          "signatures": {
+            "5702": {
+              "signature": 5702,
+              "product": {
+                "id": 5223,
+                "name": "Cozy Drive (Beta)"
+              },
+              "vendor": {
+                "id": 3212,
+                "name": "Cozy Cloud"
+              },
+              "categories": {
+                "2": {
+                  "id": 2,
+                  "name": "BACKUP"
+                },
+                "9": {
+                  "id": 9,
+                  "name": "CLOUD_STORAGE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Cozy Drive (Beta)",
+              "methods": {}
+            }
+          }
+        },
         "523": {
           "id": 523,
           "tested_points": [
@@ -305842,6 +319988,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -311262,6 +325420,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 842,
               "version": "26.183.0920.0005"
+            },
+            {
+              "signature": 842,
+              "version": "26.212.1029.0006"
             }
           ],
           "labels": [],
@@ -313246,7 +327408,12 @@ SUPPORT_CHARTS = {
       "products": {
         "3866": {
           "id": 3866,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4318,
+              "version": "1.32.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "zizmor",
@@ -313275,7 +327442,12 @@ SUPPORT_CHARTS = {
         },
         "3911": {
           "id": 3911,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4363,
+              "version": "4.14.10"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Wazuh Agent",
@@ -313308,7 +327480,12 @@ SUPPORT_CHARTS = {
         },
         "4035": {
           "id": 4035,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4492,
+              "version": "0.2.0-preview.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Vault Prospector",
@@ -313337,7 +327514,12 @@ SUPPORT_CHARTS = {
         },
         "4222": {
           "id": 4222,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4680,
+              "version": "1.8.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "EntraChecks",
@@ -313366,7 +327548,12 @@ SUPPORT_CHARTS = {
         },
         "4253": {
           "id": 4253,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4711,
+              "version": "0.26.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "dotsider-mcp",
@@ -313399,7 +327586,12 @@ SUPPORT_CHARTS = {
         },
         "4396": {
           "id": 4396,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4855,
+              "version": "2.10.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Universal Radio Hacker",
@@ -313730,6 +327922,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 4099,
               "version": "155.0.8059.40"
+            },
+            {
+              "signature": 4099,
+              "version": "157.0.8103.51"
             }
           ],
           "labels": [],
@@ -316159,7 +330355,12 @@ SUPPORT_CHARTS = {
         },
         "3811": {
           "id": 3811,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4263,
+              "version": "2026.45.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Lemonade Server",
@@ -316188,7 +330389,12 @@ SUPPORT_CHARTS = {
         },
         "3819": {
           "id": 3819,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4271,
+              "version": "0.4.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Gonzo",
@@ -316221,7 +330427,12 @@ SUPPORT_CHARTS = {
         },
         "3845": {
           "id": 3845,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4297,
+              "version": "1.4.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "ironclaw",
@@ -316250,7 +330461,12 @@ SUPPORT_CHARTS = {
         },
         "3854": {
           "id": 3854,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4306,
+              "version": "1.0.45"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "OneWare Studio",
@@ -316279,7 +330495,12 @@ SUPPORT_CHARTS = {
         },
         "3865": {
           "id": 3865,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4317,
+              "version": "0.3.14"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "AstrBot Launcher",
@@ -316308,7 +330529,12 @@ SUPPORT_CHARTS = {
         },
         "3873": {
           "id": 3873,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4325,
+              "version": "0.1.8"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "OpenASR Desktop",
@@ -316337,7 +330563,12 @@ SUPPORT_CHARTS = {
         },
         "3884": {
           "id": 3884,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4336,
+              "version": "1.4.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Calliper",
@@ -316457,7 +330688,12 @@ SUPPORT_CHARTS = {
         },
         "3917": {
           "id": 3917,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4370,
+              "version": "1.2.310.2001"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Grammarly for Windows",
@@ -316486,7 +330722,12 @@ SUPPORT_CHARTS = {
         },
         "3960": {
           "id": 3960,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4414,
+              "version": "0.18.65"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "OpenWork",
@@ -316515,7 +330756,12 @@ SUPPORT_CHARTS = {
         },
         "3980": {
           "id": 3980,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4434,
+              "version": "0.2.13"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "DiscoverWorthy Scratchpad",
@@ -316544,7 +330790,12 @@ SUPPORT_CHARTS = {
         },
         "3995": {
           "id": 3995,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4449,
+              "version": "0.25.8"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "CodexBar for Windows",
@@ -316573,7 +330824,12 @@ SUPPORT_CHARTS = {
         },
         "3999": {
           "id": 3999,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4453,
+              "version": "4.0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Glucose",
@@ -316602,7 +330858,12 @@ SUPPORT_CHARTS = {
         },
         "4008": {
           "id": 4008,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4462,
+              "version": "0.7.30"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "DevWit",
@@ -316631,7 +330892,12 @@ SUPPORT_CHARTS = {
         },
         "4021": {
           "id": 4021,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4478,
+              "version": "0.2.10"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "KanbanViz",
@@ -316660,7 +330926,12 @@ SUPPORT_CHARTS = {
         },
         "4027": {
           "id": 4027,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4484,
+              "version": "0.4.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Live Captions",
@@ -316689,7 +330960,12 @@ SUPPORT_CHARTS = {
         },
         "4040": {
           "id": 4040,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4497,
+              "version": "0.9.4.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Echophrase",
@@ -316718,7 +330994,12 @@ SUPPORT_CHARTS = {
         },
         "4041": {
           "id": 4041,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4498,
+              "version": "0.2.25"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "InferenceHub",
@@ -316747,7 +331028,12 @@ SUPPORT_CHARTS = {
         },
         "4044": {
           "id": 4044,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4501,
+              "version": "0.2.45"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "EnsoAI",
@@ -316776,7 +331062,12 @@ SUPPORT_CHARTS = {
         },
         "4068": {
           "id": 4068,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4526,
+              "version": "0.110.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Lody",
@@ -316805,7 +331096,12 @@ SUPPORT_CHARTS = {
         },
         "4070": {
           "id": 4070,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4528,
+              "version": "2.7.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Onyx Code",
@@ -316834,7 +331130,12 @@ SUPPORT_CHARTS = {
         },
         "4073": {
           "id": 4073,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4531,
+              "version": "2.4.6"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Executor",
@@ -316863,7 +331164,12 @@ SUPPORT_CHARTS = {
         },
         "4074": {
           "id": 4074,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4532,
+              "version": "0.5.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "AIUsage.NET",
@@ -316886,13 +331192,32 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "AIUsage.NET",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "101": {
+                    "id": 101,
+                    "meta_data": {
+                      "param_support": {
+                        "running": true
+                      },
+                      "admin_required": false,
+                      "notes": "First script for (4532, 101). Signature had zero methods entries at all. Reproduced and fixed MDESDK-14174: the engine's generic fallback always returned running=false regardless of real process state. AIUsage.NET is a Velopack-packaged per-user WPF app with no Windows service; confirmed on the VM (windows_11_x64) that with the main process (current\\AIUsage.exe) alive, the fallback still reported false in all 3 privilege modes (user/admin/service). Fixed via PROCESS.isRunning([\"AIUsage.exe\"]). An initial revision also matched \"Update.exe\" (the Velopack updater helper) and was caught by its own post-push PASS gate producing a false positive (MicrosoftEdgeUpdate.exe on the VM matched as a substring) with no AIUsage.NET process alive; that name was removed before this submission."
+                    },
+                    "name": "GetRunningState"
+                  }
+                }
+              }
             }
           }
         },
         "4078": {
           "id": 4078,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4536,
+              "version": "0.5.14"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Snow App",
@@ -316921,7 +331246,12 @@ SUPPORT_CHARTS = {
         },
         "4083": {
           "id": 4083,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4541,
+              "version": "2.5.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "MeetWave",
@@ -316950,7 +331280,12 @@ SUPPORT_CHARTS = {
         },
         "4096": {
           "id": 4096,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4554,
+              "version": "1.8.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Nebula Terminal",
@@ -316983,7 +331318,12 @@ SUPPORT_CHARTS = {
         },
         "4097": {
           "id": 4097,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4555,
+              "version": "2.0.13"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "MiniMax Design",
@@ -317006,13 +331346,43 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "MiniMax Design",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "101": {
+                    "id": 101,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "running": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetRunningState"
+                  }
+                }
+              }
             }
           }
         },
         "4103": {
           "id": 4103,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4561,
+              "version": "0.2.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "DSH-Decktop",
@@ -317041,7 +331411,12 @@ SUPPORT_CHARTS = {
         },
         "4113": {
           "id": 4113,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4571,
+              "version": "0.14.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "AIRI",
@@ -317070,7 +331445,12 @@ SUPPORT_CHARTS = {
         },
         "4117": {
           "id": 4117,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4575,
+              "version": "0.7.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "AI Limits",
@@ -317099,7 +331479,12 @@ SUPPORT_CHARTS = {
         },
         "4124": {
           "id": 4124,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4582,
+              "version": "0.9.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "AI Usage Dashboard",
@@ -317128,7 +331513,12 @@ SUPPORT_CHARTS = {
         },
         "4128": {
           "id": 4128,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4586,
+              "version": "0.7.7"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Pix",
@@ -317157,7 +331547,12 @@ SUPPORT_CHARTS = {
         },
         "4133": {
           "id": 4133,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4591,
+              "version": "1.0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "TranscriptorIA",
@@ -317186,7 +331581,12 @@ SUPPORT_CHARTS = {
         },
         "4151": {
           "id": 4151,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4609,
+              "version": "0.10.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Pane",
@@ -317215,7 +331615,12 @@ SUPPORT_CHARTS = {
         },
         "4164": {
           "id": 4164,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4622,
+              "version": "2.2.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "AionUi",
@@ -317244,7 +331649,12 @@ SUPPORT_CHARTS = {
         },
         "4167": {
           "id": 4167,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4625,
+              "version": "0.6.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Interly",
@@ -317273,7 +331683,12 @@ SUPPORT_CHARTS = {
         },
         "4170": {
           "id": 4170,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4628,
+              "version": "2.3.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "WindexBar",
@@ -317306,7 +331721,12 @@ SUPPORT_CHARTS = {
         },
         "4189": {
           "id": 4189,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4647,
+              "version": "1.3.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "JYYCode",
@@ -317335,7 +331755,12 @@ SUPPORT_CHARTS = {
         },
         "4192": {
           "id": 4192,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4650,
+              "version": "0.2.50"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Grok App",
@@ -317364,7 +331789,12 @@ SUPPORT_CHARTS = {
         },
         "4197": {
           "id": 4197,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4655,
+              "version": "0.0.95"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Plotly Studio",
@@ -317393,7 +331823,12 @@ SUPPORT_CHARTS = {
         },
         "4198": {
           "id": 4198,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4656,
+              "version": "5.2.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "SeaMeet Snap Recorder",
@@ -317426,7 +331861,12 @@ SUPPORT_CHARTS = {
         },
         "4200": {
           "id": 4200,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4658,
+              "version": "2.0.18"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "OmniMend",
@@ -317459,7 +331899,12 @@ SUPPORT_CHARTS = {
         },
         "4208": {
           "id": 4208,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4666,
+              "version": "3.3.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Kai",
@@ -317488,7 +331933,12 @@ SUPPORT_CHARTS = {
         },
         "4215": {
           "id": 4215,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4673,
+              "version": "0.1.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Dev HUD",
@@ -317517,7 +331967,12 @@ SUPPORT_CHARTS = {
         },
         "4218": {
           "id": 4218,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4676,
+              "version": "0.3.26"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Spokenly",
@@ -317546,7 +332001,12 @@ SUPPORT_CHARTS = {
         },
         "4219": {
           "id": 4219,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4677,
+              "version": "0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "OpenCode",
@@ -317575,7 +332035,12 @@ SUPPORT_CHARTS = {
         },
         "4224": {
           "id": 4224,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4682,
+              "version": "1.0.10"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Stript",
@@ -317608,7 +332073,12 @@ SUPPORT_CHARTS = {
         },
         "4229": {
           "id": 4229,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4687,
+              "version": "1.0.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "TeleCode",
@@ -317641,7 +332111,12 @@ SUPPORT_CHARTS = {
         },
         "4231": {
           "id": 4231,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4689,
+              "version": "5.5.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Tesseract-OCR - open source OCR engine",
@@ -317670,7 +332145,12 @@ SUPPORT_CHARTS = {
         },
         "4243": {
           "id": 4243,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4701,
+              "version": "0.1.916-beta"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Unsloth",
@@ -317699,7 +332179,12 @@ SUPPORT_CHARTS = {
         },
         "4253": {
           "id": 4253,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4711,
+              "version": "0.26.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "dotsider-mcp",
@@ -317732,7 +332217,12 @@ SUPPORT_CHARTS = {
         },
         "4257": {
           "id": 4257,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4715,
+              "version": "2.2.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "USKMaker",
@@ -317765,7 +332255,12 @@ SUPPORT_CHARTS = {
         },
         "4260": {
           "id": 4260,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4718,
+              "version": "1.5.15"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "TokenTracker",
@@ -317794,7 +332289,12 @@ SUPPORT_CHARTS = {
         },
         "4264": {
           "id": 4264,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4722,
+              "version": "2.4.3499"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Yaps",
@@ -317823,7 +332323,12 @@ SUPPORT_CHARTS = {
         },
         "4267": {
           "id": 4267,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4725,
+              "version": "0.20.13"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "agwinterm",
@@ -317856,7 +332361,12 @@ SUPPORT_CHARTS = {
         },
         "4269": {
           "id": 4269,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4727,
+              "version": "0.2.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "callai",
@@ -317885,7 +332395,12 @@ SUPPORT_CHARTS = {
         },
         "4273": {
           "id": 4273,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4731,
+              "version": "2.3.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Monet",
@@ -317914,7 +332429,12 @@ SUPPORT_CHARTS = {
         },
         "4277": {
           "id": 4277,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4735,
+              "version": "0.4.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "TextLens",
@@ -318039,7 +332559,12 @@ SUPPORT_CHARTS = {
         },
         "4278": {
           "id": 4278,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4736,
+              "version": "4.0.25"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "CC Switch",
@@ -318068,7 +332593,12 @@ SUPPORT_CHARTS = {
         },
         "4279": {
           "id": 4279,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4737,
+              "version": "0.27.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Open Design",
@@ -318097,7 +332627,12 @@ SUPPORT_CHARTS = {
         },
         "4280": {
           "id": 4280,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4738,
+              "version": "1.4.253"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Orca",
@@ -318126,7 +332661,12 @@ SUPPORT_CHARTS = {
         },
         "4281": {
           "id": 4281,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4739,
+              "version": "2.3.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "LobeHub",
@@ -318155,7 +332695,12 @@ SUPPORT_CHARTS = {
         },
         "4282": {
           "id": 4282,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4740,
+              "version": "1.13.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Langflow",
@@ -318178,13 +332723,38 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "Langflow",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "102": {
+                    "id": 102,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": []
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "Run"
+                  }
+                }
+              }
             }
           }
         },
         "4283": {
           "id": 4283,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4741,
+              "version": "0.8.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Multica",
@@ -318213,7 +332783,12 @@ SUPPORT_CHARTS = {
         },
         "4285": {
           "id": 4285,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4743,
+              "version": "0.14.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "MinerU",
@@ -318242,7 +332817,12 @@ SUPPORT_CHARTS = {
         },
         "4410": {
           "id": 4410,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4869,
+              "version": "0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Intel® OpenVINO Toolkit",
@@ -318305,7 +332885,12 @@ SUPPORT_CHARTS = {
         },
         "4514": {
           "id": 4514,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4975,
+              "version": "1.5.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Snow Shot",
@@ -318752,6 +333337,62 @@ SUPPORT_CHARTS = {
                       "notes": ""
                     },
                     "name": "GetVersion"
+                  },
+                  "101": {
+                    "id": 101,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "running": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetRunningState"
+                  },
+                  "102": {
+                    "id": 102,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": []
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "Run"
+                  },
+                  "103": {
+                    "id": 103,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": []
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "TerminateProcesses"
                   },
                   "104": {
                     "id": 104,
@@ -319838,7 +334479,12 @@ SUPPORT_CHARTS = {
         },
         "4886": {
           "id": 4886,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5359,
+              "version": "3.1.8"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Kivio",
@@ -320605,7 +335251,12 @@ SUPPORT_CHARTS = {
         },
         "4924": {
           "id": 4924,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5400,
+              "version": "1.0.76"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Copilot modernization agent",
@@ -322130,7 +336781,12 @@ SUPPORT_CHARTS = {
         },
         "4981": {
           "id": 4981,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5457,
+              "version": "1.1.0+387235df12c484dd473c762fa68f51d3097a1117"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "DevBar",
@@ -322153,6 +336809,1873 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "DevBar",
+              "methods": {}
+            }
+          }
+        },
+        "4982": {
+          "id": 4982,
+          "tested_points": [
+            {
+              "signature": 5458,
+              "version": "0.0.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "OpenCherry Desktop",
+          "signatures": {
+            "5458": {
+              "signature": 5458,
+              "product": {
+                "id": 4982,
+                "name": "OpenCherry Desktop"
+              },
+              "vendor": {
+                "id": 3015,
+                "name": "anrry"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "OpenCherry Desktop",
+              "methods": {}
+            }
+          }
+        },
+        "4983": {
+          "id": 4983,
+          "tested_points": [
+            {
+              "signature": 5459,
+              "version": "1.3.3"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "ScanContext",
+          "signatures": {
+            "5459": {
+              "signature": 5459,
+              "product": {
+                "id": 4983,
+                "name": "ScanContext"
+              },
+              "vendor": {
+                "id": 3016,
+                "name": "Nikola Reljin"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "ScanContext",
+              "methods": {}
+            }
+          }
+        },
+        "4984": {
+          "id": 4984,
+          "tested_points": [
+            {
+              "signature": 5460,
+              "version": "1.2.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "speech2text",
+          "signatures": {
+            "5460": {
+              "signature": 5460,
+              "product": {
+                "id": 4984,
+                "name": "speech2text"
+              },
+              "vendor": {
+                "id": 3017,
+                "name": "ozas"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "speech2text",
+              "methods": {}
+            }
+          }
+        },
+        "4985": {
+          "id": 4985,
+          "tested_points": [
+            {
+              "signature": 5461,
+              "version": "0.6.21"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Redaxa",
+          "signatures": {
+            "5461": {
+              "signature": 5461,
+              "product": {
+                "id": 4985,
+                "name": "Redaxa"
+              },
+              "vendor": {
+                "id": 3018,
+                "name": "Aurelio Avila"
+              },
+              "categories": {
+                "11": {
+                  "id": 11,
+                  "name": "DATA_LOSS_PREVENTION"
+                },
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Redaxa",
+              "methods": {}
+            }
+          }
+        },
+        "4986": {
+          "id": 4986,
+          "tested_points": [
+            {
+              "signature": 5462,
+              "version": "1.9.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Claude Primer",
+          "signatures": {
+            "5462": {
+              "signature": 5462,
+              "product": {
+                "id": 4986,
+                "name": "Claude Primer"
+              },
+              "vendor": {
+                "id": 3019,
+                "name": "Ronaldo Lima"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Claude Primer",
+              "methods": {}
+            }
+          }
+        },
+        "4989": {
+          "id": 4989,
+          "tested_points": [
+            {
+              "signature": 5465,
+              "version": "1.2.10"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "IATerm",
+          "signatures": {
+            "5465": {
+              "signature": 5465,
+              "product": {
+                "id": 4989,
+                "name": "IATerm"
+              },
+              "vendor": {
+                "id": 3022,
+                "name": "INFINIACT CO., LIMITED"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "IATerm",
+              "methods": {}
+            }
+          }
+        },
+        "4990": {
+          "id": 4990,
+          "tested_points": [
+            {
+              "signature": 5466,
+              "version": "0.7.79"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "QuotaDock",
+          "signatures": {
+            "5466": {
+              "signature": 5466,
+              "product": {
+                "id": 4990,
+                "name": "QuotaDock"
+              },
+              "vendor": {
+                "id": 3023,
+                "name": "jungdosa"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "QuotaDock",
+              "methods": {}
+            }
+          }
+        },
+        "4991": {
+          "id": 4991,
+          "tested_points": [
+            {
+              "signature": 5467,
+              "version": "2.3.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "NovaTerm",
+          "signatures": {
+            "5467": {
+              "signature": 5467,
+              "product": {
+                "id": 4991,
+                "name": "NovaTerm"
+              },
+              "vendor": {
+                "id": 3024,
+                "name": "Novitas Web Works"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "NovaTerm",
+              "methods": {}
+            }
+          }
+        },
+        "4992": {
+          "id": 4992,
+          "tested_points": [
+            {
+              "signature": 5468,
+              "version": "0.4.175-beta"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Talk DAT!",
+          "signatures": {
+            "5468": {
+              "signature": 5468,
+              "product": {
+                "id": 4992,
+                "name": "Talk DAT!"
+              },
+              "vendor": {
+                "id": 3025,
+                "name": "Knight AI+AV"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Talk DAT!",
+              "methods": {}
+            }
+          }
+        },
+        "4993": {
+          "id": 4993,
+          "tested_points": [
+            {
+              "signature": 5469,
+              "version": "0.7.8"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Outcasts Lorekeel",
+          "signatures": {
+            "5469": {
+              "signature": 5469,
+              "product": {
+                "id": 4993,
+                "name": "Outcasts Lorekeel"
+              },
+              "vendor": {
+                "id": 2997,
+                "name": "Outcasts"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                },
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Outcasts Lorekeel",
+              "methods": {}
+            }
+          }
+        },
+        "4994": {
+          "id": 4994,
+          "tested_points": [
+            {
+              "signature": 5470,
+              "version": "0.1.19.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Concentus",
+          "signatures": {
+            "5470": {
+              "signature": 5470,
+              "product": {
+                "id": 4994,
+                "name": "Concentus"
+              },
+              "vendor": {
+                "id": 3026,
+                "name": "Gerard Gilabert"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Concentus",
+              "methods": {}
+            }
+          }
+        },
+        "4996": {
+          "id": 4996,
+          "tested_points": [
+            {
+              "signature": 5472,
+              "version": "0.1.2(commit77adc78)"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "aidbg",
+          "signatures": {
+            "5472": {
+              "signature": 5472,
+              "product": {
+                "id": 4996,
+                "name": "aidbg"
+              },
+              "vendor": {
+                "id": 3028,
+                "name": "linsmod"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "aidbg",
+              "methods": {}
+            }
+          }
+        },
+        "4997": {
+          "id": 4997,
+          "tested_points": [
+            {
+              "signature": 5473,
+              "version": "0.1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Plume",
+          "signatures": {
+            "5473": {
+              "signature": 5473,
+              "product": {
+                "id": 4997,
+                "name": "Plume"
+              },
+              "vendor": {
+                "id": 3029,
+                "name": "b7s"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Plume",
+              "methods": {}
+            }
+          }
+        },
+        "4998": {
+          "id": 4998,
+          "tested_points": [
+            {
+              "signature": 5474,
+              "version": "0.1.12"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Gear",
+          "signatures": {
+            "5474": {
+              "signature": 5474,
+              "product": {
+                "id": 4998,
+                "name": "Gear"
+              },
+              "vendor": {
+                "id": 3030,
+                "name": "cLLeB"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Gear",
+              "methods": {}
+            }
+          }
+        },
+        "4999": {
+          "id": 4999,
+          "tested_points": [
+            {
+              "signature": 5475,
+              "version": "1.0.13"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "VocalCode",
+          "signatures": {
+            "5475": {
+              "signature": 5475,
+              "product": {
+                "id": 4999,
+                "name": "VocalCode"
+              },
+              "vendor": {
+                "id": 3031,
+                "name": "Daming Wu"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "VocalCode",
+              "methods": {}
+            }
+          }
+        },
+        "5000": {
+          "id": 5000,
+          "tested_points": [
+            {
+              "signature": 5476,
+              "version": "0.3.7"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Polvo",
+          "signatures": {
+            "5476": {
+              "signature": 5476,
+              "product": {
+                "id": 5000,
+                "name": "Polvo"
+              },
+              "vendor": {
+                "id": 3032,
+                "name": "co2lab"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Polvo",
+              "methods": {}
+            }
+          }
+        },
+        "5004": {
+          "id": 5004,
+          "tested_points": [
+            {
+              "signature": 5480,
+              "version": "0.6.3"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "UNICREW",
+          "signatures": {
+            "5480": {
+              "signature": 5480,
+              "product": {
+                "id": 5004,
+                "name": "UNICREW"
+              },
+              "vendor": {
+                "id": 3036,
+                "name": "ZUBOLAND Inc."
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "UNICREW",
+              "methods": {}
+            }
+          }
+        },
+        "5005": {
+          "id": 5005,
+          "tested_points": [
+            {
+              "signature": 5481,
+              "version": "1.7.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "FactChecker Pro",
+          "signatures": {
+            "5481": {
+              "signature": 5481,
+              "product": {
+                "id": 5005,
+                "name": "FactChecker Pro"
+              },
+              "vendor": {
+                "id": 3037,
+                "name": "FactChecker Pro"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "FactChecker Pro",
+              "methods": {}
+            }
+          }
+        },
+        "5008": {
+          "id": 5008,
+          "tested_points": [
+            {
+              "signature": 5484,
+              "version": "0.4.567"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Alma",
+          "signatures": {
+            "5484": {
+              "signature": 5484,
+              "product": {
+                "id": 5008,
+                "name": "Alma"
+              },
+              "vendor": {
+                "id": 2600,
+                "name": "yetone"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Alma",
+              "methods": {}
+            }
+          }
+        },
+        "5009": {
+          "id": 5009,
+          "tested_points": [
+            {
+              "signature": 5485,
+              "version": "2.35.8"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "豆包",
+          "signatures": {
+            "5485": {
+              "signature": 5485,
+              "product": {
+                "id": 5009,
+                "name": "豆包"
+              },
+              "vendor": {
+                "id": 3040,
+                "name": "Beijing Chuntian Zhiyun Technology Co., Ltd."
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "豆包",
+              "methods": {}
+            }
+          }
+        },
+        "5010": {
+          "id": 5010,
+          "tested_points": [
+            {
+              "signature": 5486,
+              "version": "2.92.1.611"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Tencent Yuanbao",
+          "signatures": {
+            "5486": {
+              "signature": 5486,
+              "product": {
+                "id": 5010,
+                "name": "Tencent Yuanbao"
+              },
+              "vendor": {
+                "id": 3041,
+                "name": "Tencent Technology (Shenzhen) Co., Ltd."
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Tencent Yuanbao",
+              "methods": {}
+            }
+          }
+        },
+        "5011": {
+          "id": 5011,
+          "tested_points": [
+            {
+              "signature": 5487,
+              "version": "150.0.7871.5522"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "ima",
+          "signatures": {
+            "5487": {
+              "signature": 5487,
+              "product": {
+                "id": 5011,
+                "name": "ima"
+              },
+              "vendor": {
+                "id": 3042,
+                "name": "The ima.copilot Authors"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "ima",
+              "methods": {}
+            }
+          }
+        },
+        "5012": {
+          "id": 5012,
+          "tested_points": [
+            {
+              "signature": 5488,
+              "version": "1.3.126.1968"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "EasyClaw",
+          "signatures": {
+            "5488": {
+              "signature": 5488,
+              "product": {
+                "id": 5012,
+                "name": "EasyClaw"
+              },
+              "vendor": {
+                "id": 3043,
+                "name": "EasyClaw Team"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "EasyClaw",
+              "methods": {}
+            }
+          }
+        },
+        "5013": {
+          "id": 5013,
+          "tested_points": [
+            {
+              "signature": 5489,
+              "version": "1.53.1+202610310008.a57be996199fba2ffbb6f65e96362672253567b7"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Logivore",
+          "signatures": {
+            "5489": {
+              "signature": 5489,
+              "product": {
+                "id": 5013,
+                "name": "Logivore"
+              },
+              "vendor": {
+                "id": 3044,
+                "name": "RedEye Network Solutions LLC"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Logivore",
+              "methods": {}
+            }
+          }
+        },
+        "5014": {
+          "id": 5014,
+          "tested_points": [
+            {
+              "signature": 5490,
+              "version": "0.4.28.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "LM Studio",
+          "signatures": {
+            "5490": {
+              "signature": 5490,
+              "product": {
+                "id": 5014,
+                "name": "LM Studio"
+              },
+              "vendor": {
+                "id": 3045,
+                "name": "LM Studio"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "LM Studio",
+              "methods": {}
+            }
+          }
+        },
+        "5015": {
+          "id": 5015,
+          "tested_points": [
+            {
+              "signature": 5491,
+              "version": "0.2.2"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "TRAE SOLO",
+          "signatures": {
+            "5491": {
+              "signature": 5491,
+              "product": {
+                "id": 5015,
+                "name": "TRAE SOLO"
+              },
+              "vendor": {
+                "id": 1925,
+                "name": "SPRING (SG) PTE. LTD"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "TRAE SOLO",
+              "methods": {}
+            }
+          }
+        },
+        "5016": {
+          "id": 5016,
+          "tested_points": [
+            {
+              "signature": 5492,
+              "version": "0.2.2"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "TRAE SOLO CN",
+          "signatures": {
+            "5492": {
+              "signature": 5492,
+              "product": {
+                "id": 5016,
+                "name": "TRAE SOLO CN"
+              },
+              "vendor": {
+                "id": 1954,
+                "name": "Beijing Yinli Catapult Technology Co., Ltd."
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "TRAE SOLO CN",
+              "methods": {}
+            }
+          }
+        },
+        "5017": {
+          "id": 5017,
+          "tested_points": [
+            {
+              "signature": 5493,
+              "version": "2.9.5.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Monica",
+          "signatures": {
+            "5493": {
+              "signature": 5493,
+              "product": {
+                "id": 5017,
+                "name": "Monica"
+              },
+              "vendor": {
+                "id": 3046,
+                "name": "Beijing Butterfly Effect Technology Co., Ltd."
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Monica",
+              "methods": {}
+            }
+          }
+        },
+        "5018": {
+          "id": 5018,
+          "tested_points": [
+            {
+              "signature": 5494,
+              "version": "0.9.18.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "QoderWork",
+          "signatures": {
+            "5494": {
+              "signature": 5494,
+              "product": {
+                "id": 5018,
+                "name": "QoderWork"
+              },
+              "vendor": {
+                "id": 3047,
+                "name": "Qoder"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "QoderWork",
+              "methods": {}
+            }
+          }
+        },
+        "5019": {
+          "id": 5019,
+          "tested_points": [
+            {
+              "signature": 5495,
+              "version": "3.2.24.27"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Kimi",
+          "signatures": {
+            "5495": {
+              "signature": 5495,
+              "product": {
+                "id": 5019,
+                "name": "Kimi"
+              },
+              "vendor": {
+                "id": 1924,
+                "name": "Beijing Yuezhi Dark Face Technology Co., Ltd."
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Kimi",
+              "methods": {}
+            }
+          }
+        },
+        "5020": {
+          "id": 5020,
+          "tested_points": [
+            {
+              "signature": 5496,
+              "version": "1.4.4"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Tessl CLI",
+          "signatures": {
+            "5496": {
+              "signature": 5496,
+              "product": {
+                "id": 5020,
+                "name": "Tessl CLI"
+              },
+              "vendor": {
+                "id": 3048,
+                "name": "Tessl"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Tessl CLI",
+              "methods": {}
+            }
+          }
+        },
+        "5021": {
+          "id": 5021,
+          "tested_points": [
+            {
+              "signature": 5497,
+              "version": "2.35.8"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Dola",
+          "signatures": {
+            "5497": {
+              "signature": 5497,
+              "product": {
+                "id": 5021,
+                "name": "Dola"
+              },
+              "vendor": {
+                "id": 3049,
+                "name": "SPRING (SG) PTE. LTD."
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Dola",
+              "methods": {
+                "manageability": {
+                  "101": {
+                    "id": 101,
+                    "meta_data": {
+                      "param_support": {
+                        "output": {
+                          "running": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetRunningState"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "5022": {
+          "id": 5022,
+          "tested_points": [
+            {
+              "signature": 5498,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Amazon Quick",
+          "signatures": {
+            "5498": {
+              "signature": 5498,
+              "product": {
+                "id": 5022,
+                "name": "Amazon Quick"
+              },
+              "vendor": {
+                "id": 2433,
+                "name": "Amazon Web Services"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Amazon Quick",
+              "methods": {}
+            }
+          }
+        },
+        "5023": {
+          "id": 5023,
+          "tested_points": [
+            {
+              "signature": 5499,
+              "version": "3.12.43"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Devin",
+          "signatures": {
+            "5499": {
+              "signature": 5499,
+              "product": {
+                "id": 5023,
+                "name": "Devin"
+              },
+              "vendor": {
+                "id": 3050,
+                "name": "Codeium"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Devin",
+              "methods": {}
+            }
+          }
+        },
+        "5024": {
+          "id": 5024,
+          "tested_points": [
+            {
+              "signature": 5500,
+              "version": "1.13.3.1+91a729df5a188b72b661ec52a6198a9260f42600"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Vurbo.ai",
+          "signatures": {
+            "5500": {
+              "signature": 5500,
+              "product": {
+                "id": 5024,
+                "name": "Vurbo.ai"
+              },
+              "vendor": {
+                "id": 3051,
+                "name": "IPEVO"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Vurbo.ai",
+              "methods": {}
+            }
+          }
+        },
+        "5025": {
+          "id": 5025,
+          "tested_points": [
+            {
+              "signature": 5501,
+              "version": "1.2.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Bionic",
+          "signatures": {
+            "5501": {
+              "signature": 5501,
+              "product": {
+                "id": 5025,
+                "name": "Bionic"
+              },
+              "vendor": {
+                "id": 3045,
+                "name": "LM Studio"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Bionic",
+              "methods": {}
+            }
+          }
+        },
+        "5026": {
+          "id": 5026,
+          "tested_points": [
+            {
+              "signature": 5502,
+              "version": "2.3.1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Moises",
+          "signatures": {
+            "5502": {
+              "signature": 5502,
+              "product": {
+                "id": 5026,
+                "name": "Moises"
+              },
+              "vendor": {
+                "id": 3052,
+                "name": "Moises Systems"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Moises",
+              "methods": {}
+            }
+          }
+        },
+        "5033": {
+          "id": 5033,
+          "tested_points": [
+            {
+              "signature": 5509,
+              "version": "1.0.1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Grok Bot",
+          "signatures": {
+            "5509": {
+              "signature": 5509,
+              "product": {
+                "id": 5033,
+                "name": "Grok Bot"
+              },
+              "vendor": {
+                "id": 3055,
+                "name": "SpaceXAI"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Grok Bot",
+              "methods": {}
+            }
+          }
+        },
+        "5034": {
+          "id": 5034,
+          "tested_points": [
+            {
+              "signature": 5510,
+              "version": "1.57.167.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Rovo",
+          "signatures": {
+            "5510": {
+              "signature": 5510,
+              "product": {
+                "id": 5034,
+                "name": "Rovo"
+              },
+              "vendor": {
+                "id": 21,
+                "name": "Atlassian"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Rovo",
+              "methods": {}
+            }
+          }
+        },
+        "5035": {
+          "id": 5035,
+          "tested_points": [
+            {
+              "signature": 5511,
+              "version": "1.2.8+1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Gai",
+          "signatures": {
+            "5511": {
+              "signature": 5511,
+              "product": {
+                "id": 5035,
+                "name": "Gai"
+              },
+              "vendor": {
+                "id": 3056,
+                "name": "Heshan Aisipai E-commerce Co., Ltd."
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Gai",
+              "methods": {}
+            }
+          }
+        },
+        "5039": {
+          "id": 5039,
+          "tested_points": [
+            {
+              "signature": 5520,
+              "version": "1.1.40"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Poe",
+          "signatures": {
+            "5520": {
+              "signature": 5520,
+              "product": {
+                "id": 5039,
+                "name": "Poe"
+              },
+              "vendor": {
+                "id": 3058,
+                "name": "Quora, Inc."
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Poe",
+              "methods": {}
+            }
+          }
+        },
+        "5040": {
+          "id": 5040,
+          "tested_points": [
+            {
+              "signature": 5521,
+              "version": "19.2611.32040.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Microsoft 365 Copilot",
+          "signatures": {
+            "5521": {
+              "signature": 5521,
+              "product": {
+                "id": 5040,
+                "name": "Microsoft 365 Copilot"
+              },
+              "vendor": {
+                "id": 90,
+                "name": "Microsoft Corporation"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Microsoft 365 Copilot",
+              "methods": {}
+            }
+          }
+        },
+        "5041": {
+          "id": 5041,
+          "tested_points": [
+            {
+              "signature": 5522,
+              "version": "1.1.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Vovsoft Face Detector",
+          "signatures": {
+            "5522": {
+              "signature": 5522,
+              "product": {
+                "id": 5041,
+                "name": "Vovsoft Face Detector"
+              },
+              "vendor": {
+                "id": 1396,
+                "name": "VOVSOFT"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Vovsoft Face Detector",
+              "methods": {}
+            }
+          }
+        },
+        "5043": {
+          "id": 5043,
+          "tested_points": [
+            {
+              "signature": 5524,
+              "version": "0.5.7.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Qoder",
+          "signatures": {
+            "5524": {
+              "signature": 5524,
+              "product": {
+                "id": 5043,
+                "name": "Qoder"
+              },
+              "vendor": {
+                "id": 3047,
+                "name": "Qoder"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Qoder",
+              "methods": {}
+            }
+          }
+        },
+        "5045": {
+          "id": 5045,
+          "tested_points": [
+            {
+              "signature": 5526,
+              "version": "0.3.48"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Coderex",
+          "signatures": {
+            "5526": {
+              "signature": 5526,
+              "product": {
+                "id": 5045,
+                "name": "Coderex"
+              },
+              "vendor": {
+                "id": 3060,
+                "name": "Coderex"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Coderex",
+              "methods": {}
+            }
+          }
+        },
+        "5046": {
+          "id": 5046,
+          "tested_points": [
+            {
+              "signature": 5527,
+              "version": "0.2.11.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Stellary",
+          "signatures": {
+            "5527": {
+              "signature": 5527,
+              "product": {
+                "id": 5046,
+                "name": "Stellary"
+              },
+              "vendor": {
+                "id": 3061,
+                "name": "Stellary"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Stellary",
+              "methods": {}
+            }
+          }
+        },
+        "5047": {
+          "id": 5047,
+          "tested_points": [
+            {
+              "signature": 5528,
+              "version": "0.9.56.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "KUZIRA",
+          "signatures": {
+            "5528": {
+              "signature": 5528,
+              "product": {
+                "id": 5047,
+                "name": "KUZIRA"
+              },
+              "vendor": {
+                "id": 3036,
+                "name": "ZUBOLAND Inc."
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                },
+                "6": {
+                  "id": 6,
+                  "name": "BROWSER"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "KUZIRA",
+              "methods": {}
+            }
+          }
+        },
+        "5048": {
+          "id": 5048,
+          "tested_points": [
+            {
+              "signature": 5529,
+              "version": "1.0.6.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "会务智纪",
+          "signatures": {
+            "5529": {
+              "signature": 5529,
+              "product": {
+                "id": 5048,
+                "name": "会务智纪"
+              },
+              "vendor": {
+                "id": 3062,
+                "name": "Zoneyet"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "会务智纪",
+              "methods": {}
+            }
+          }
+        },
+        "5049": {
+          "id": 5049,
+          "tested_points": [
+            {
+              "signature": 5530,
+              "version": "1.3.316.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "StarWhisper",
+          "signatures": {
+            "5530": {
+              "signature": 5530,
+              "product": {
+                "id": 5049,
+                "name": "StarWhisper"
+              },
+              "vendor": {
+                "id": 3063,
+                "name": "StarWhisper"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "StarWhisper",
+              "methods": {}
+            }
+          }
+        },
+        "5051": {
+          "id": 5051,
+          "tested_points": [
+            {
+              "signature": 5532,
+              "version": "0.1.16"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "VoiceNote",
+          "signatures": {
+            "5532": {
+              "signature": 5532,
+              "product": {
+                "id": 5051,
+                "name": "VoiceNote"
+              },
+              "vendor": {
+                "id": 3065,
+                "name": "Stipple AI"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "VoiceNote",
+              "methods": {}
+            }
+          }
+        },
+        "5053": {
+          "id": 5053,
+          "tested_points": [
+            {
+              "signature": 5534,
+              "version": "2.4.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "skywork-desktop",
+          "signatures": {
+            "5534": {
+              "signature": 5534,
+              "product": {
+                "id": 5053,
+                "name": "skywork-desktop"
+              },
+              "vendor": {
+                "id": 3067,
+                "name": "skywork-desktop"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "skywork-desktop",
+              "methods": {}
+            }
+          }
+        },
+        "5241": {
+          "id": 5241,
+          "tested_points": [
+            {
+              "signature": 5720,
+              "version": "6.3.1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Chirpity",
+          "signatures": {
+            "5720": {
+              "signature": 5720,
+              "product": {
+                "id": 5241,
+                "name": "Chirpity"
+              },
+              "vendor": {
+                "id": 3227,
+                "name": "Matt Kirkland"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Chirpity",
+              "methods": {}
+            }
+          }
+        },
+        "5301": {
+          "id": 5301,
+          "tested_points": [
+            {
+              "signature": 5780,
+              "version": "1.5.1.53"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "WhisPaste",
+          "signatures": {
+            "5780": {
+              "signature": 5780,
+              "product": {
+                "id": 5301,
+                "name": "WhisPaste"
+              },
+              "vendor": {
+                "id": 3276,
+                "name": "Silvio Lindstedt"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "WhisPaste",
+              "methods": {}
+            }
+          }
+        },
+        "5317": {
+          "id": 5317,
+          "tested_points": [
+            {
+              "signature": 5796,
+              "version": "0.0.4+bd062684ff49569d718b52f1d70ff3914b311de3"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "AIDictation",
+          "signatures": {
+            "5796": {
+              "signature": 5796,
+              "product": {
+                "id": 5317,
+                "name": "AIDictation"
+              },
+              "vendor": {
+                "id": 3290,
+                "name": "WritingMate"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "AIDictation",
               "methods": {}
             }
           }
@@ -322555,7 +339078,12 @@ SUPPORT_CHARTS = {
         },
         "3803": {
           "id": 3803,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4254,
+              "version": "1.3.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "OpenClean",
@@ -322584,7 +339112,12 @@ SUPPORT_CHARTS = {
         },
         "3816": {
           "id": 3816,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4268,
+              "version": "2.1.7"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "NetSpeedTray",
@@ -322613,7 +339146,12 @@ SUPPORT_CHARTS = {
         },
         "3819": {
           "id": 3819,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4271,
+              "version": "0.4.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Gonzo",
@@ -322675,7 +339213,12 @@ SUPPORT_CHARTS = {
         },
         "3831": {
           "id": 3831,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4283,
+              "version": "1.53.2.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "MongoDB Compass Isolated Edition",
@@ -322704,7 +339247,12 @@ SUPPORT_CHARTS = {
         },
         "3844": {
           "id": 3844,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4296,
+              "version": "0.7.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "ToeRings",
@@ -322733,7 +339281,12 @@ SUPPORT_CHARTS = {
         },
         "3850": {
           "id": 3850,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4302,
+              "version": "0.0.6"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Ü Toolbox",
@@ -322762,7 +339315,12 @@ SUPPORT_CHARTS = {
         },
         "3856": {
           "id": 3856,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4308,
+              "version": "0.64.31"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Busly CLI",
@@ -322791,7 +339349,12 @@ SUPPORT_CHARTS = {
         },
         "3886": {
           "id": 3886,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4338,
+              "version": "1.6.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "CMTrace Open",
@@ -322820,7 +339383,12 @@ SUPPORT_CHARTS = {
         },
         "3890": {
           "id": 3890,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4342,
+              "version": "1.2.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Tooka",
@@ -322849,7 +339417,12 @@ SUPPORT_CHARTS = {
         },
         "3892": {
           "id": 3892,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4344,
+              "version": "4.0.10"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "HiBit Uninstaller",
@@ -322878,7 +339451,12 @@ SUPPORT_CHARTS = {
         },
         "3920": {
           "id": 3920,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4373,
+              "version": "2.7.6.22"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Windows Admin Center (v2)",
@@ -323024,7 +339602,12 @@ SUPPORT_CHARTS = {
         },
         "3969": {
           "id": 3969,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4423,
+              "version": "1.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "TaskCanvas",
@@ -323053,7 +339636,12 @@ SUPPORT_CHARTS = {
         },
         "3984": {
           "id": 3984,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4438,
+              "version": "2.0.13"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "DJIAssistant2ForMatrice",
@@ -323086,7 +339674,12 @@ SUPPORT_CHARTS = {
         },
         "3997": {
           "id": 3997,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4451,
+              "version": "2.0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Battery Hub",
@@ -323115,7 +339708,12 @@ SUPPORT_CHARTS = {
         },
         "4012": {
           "id": 4012,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4466,
+              "version": "1.7.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Envarly",
@@ -323144,7 +339742,12 @@ SUPPORT_CHARTS = {
         },
         "4023": {
           "id": 4023,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4480,
+              "version": "0.2.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "mathom",
@@ -323207,7 +339810,12 @@ SUPPORT_CHARTS = {
         },
         "4055": {
           "id": 4055,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4513,
+              "version": "1.11.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "KimiCodeBar",
@@ -323236,7 +339844,12 @@ SUPPORT_CHARTS = {
         },
         "4063": {
           "id": 4063,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4521,
+              "version": "0.1.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "wevtail",
@@ -323265,7 +339878,12 @@ SUPPORT_CHARTS = {
         },
         "4065": {
           "id": 4065,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4523,
+              "version": "1.2.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "exérèse",
@@ -323294,7 +339912,12 @@ SUPPORT_CHARTS = {
         },
         "4076": {
           "id": 4076,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4534,
+              "version": "0.1.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Ports Controller",
@@ -323323,7 +339946,12 @@ SUPPORT_CHARTS = {
         },
         "4107": {
           "id": 4107,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4565,
+              "version": "1.4.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Simple UNA Log Viewer",
@@ -323352,7 +339980,12 @@ SUPPORT_CHARTS = {
         },
         "4115": {
           "id": 4115,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4573,
+              "version": "2.0.36"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "AtlayaView",
@@ -323381,7 +340014,12 @@ SUPPORT_CHARTS = {
         },
         "4118": {
           "id": 4118,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4576,
+              "version": "0.1.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "NoKill",
@@ -323410,7 +340048,12 @@ SUPPORT_CHARTS = {
         },
         "4137": {
           "id": 4137,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4595,
+              "version": "5.1.1020"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "O&O DiskCommander Premium",
@@ -323443,7 +340086,12 @@ SUPPORT_CHARTS = {
         },
         "4139": {
           "id": 4139,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4597,
+              "version": "14.0.17"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "O&O DiskRecovery",
@@ -323472,7 +340120,12 @@ SUPPORT_CHARTS = {
         },
         "4142": {
           "id": 4142,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4600,
+              "version": "1.2.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "WinMemoryOpt",
@@ -323501,7 +340154,12 @@ SUPPORT_CHARTS = {
         },
         "4147": {
           "id": 4147,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4605,
+              "version": "6.8.1.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "MetaGeek App",
@@ -323530,7 +340188,12 @@ SUPPORT_CHARTS = {
         },
         "4149": {
           "id": 4149,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4607,
+              "version": "2026.1.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Useful Topmost",
@@ -323559,7 +340222,12 @@ SUPPORT_CHARTS = {
         },
         "4152": {
           "id": 4152,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4610,
+              "version": "26.1.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "TranslatorX",
@@ -323588,7 +340256,12 @@ SUPPORT_CHARTS = {
         },
         "4166": {
           "id": 4166,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4624,
+              "version": "1.7.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "TweakHub",
@@ -323617,7 +340290,12 @@ SUPPORT_CHARTS = {
         },
         "4170": {
           "id": 4170,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4628,
+              "version": "2.3.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "WindexBar",
@@ -323650,7 +340328,12 @@ SUPPORT_CHARTS = {
         },
         "4171": {
           "id": 4171,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4629,
+              "version": "0.1.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "iDescriptor",
@@ -323736,7 +340419,12 @@ SUPPORT_CHARTS = {
         },
         "4174": {
           "id": 4174,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4632,
+              "version": "1.7.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "DopusWorX",
@@ -323765,7 +340453,12 @@ SUPPORT_CHARTS = {
         },
         "4199": {
           "id": 4199,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4657,
+              "version": "2.7.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "SQL Plan For Dummies",
@@ -323794,7 +340487,12 @@ SUPPORT_CHARTS = {
         },
         "4200": {
           "id": 4200,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4658,
+              "version": "2.0.18"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "OmniMend",
@@ -323827,7 +340525,12 @@ SUPPORT_CHARTS = {
         },
         "4204": {
           "id": 4204,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4662,
+              "version": "1.7.62"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "SimpleFixAI",
@@ -323856,7 +340559,12 @@ SUPPORT_CHARTS = {
         },
         "4210": {
           "id": 4210,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4668,
+              "version": "0.1.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Android Apps Manager",
@@ -323885,7 +340593,12 @@ SUPPORT_CHARTS = {
         },
         "4220": {
           "id": 4220,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4678,
+              "version": "1.2.0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Connection Explorer",
@@ -323914,7 +340627,12 @@ SUPPORT_CHARTS = {
         },
         "4232": {
           "id": 4232,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4690,
+              "version": "1.4.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "alter",
@@ -323947,7 +340665,12 @@ SUPPORT_CHARTS = {
         },
         "4234": {
           "id": 4234,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4692,
+              "version": "1.1.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Thio's Background App Notifier",
@@ -323976,7 +340699,12 @@ SUPPORT_CHARTS = {
         },
         "4235": {
           "id": 4235,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4693,
+              "version": "1.5.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Tier1Suite",
@@ -324009,7 +340737,12 @@ SUPPORT_CHARTS = {
         },
         "4238": {
           "id": 4238,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4696,
+              "version": "1.1.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "WOL Manager",
@@ -324042,7 +340775,12 @@ SUPPORT_CHARTS = {
         },
         "4239": {
           "id": 4239,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4697,
+              "version": "0.2.4.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Quick Shell for Run",
@@ -324071,7 +340809,12 @@ SUPPORT_CHARTS = {
         },
         "4254": {
           "id": 4254,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4712,
+              "version": "0.9.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "pgtail",
@@ -324100,7 +340843,12 @@ SUPPORT_CHARTS = {
         },
         "4265": {
           "id": 4265,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4723,
+              "version": "0.2.0-beta"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Windows Care Kit",
@@ -324133,7 +340881,12 @@ SUPPORT_CHARTS = {
         },
         "4266": {
           "id": 4266,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4724,
+              "version": "0.2.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Pulsebar",
@@ -324162,7 +340915,12 @@ SUPPORT_CHARTS = {
         },
         "4291": {
           "id": 4291,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4749,
+              "version": "7.7.5.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "PowerShell Preview",
@@ -324191,7 +340949,12 @@ SUPPORT_CHARTS = {
         },
         "4316": {
           "id": 4316,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4775,
+              "version": "5.0.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "SwitchHosts",
@@ -324220,7 +340983,12 @@ SUPPORT_CHARTS = {
         },
         "4325": {
           "id": 4325,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4784,
+              "version": "5.24.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "osquery",
@@ -324253,7 +341021,12 @@ SUPPORT_CHARTS = {
         },
         "4340": {
           "id": 4340,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4799,
+              "version": "2.8.10"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Seelen UI",
@@ -324282,7 +341055,12 @@ SUPPORT_CHARTS = {
         },
         "4351": {
           "id": 4351,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4810,
+              "version": "4.0.26255.346"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "System Informer (Canary)",
@@ -324315,7 +341093,12 @@ SUPPORT_CHARTS = {
         },
         "4356": {
           "id": 4356,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4815,
+              "version": "3.11.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Reactotron",
@@ -324344,7 +341127,12 @@ SUPPORT_CHARTS = {
         },
         "4362": {
           "id": 4362,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4821,
+              "version": "0.1.41"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "komorebi",
@@ -324373,7 +341161,12 @@ SUPPORT_CHARTS = {
         },
         "4382": {
           "id": 4382,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4841,
+              "version": "26.06.12"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Winhance",
@@ -324402,7 +341195,12 @@ SUPPORT_CHARTS = {
         },
         "4402": {
           "id": 4402,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4861,
+              "version": "3.2.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "onefetch",
@@ -324431,7 +341229,12 @@ SUPPORT_CHARTS = {
         },
         "4424": {
           "id": 4424,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4885,
+              "version": "4.3.8"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "rubick",
@@ -324460,7 +341263,12 @@ SUPPORT_CHARTS = {
         },
         "4431": {
           "id": 4431,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4892,
+              "version": "4.4.198"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Open-Shell",
@@ -324489,7 +341297,12 @@ SUPPORT_CHARTS = {
         },
         "4467": {
           "id": 4467,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4928,
+              "version": "0.46.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Headlamp",
@@ -324518,7 +341331,12 @@ SUPPORT_CHARTS = {
         },
         "4497": {
           "id": 4497,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4958,
+              "version": "3.43"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "fio",
@@ -324547,7 +341365,12 @@ SUPPORT_CHARTS = {
         },
         "4513": {
           "id": 4513,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4974,
+              "version": "1.14.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "AYA",
@@ -324576,7 +341399,12 @@ SUPPORT_CHARTS = {
         },
         "4531": {
           "id": 4531,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4992,
+              "version": "1.8.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "图吧工具箱winui3",
@@ -324605,7 +341433,12 @@ SUPPORT_CHARTS = {
         },
         "4547": {
           "id": 4547,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5008,
+              "version": "1.2.11"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Double Commander",
@@ -324634,7 +341467,12 @@ SUPPORT_CHARTS = {
         },
         "4567": {
           "id": 4567,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5028,
+              "version": "2.0.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "TaskExplorer",
@@ -324663,7 +341501,12 @@ SUPPORT_CHARTS = {
         },
         "4570": {
           "id": 4570,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5031,
+              "version": "1.2.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "MangoDisk",
@@ -324692,7 +341535,12 @@ SUPPORT_CHARTS = {
         },
         "4571": {
           "id": 4571,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5032,
+              "version": "3.13.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Kudu",
@@ -324725,7 +341573,12 @@ SUPPORT_CHARTS = {
         },
         "4581": {
           "id": 4581,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5042,
+              "version": "1.7.12"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Context Menu Manager Plus",
@@ -324754,7 +341607,12 @@ SUPPORT_CHARTS = {
         },
         "4583": {
           "id": 4583,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5044,
+              "version": "9.9.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "CrystalDiskInfo Kurei Kei Edition",
@@ -324783,7 +341641,12 @@ SUPPORT_CHARTS = {
         },
         "4584": {
           "id": 4584,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5045,
+              "version": "9.9.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "CrystalDiskInfo Aoi Edition",
@@ -324812,7 +341675,12 @@ SUPPORT_CHARTS = {
         },
         "4597": {
           "id": 4597,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5058,
+              "version": "2.28.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "WinScript",
@@ -324841,7 +341709,12 @@ SUPPORT_CHARTS = {
         },
         "4602": {
           "id": 4602,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5064,
+              "version": "2.6.20434"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Dr. Memory",
@@ -324870,7 +341743,12 @@ SUPPORT_CHARTS = {
         },
         "4606": {
           "id": 4606,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5068,
+              "version": "8.11.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Packet Sender",
@@ -324899,7 +341777,12 @@ SUPPORT_CHARTS = {
         },
         "4615": {
           "id": 4615,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5083,
+              "version": "2.6.0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Intel(R) PresentMon",
@@ -324932,7 +341815,12 @@ SUPPORT_CHARTS = {
         },
         "4619": {
           "id": 4619,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5087,
+              "version": "6.1.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Snoop",
@@ -324961,7 +341849,12 @@ SUPPORT_CHARTS = {
         },
         "4638": {
           "id": 4638,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5106,
+              "version": "1.0.1.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Fluent Search",
@@ -324990,7 +341883,12 @@ SUPPORT_CHARTS = {
         },
         "4649": {
           "id": 4649,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5119,
+              "version": "3.1.9"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "WinSetView",
@@ -325019,7 +341917,12 @@ SUPPORT_CHARTS = {
         },
         "4670": {
           "id": 4670,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5140,
+              "version": "2.3.246"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "MSBuild Structured Log Viewer",
@@ -325110,6 +342013,142 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "Dofek",
+              "methods": {}
+            }
+          }
+        },
+        "5066": {
+          "id": 5066,
+          "tested_points": [
+            {
+              "signature": 5547,
+              "version": "3.7.0+2083a58131222195138b5310ca231a50d2ea2d46"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "InstallerClean",
+          "signatures": {
+            "5547": {
+              "signature": 5547,
+              "product": {
+                "id": 5066,
+                "name": "InstallerClean"
+              },
+              "vendor": {
+                "id": 3079,
+                "name": "No Faff"
+              },
+              "categories": {
+                "22": {
+                  "id": 22,
+                  "name": "SYSTEM_DIAGNOSTIC_AND_CLEANUP"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "InstallerClean",
+              "methods": {}
+            }
+          }
+        },
+        "5079": {
+          "id": 5079,
+          "tested_points": [
+            {
+              "signature": 5560,
+              "version": "1.3.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "neofetch-win",
+          "signatures": {
+            "5560": {
+              "signature": 5560,
+              "product": {
+                "id": 5079,
+                "name": "neofetch-win"
+              },
+              "vendor": {
+                "id": 3089,
+                "name": "nepnep"
+              },
+              "categories": {
+                "22": {
+                  "id": 22,
+                  "name": "SYSTEM_DIAGNOSTIC_AND_CLEANUP"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "neofetch-win",
+              "methods": {}
+            }
+          }
+        },
+        "5131": {
+          "id": 5131,
+          "tested_points": [
+            {
+              "signature": 5612,
+              "version": "1.1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "CzkawkaTauri",
+          "signatures": {
+            "5612": {
+              "signature": 5612,
+              "product": {
+                "id": 5131,
+                "name": "CzkawkaTauri"
+              },
+              "vendor": {
+                "id": 3131,
+                "name": "shixinhuang"
+              },
+              "categories": {
+                "22": {
+                  "id": 22,
+                  "name": "SYSTEM_DIAGNOSTIC_AND_CLEANUP"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "CzkawkaTauri",
+              "methods": {}
+            }
+          }
+        },
+        "5234": {
+          "id": 5234,
+          "tested_points": [
+            {
+              "signature": 5713,
+              "version": "v0.9.7"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "TaskSlinger",
+          "signatures": {
+            "5713": {
+              "signature": 5713,
+              "product": {
+                "id": 5234,
+                "name": "TaskSlinger"
+              },
+              "vendor": {
+                "id": 3220,
+                "name": "TaskSlinger"
+              },
+              "categories": {
+                "22": {
+                  "id": 22,
+                  "name": "SYSTEM_DIAGNOSTIC_AND_CLEANUP"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "TaskSlinger",
               "methods": {}
             }
           }
@@ -327889,6 +344928,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 2866,
               "version": "7.35.20712.0"
+            },
+            {
+              "signature": 2866,
+              "version": "8.11.21510.0"
             }
           ],
           "labels": [
@@ -331669,6 +348712,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 3194,
               "version": "10.0.26300.9711"
+            },
+            {
+              "signature": 3194,
+              "version": "10.0.26300.9974"
             }
           ],
           "labels": [
@@ -340733,6 +357780,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -344358,6 +361417,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -354765,6 +371836,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -355150,7 +372233,12 @@ SUPPORT_CHARTS = {
         },
         "3804": {
           "id": 3804,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4256,
+              "version": "4.2.7"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "AeroFTP",
@@ -355274,7 +372362,12 @@ SUPPORT_CHARTS = {
         },
         "3901": {
           "id": 3901,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4353,
+              "version": "2026.10.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Bitwarden",
@@ -355361,7 +372454,12 @@ SUPPORT_CHARTS = {
         },
         "3910": {
           "id": 3910,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4362,
+              "version": "3.2.92.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Microsoft Purview Information Protection",
@@ -355394,7 +372492,12 @@ SUPPORT_CHARTS = {
         },
         "3975": {
           "id": 3975,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4429,
+              "version": "4.30.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "HSM Dinamo",
@@ -355423,7 +372526,12 @@ SUPPORT_CHARTS = {
         },
         "4005": {
           "id": 4005,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4459,
+              "version": "2.31.2.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Striata Reader",
@@ -355452,7 +372560,12 @@ SUPPORT_CHARTS = {
         },
         "4019": {
           "id": 4019,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4476,
+              "version": "1.2.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "PGP Utility",
@@ -355506,7 +372619,12 @@ SUPPORT_CHARTS = {
         },
         "4349": {
           "id": 4349,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4808,
+              "version": "1.19.6"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Cryptomator",
@@ -355535,7 +372653,12 @@ SUPPORT_CHARTS = {
         },
         "4365": {
           "id": 4365,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4824,
+              "version": "2.4.0.104"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Duplicati 2",
@@ -355568,7 +372691,12 @@ SUPPORT_CHARTS = {
         },
         "4375": {
           "id": 4375,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4834,
+              "version": "0.23.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "KopiaUI",
@@ -355605,7 +372733,12 @@ SUPPORT_CHARTS = {
         },
         "4395": {
           "id": 4395,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4854,
+              "version": "2.7.5"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "SFTPGo",
@@ -355638,7 +372771,12 @@ SUPPORT_CHARTS = {
         },
         "4487": {
           "id": 4487,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4948,
+              "version": "3.202.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Standard Notes",
@@ -355671,7 +372809,12 @@ SUPPORT_CHARTS = {
         },
         "4747": {
           "id": 4747,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5220,
+              "version": "1.8.6"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "SiriKali",
@@ -356858,6 +374001,40 @@ SUPPORT_CHARTS = {
             }
           }
         },
+        "5261": {
+          "id": 5261,
+          "tested_points": [
+            {
+              "signature": 5740,
+              "version": "1.4.85"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Aster Mail",
+          "signatures": {
+            "5740": {
+              "signature": 5740,
+              "product": {
+                "id": 5261,
+                "name": "Aster Mail"
+              },
+              "vendor": {
+                "id": 3245,
+                "name": "Aster Privacy"
+              },
+              "categories": {
+                "3": {
+                  "id": 3,
+                  "name": "ENCRYPTION"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Aster Mail",
+              "methods": {}
+            }
+          }
+        },
         "548": {
           "id": 548,
           "tested_points": [
@@ -357311,6 +374488,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -364402,6 +381591,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -373965,6 +391166,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -376911,6 +394124,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 236,
               "version": "26.9.11171.3829"
+            },
+            {
+              "signature": 236,
+              "version": "26.11.11250.3915"
             }
           ],
           "labels": [
@@ -380256,6 +397473,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 3103,
               "version": "157.0.4341.42"
+            },
+            {
+              "signature": 3103,
+              "version": "157.0.4341.60"
+            },
+            {
+              "signature": 3103,
+              "version": "158.0.4370.33"
             }
           ],
           "labels": [],
@@ -384037,6 +401262,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 2721,
               "version": "19.2.10.0"
+            },
+            {
+              "signature": 2721,
+              "version": "20.0.7.0"
             }
           ],
           "labels": [],
@@ -385976,6 +403205,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 2843,
               "version": "26.10.11201.3863"
+            },
+            {
+              "signature": 2843,
+              "version": "26.11.11250.3919"
             }
           ],
           "labels": [],
@@ -387526,6 +404759,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -391511,6 +408756,10 @@ SUPPORT_CHARTS = {
               "version": "153.6.0"
             },
             {
+              "signature": 3047,
+              "version": "153.7.0"
+            },
+            {
               "signature": 3048,
               "version": "60.6.1"
             },
@@ -391603,12 +408852,24 @@ SUPPORT_CHARTS = {
               "version": "140.16.0"
             },
             {
+              "signature": 3048,
+              "version": "153.7.0"
+            },
+            {
               "signature": 5376,
               "version": "153.6.0"
             },
             {
+              "signature": 5376,
+              "version": "153.7.0"
+            },
+            {
               "signature": 5377,
               "version": "153.6.0"
+            },
+            {
+              "signature": 5377,
+              "version": "153.7.0"
             }
           ],
           "labels": [],
@@ -409239,6 +426500,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -414123,6 +431396,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -426279,6 +443564,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -427298,6 +444595,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -428221,6 +445530,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -430976,6 +448297,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 4099,
               "version": "155.0.8059.40"
+            },
+            {
+              "signature": 4099,
+              "version": "157.0.8103.51"
             }
           ],
           "labels": [],
@@ -433423,7 +450748,12 @@ SUPPORT_CHARTS = {
         },
         "3833": {
           "id": 3833,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4285,
+              "version": "157.1.101.8"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Brave Nightly",
@@ -433456,7 +450786,12 @@ SUPPORT_CHARTS = {
         },
         "3838": {
           "id": 3838,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4290,
+              "version": "0.29.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Zen",
@@ -433489,7 +450824,12 @@ SUPPORT_CHARTS = {
         },
         "3841": {
           "id": 3841,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4293,
+              "version": "16.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Mullvad Browser",
@@ -434180,8 +451520,24 @@ SUPPORT_CHARTS = {
               "version": "157.0.8103.39"
             },
             {
+              "signature": 41,
+              "version": "157.0.8103.51"
+            },
+            {
+              "signature": 41,
+              "version": "157.0.8103.79"
+            },
+            {
+              "signature": 41,
+              "version": "158.0.8127.37"
+            },
+            {
               "signature": 5379,
               "version": "157.0.8103.39"
+            },
+            {
+              "signature": 5379,
+              "version": "158.0.8127.37"
             }
           ],
           "labels": [],
@@ -434413,6 +451769,72 @@ SUPPORT_CHARTS = {
                     },
                     "name": "GetInstallationDirectories"
                   },
+                  "106": {
+                    "id": 106,
+                    "meta_data": {
+                      "param_support": {
+                        "input": [],
+                        "output": {
+                          "uninstall": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetUninstallString"
+                  },
+                  "110": {
+                    "id": 110,
+                    "meta_data": {
+                      "param_support": {
+                        "input": [],
+                        "output": {
+                          "uninstall_hive": {
+                            "_supported": true,
+                            "_optional": false,
+                            "KeyName": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "DisplayName": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "DisplayVersion": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "InstallLocation": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "UninstallString": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "InstallDate": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "ModifyPath": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "Publisher": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetUninstallHive"
+                  },
                   "2000": {
                     "id": 2000,
                     "meta_data": {
@@ -434545,6 +451967,247 @@ SUPPORT_CHARTS = {
                       "notes": ""
                     },
                     "name": "GetVersion"
+                  },
+                  "1010": {
+                    "id": 1010,
+                    "meta_data": {
+                      "param_support": {
+                        "input": [],
+                        "output": {
+                          "enabled": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetAntiphishingState"
+                  },
+                  "1011": {
+                    "id": 1011,
+                    "meta_data": {
+                      "param_support": {
+                        "input": [],
+                        "output": {
+                          "is_default": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "IsDefaultBrowser"
+                  },
+                  "1025": {
+                    "id": 1025,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "operation": {
+                            "_supported": true,
+                            "_optional": false,
+                            "_values": {
+                              "enable": false,
+                              "disable": false
+                            }
+                          }
+                        },
+                        "output": []
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "SetAntiphishingState"
+                  },
+                  "106": {
+                    "id": 106,
+                    "meta_data": {
+                      "param_support": {
+                        "input": [],
+                        "output": {
+                          "uninstall": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetUninstallString"
+                  },
+                  "108": {
+                    "id": 108,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "hash_binary": {
+                            "_supported": true,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "authentic": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "details": {
+                            "_supported": true,
+                            "_optional": false,
+                            "file": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "status": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "signing_code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "sha256": {
+                              "_supported": true,
+                              "_optional": true
+                            },
+                            "certificate_info": {
+                              "_supported": true,
+                              "_optional": true,
+                              "issuer": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "subject": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "valid_from": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "valid_to": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "serial_number": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "thumbprint": {
+                                "_supported": false,
+                                "_optional": true
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "IsAuthentic"
+                  },
+                  "110": {
+                    "id": 110,
+                    "meta_data": {
+                      "param_support": {
+                        "input": [],
+                        "output": {
+                          "uninstall_hive": {
+                            "_supported": true,
+                            "_optional": false,
+                            "KeyName": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "DisplayName": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "DisplayVersion": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "InstallLocation": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "UninstallString": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "InstallDate": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "ModifyPath": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "Publisher": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetUninstallHive"
+                  },
+                  "2000": {
+                    "id": 2000,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "default_language": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "plugins": {
+                            "_supported": true,
+                            "_optional": false,
+                            "id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "version": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "type": {
+                              "_supported": true,
+                              "_optional": false,
+                              "_values": {
+                                "extension": false,
+                                "toolbar": false
+                              }
+                            },
+                            "details": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetPlugins"
                   }
                 }
               }
@@ -435673,6 +453336,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 4381,
               "version": "14.0.21008"
+            },
+            {
+              "signature": 4381,
+              "version": "14.0.21067"
             }
           ],
           "labels": [],
@@ -436390,7 +454057,12 @@ SUPPORT_CHARTS = {
         },
         "4006": {
           "id": 4006,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4460,
+              "version": "153.3.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "r3dfox",
@@ -437237,6 +454909,26 @@ SUPPORT_CHARTS = {
             {
               "signature": 43,
               "version": "137.0.6036.39"
+            },
+            {
+              "signature": 43,
+              "version": "139.0.6053.38"
+            },
+            {
+              "signature": 43,
+              "version": "139.0.6053.22"
+            },
+            {
+              "signature": 43,
+              "version": "140.0.6074.17"
+            },
+            {
+              "signature": 43,
+              "version": "140.0.6074.18"
+            },
+            {
+              "signature": 43,
+              "version": "140.0.6074.36"
             }
           ],
           "labels": [],
@@ -437642,7 +455334,12 @@ SUPPORT_CHARTS = {
         },
         "4324": {
           "id": 4324,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4783,
+              "version": "157.1.101.8"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Brave Origin Nightly",
@@ -437675,7 +455372,12 @@ SUPPORT_CHARTS = {
         },
         "4381": {
           "id": 4381,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4840,
+              "version": "2.1.20"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "dnscrypt-proxy",
@@ -438322,6 +456024,14 @@ SUPPORT_CHARTS = {
               "version": "159.0.1"
             },
             {
+              "signature": 3039,
+              "version": "160.0"
+            },
+            {
+              "signature": 3039,
+              "version": "160.0.1"
+            },
+            {
               "signature": 3872,
               "version": "130.0"
             },
@@ -438492,6 +456202,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 3872,
               "version": "159.0.1"
+            },
+            {
+              "signature": 3872,
+              "version": "160.0"
+            },
+            {
+              "signature": 3872,
+              "version": "160.0.1"
             },
             {
               "signature": 3995,
@@ -438986,6 +456704,14 @@ SUPPORT_CHARTS = {
               "version": "159.0.1"
             },
             {
+              "signature": 46,
+              "version": "160.0"
+            },
+            {
+              "signature": 46,
+              "version": "160.0.1"
+            },
+            {
               "signature": 5145,
               "version": "158.0.1"
             },
@@ -438998,6 +456724,14 @@ SUPPORT_CHARTS = {
               "version": "159.0.1"
             },
             {
+              "signature": 5145,
+              "version": "160.0"
+            },
+            {
+              "signature": 5145,
+              "version": "160.0.1"
+            },
+            {
               "signature": 5146,
               "version": "158.0.1"
             },
@@ -439008,6 +456742,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 5146,
               "version": "159.0.1"
+            },
+            {
+              "signature": 5146,
+              "version": "160.0"
+            },
+            {
+              "signature": 5146,
+              "version": "160.0.1"
             },
             {
               "signature": 5147,
@@ -439020,6 +456762,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 5147,
               "version": "159.0.1"
+            },
+            {
+              "signature": 5147,
+              "version": "160.0"
+            },
+            {
+              "signature": 5147,
+              "version": "160.0.1"
             }
           ],
           "labels": [],
@@ -440793,7 +458543,7 @@ SUPPORT_CHARTS = {
                         },
                         "output": []
                       },
-                      "admin_required": true,
+                      "admin_required": false,
                       "notes": ""
                     },
                     "name": "SetAntiphishingState"
@@ -441255,7 +459005,7 @@ SUPPORT_CHARTS = {
                         },
                         "output": []
                       },
-                      "admin_required": true,
+                      "admin_required": false,
                       "notes": ""
                     },
                     "name": "SetAntiphishingState"
@@ -442016,7 +459766,12 @@ SUPPORT_CHARTS = {
         },
         "4407": {
           "id": 4407,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4866,
+              "version": "3.7.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "qutebrowser",
@@ -442049,7 +459804,12 @@ SUPPORT_CHARTS = {
         },
         "4542": {
           "id": 4542,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5003,
+              "version": "0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Supermium",
@@ -451881,6 +469641,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -464226,6 +481998,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 2685,
               "version": "19.2.10.0"
+            },
+            {
+              "signature": 2685,
+              "version": "20.0.7.0"
             }
           ],
           "labels": [],
@@ -464589,7 +482365,7 @@ SUPPORT_CHARTS = {
                         }
                       },
                       "admin_required": false,
-                      "notes": ""
+                      "notes": "Fix for MDESDK-13889: ESET Security 20.x renamed the Web Access Protection /getcfg XML node from bEnableWebProtection to WebProtectionEnabled, so the script's existing regex never matched it on v20.x and fell through to the always-enabled default even when Web access protection is Disabled permanently. Added one additional regex branch matching the new node name (same NODE/VALUE shape), kept between the existing bEnableWebProtection check and the existing web_access_protection text-key fallback -- both untouched, additive fallback only. Verified via invoke_script in admin and service mode, both directions (enabled/disabled), and cross-checked against the product's own UI (Setup > Internet protection). Known pre-existing limitation (not introduced by this fix): in user mode, ecmd.exe /getcfg requires elevation, so the config export itself fails and the script falls back to its prior default; this predates the fix (same ecmd.exe elevation requirement affected the original script) and no non-elevated path to the same config data exists on this product version."
                     },
                     "name": "GetAntiphishingState"
                   }
@@ -473682,6 +491458,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -488766,6 +506554,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -494132,6 +511932,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 236,
               "version": "26.9.11171.3829"
+            },
+            {
+              "signature": 236,
+              "version": "26.11.11250.3915"
             }
           ],
           "labels": [
@@ -499262,6 +517066,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 245,
               "version": "5.7.3.376"
+            },
+            {
+              "signature": 245,
+              "version": "5.8.1.409"
             }
           ],
           "labels": [],
@@ -504829,6 +522637,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 2721,
               "version": "19.2.10.0"
+            },
+            {
+              "signature": 2721,
+              "version": "20.0.7.0"
             }
           ],
           "labels": [],
@@ -510128,6 +527940,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 2843,
               "version": "26.10.11201.3863"
+            },
+            {
+              "signature": 2843,
+              "version": "26.11.11250.3919"
             }
           ],
           "labels": [],
@@ -512856,6 +530672,11 @@ SUPPORT_CHARTS = {
               "certification": "gold",
               "signature": 2866,
               "version": "7.35.20712.0"
+            },
+            {
+              "certification": "gold",
+              "signature": 2866,
+              "version": "8.11.21510.0"
             }
           ],
           "labels": [
@@ -515331,6 +533152,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -536034,6 +553867,11 @@ SUPPORT_CHARTS = {
               "certification": "platinum",
               "signature": 3194,
               "version": "10.0.26300.9711"
+            },
+            {
+              "certification": "platinum",
+              "signature": 3194,
+              "version": "10.0.26300.9974"
             }
           ],
           "labels": [
@@ -553266,6 +571104,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -559496,6 +577346,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -577478,6 +595340,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -578504,6 +596378,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -579975,6 +597861,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -587534,7 +605432,12 @@ SUPPORT_CHARTS = {
         },
         "3868": {
           "id": 3868,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4320,
+              "version": "5.146"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Malicious Software Removal Tool",
@@ -587687,7 +605590,12 @@ SUPPORT_CHARTS = {
         },
         "3911": {
           "id": 3911,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4363,
+              "version": "4.14.10"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Wazuh Agent",
@@ -589132,6 +607040,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 4381,
               "version": "14.0.21008"
+            },
+            {
+              "signature": 4381,
+              "version": "14.0.21067"
             }
           ],
           "labels": [],
@@ -590947,7 +608859,12 @@ SUPPORT_CHARTS = {
         },
         "4333": {
           "id": 4333,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4792,
+              "version": "1.18.6"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Sandboxie-Plus",
@@ -590980,7 +608897,12 @@ SUPPORT_CHARTS = {
         },
         "4507": {
           "id": 4507,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4968,
+              "version": "0.11.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Dangerzone",
@@ -591342,7 +609264,12 @@ SUPPORT_CHARTS = {
         },
         "4571": {
           "id": 4571,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5032,
+              "version": "3.13.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Kudu",
@@ -594715,8 +612642,9 @@ SUPPORT_CHARTS = {
           "id": 4838,
           "tested_points": [
             {
+              "certification": "gold",
               "signature": 5311,
-              "version": "0.0"
+              "version": "1.0.4.2"
             }
           ],
           "labels": [],
@@ -594745,7 +612673,238 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "PremiumAV Total Security",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": false,
+                            "_optional": false,
+                            "code": {
+                              "_supported": false,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": false,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  },
+                  "1000": {
+                    "id": 1000,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "skip_connection_check": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "enabled": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "has_internet_connectivity": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "details": {
+                            "_supported": true,
+                            "_optional": false,
+                            "antivirus": {
+                              "_supported": true,
+                              "_optional": true
+                            },
+                            "antispyware": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "other": {
+                              "_supported": false,
+                              "_optional": true,
+                              "name": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "state": {
+                                "_supported": false,
+                                "_optional": true
+                              }
+                            }
+                          },
+                          "managed_by_3rd_party_products": {
+                            "_supported": false,
+                            "_optional": true,
+                            "product_name": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "remediation_path": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "signature": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": "Service PremiumAVServ not running => enabled false (WAAPI_OK, empty details). Not registered in WSC."
+                    },
+                    "name": "GetRealTimeProtectionState"
+                  },
+                  "1001": {
+                    "id": 1001,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "timeframe": {
+                            "_supported": true,
+                            "_optional": true
+                          },
+                          "skip_connection_check": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "is_recent": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "has_internet_connectivity": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "definitions": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "type": {
+                              "_supported": true,
+                              "_optional": false,
+                              "_values": {
+                                "antimalware": false,
+                                "antivirus": false,
+                                "antispyware": false
+                              }
+                            },
+                            "version": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "engine_version": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "last_update": {
+                              "_optional": false,
+                              "_supported": true,
+                              "_optional_override": true
+                            },
+                            "source_time": {
+                              "_optional": false,
+                              "_supported": true,
+                              "_optional_override": true
+                            },
+                            "count": {
+                              "_supported": true,
+                              "_optional": true
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": "Reads %PROGRAMDATA%\\PremiumAV\\Definitions\\pav-manifest.json, falling back to the engine seed manifest; last_update = that manifest's modified time."
+                    },
+                    "name": "GetDefinitionState"
+                  },
+                  "101": {
+                    "id": 101,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "running": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetRunningState"
+                  },
+                  "103": {
+                    "id": 103,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": []
+                      },
+                      "admin_required": true,
+                      "notes": "User mode returns WAAPI_ERROR_ACCESS_DENIED while the PremiumAVServ service runs (stopping it needs elevation)."
+                    },
+                    "name": "TerminateProcesses"
+                  }
+                }
+              }
             }
           }
         },
@@ -603598,6 +621757,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -622449,6 +640620,11 @@ SUPPORT_CHARTS = {
               "certification": "platinum",
               "signature": 797,
               "version": "2.2.2.6"
+            },
+            {
+              "certification": "platinum",
+              "signature": 797,
+              "version": "2.3.57"
             }
           ],
           "labels": [],
@@ -622834,6 +641010,62 @@ SUPPORT_CHARTS = {
                       "notes": ""
                     },
                     "name": "Scan"
+                  },
+                  "101": {
+                    "id": 101,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "running": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetRunningState"
+                  },
+                  "102": {
+                    "id": 102,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": []
+                      },
+                      "admin_required": true,
+                      "notes": ""
+                    },
+                    "name": "Run"
+                  },
+                  "103": {
+                    "id": 103,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": []
+                      },
+                      "admin_required": true,
+                      "notes": ""
+                    },
+                    "name": "TerminateProcesses"
                   }
                 }
               }
@@ -623240,6 +641472,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 2685,
               "version": "19.2.10.0"
+            },
+            {
+              "signature": 2685,
+              "version": "20.0.7.0"
             }
           ],
           "labels": [],
@@ -623603,7 +641839,7 @@ SUPPORT_CHARTS = {
                         }
                       },
                       "admin_required": false,
-                      "notes": ""
+                      "notes": "Fix for MDESDK-13889: ESET Security 20.x renamed the Web Access Protection /getcfg XML node from bEnableWebProtection to WebProtectionEnabled, so the script's existing regex never matched it on v20.x and fell through to the always-enabled default even when Web access protection is Disabled permanently. Added one additional regex branch matching the new node name (same NODE/VALUE shape), kept between the existing bEnableWebProtection check and the existing web_access_protection text-key fallback -- both untouched, additive fallback only. Verified via invoke_script in admin and service mode, both directions (enabled/disabled), and cross-checked against the product's own UI (Setup > Internet protection). Known pre-existing limitation (not introduced by this fix): in user mode, ecmd.exe /getcfg requires elevation, so the config export itself fails and the script falls back to its prior default; this predates the fix (same ecmd.exe elevation requirement affected the original script) and no non-elevated path to the same config data exists on this product version."
                     },
                     "name": "GetAntiphishingState"
                   }
@@ -629570,6 +647806,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 3103,
               "version": "157.0.4341.42"
+            },
+            {
+              "signature": 3103,
+              "version": "157.0.4341.60"
+            },
+            {
+              "signature": 3103,
+              "version": "158.0.4370.33"
             }
           ],
           "labels": [],
@@ -630597,6 +648841,22 @@ SUPPORT_CHARTS = {
               "version": "1.98.63"
             },
             {
+              "signature": 2897,
+              "version": "1.99.55"
+            },
+            {
+              "signature": 2897,
+              "version": "1.99.56"
+            },
+            {
+              "signature": 2897,
+              "version": "1.99.57"
+            },
+            {
+              "signature": 2897,
+              "version": "1.100.58"
+            },
+            {
               "signature": 3704,
               "version": "0.15.2"
             },
@@ -630960,6 +649220,10 @@ SUPPORT_CHARTS = {
               "version": "153.6.0"
             },
             {
+              "signature": 3047,
+              "version": "153.7.0"
+            },
+            {
               "signature": 3048,
               "version": "60.6.1"
             },
@@ -631052,12 +649316,24 @@ SUPPORT_CHARTS = {
               "version": "140.16.0"
             },
             {
+              "signature": 3048,
+              "version": "153.7.0"
+            },
+            {
               "signature": 5376,
               "version": "153.6.0"
             },
             {
+              "signature": 5376,
+              "version": "153.7.0"
+            },
+            {
               "signature": 5377,
               "version": "153.6.0"
+            },
+            {
+              "signature": 5377,
+              "version": "153.7.0"
             }
           ],
           "labels": [],
@@ -632853,6 +651129,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 4099,
               "version": "155.0.8059.40"
+            },
+            {
+              "signature": 4099,
+              "version": "157.0.8103.51"
             }
           ],
           "labels": [],
@@ -633864,7 +652144,12 @@ SUPPORT_CHARTS = {
         },
         "3820": {
           "id": 3820,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4272,
+              "version": "5.3.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Kameleo App",
@@ -633893,7 +652178,12 @@ SUPPORT_CHARTS = {
         },
         "3833": {
           "id": 3833,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4285,
+              "version": "157.1.101.8"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Brave Nightly",
@@ -633926,7 +652216,12 @@ SUPPORT_CHARTS = {
         },
         "3841": {
           "id": 3841,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4293,
+              "version": "16.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Mullvad Browser",
@@ -634617,8 +652912,24 @@ SUPPORT_CHARTS = {
               "version": "157.0.8103.39"
             },
             {
+              "signature": 41,
+              "version": "157.0.8103.51"
+            },
+            {
+              "signature": 41,
+              "version": "157.0.8103.79"
+            },
+            {
+              "signature": 41,
+              "version": "158.0.8127.37"
+            },
+            {
               "signature": 5379,
               "version": "157.0.8103.39"
+            },
+            {
+              "signature": 5379,
+              "version": "158.0.8127.37"
             }
           ],
           "labels": [],
@@ -634850,6 +653161,72 @@ SUPPORT_CHARTS = {
                     },
                     "name": "GetInstallationDirectories"
                   },
+                  "106": {
+                    "id": 106,
+                    "meta_data": {
+                      "param_support": {
+                        "input": [],
+                        "output": {
+                          "uninstall": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetUninstallString"
+                  },
+                  "110": {
+                    "id": 110,
+                    "meta_data": {
+                      "param_support": {
+                        "input": [],
+                        "output": {
+                          "uninstall_hive": {
+                            "_supported": true,
+                            "_optional": false,
+                            "KeyName": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "DisplayName": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "DisplayVersion": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "InstallLocation": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "UninstallString": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "InstallDate": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "ModifyPath": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "Publisher": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetUninstallHive"
+                  },
                   "2000": {
                     "id": 2000,
                     "meta_data": {
@@ -634982,6 +653359,247 @@ SUPPORT_CHARTS = {
                       "notes": ""
                     },
                     "name": "GetVersion"
+                  },
+                  "1010": {
+                    "id": 1010,
+                    "meta_data": {
+                      "param_support": {
+                        "input": [],
+                        "output": {
+                          "enabled": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetAntiphishingState"
+                  },
+                  "1011": {
+                    "id": 1011,
+                    "meta_data": {
+                      "param_support": {
+                        "input": [],
+                        "output": {
+                          "is_default": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "IsDefaultBrowser"
+                  },
+                  "1025": {
+                    "id": 1025,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "operation": {
+                            "_supported": true,
+                            "_optional": false,
+                            "_values": {
+                              "enable": false,
+                              "disable": false
+                            }
+                          }
+                        },
+                        "output": []
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "SetAntiphishingState"
+                  },
+                  "106": {
+                    "id": 106,
+                    "meta_data": {
+                      "param_support": {
+                        "input": [],
+                        "output": {
+                          "uninstall": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetUninstallString"
+                  },
+                  "108": {
+                    "id": 108,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "hash_binary": {
+                            "_supported": true,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "authentic": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "details": {
+                            "_supported": true,
+                            "_optional": false,
+                            "file": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "status": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "signing_code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "sha256": {
+                              "_supported": true,
+                              "_optional": true
+                            },
+                            "certificate_info": {
+                              "_supported": true,
+                              "_optional": true,
+                              "issuer": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "subject": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "valid_from": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "valid_to": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "serial_number": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "thumbprint": {
+                                "_supported": false,
+                                "_optional": true
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "IsAuthentic"
+                  },
+                  "110": {
+                    "id": 110,
+                    "meta_data": {
+                      "param_support": {
+                        "input": [],
+                        "output": {
+                          "uninstall_hive": {
+                            "_supported": true,
+                            "_optional": false,
+                            "KeyName": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "DisplayName": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "DisplayVersion": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "InstallLocation": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "UninstallString": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "InstallDate": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "ModifyPath": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "Publisher": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetUninstallHive"
+                  },
+                  "2000": {
+                    "id": 2000,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "default_language": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "plugins": {
+                            "_supported": true,
+                            "_optional": false,
+                            "id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "version": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "type": {
+                              "_supported": true,
+                              "_optional": false,
+                              "_values": {
+                                "extension": false,
+                                "toolbar": false
+                              }
+                            },
+                            "details": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetPlugins"
                   }
                 }
               }
@@ -635054,7 +653672,12 @@ SUPPORT_CHARTS = {
         },
         "4006": {
           "id": 4006,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4460,
+              "version": "153.3.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "r3dfox",
@@ -635515,6 +654138,26 @@ SUPPORT_CHARTS = {
             {
               "signature": 43,
               "version": "137.0.6036.39"
+            },
+            {
+              "signature": 43,
+              "version": "139.0.6053.38"
+            },
+            {
+              "signature": 43,
+              "version": "139.0.6053.22"
+            },
+            {
+              "signature": 43,
+              "version": "140.0.6074.17"
+            },
+            {
+              "signature": 43,
+              "version": "140.0.6074.18"
+            },
+            {
+              "signature": 43,
+              "version": "140.0.6074.36"
             }
           ],
           "labels": [],
@@ -635826,7 +654469,12 @@ SUPPORT_CHARTS = {
         },
         "4190": {
           "id": 4190,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4648,
+              "version": "2.0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "BertBrowser",
@@ -635949,7 +654597,12 @@ SUPPORT_CHARTS = {
         },
         "4303": {
           "id": 4303,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4762,
+              "version": "1.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Servo",
@@ -635978,7 +654631,12 @@ SUPPORT_CHARTS = {
         },
         "4320": {
           "id": 4320,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4779,
+              "version": "1.18.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "ResponsivelyApp",
@@ -636007,7 +654665,12 @@ SUPPORT_CHARTS = {
         },
         "4324": {
           "id": 4324,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4783,
+              "version": "157.1.101.8"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Brave Origin Nightly",
@@ -636658,6 +655321,14 @@ SUPPORT_CHARTS = {
               "version": "159.0.1"
             },
             {
+              "signature": 3039,
+              "version": "160.0"
+            },
+            {
+              "signature": 3039,
+              "version": "160.0.1"
+            },
+            {
               "signature": 3872,
               "version": "130.0"
             },
@@ -636828,6 +655499,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 3872,
               "version": "159.0.1"
+            },
+            {
+              "signature": 3872,
+              "version": "160.0"
+            },
+            {
+              "signature": 3872,
+              "version": "160.0.1"
             },
             {
               "signature": 3995,
@@ -637322,6 +656001,14 @@ SUPPORT_CHARTS = {
               "version": "159.0.1"
             },
             {
+              "signature": 46,
+              "version": "160.0"
+            },
+            {
+              "signature": 46,
+              "version": "160.0.1"
+            },
+            {
               "signature": 5145,
               "version": "158.0.1"
             },
@@ -637334,6 +656021,14 @@ SUPPORT_CHARTS = {
               "version": "159.0.1"
             },
             {
+              "signature": 5145,
+              "version": "160.0"
+            },
+            {
+              "signature": 5145,
+              "version": "160.0.1"
+            },
+            {
               "signature": 5146,
               "version": "158.0.1"
             },
@@ -637344,6 +656039,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 5146,
               "version": "159.0.1"
+            },
+            {
+              "signature": 5146,
+              "version": "160.0"
+            },
+            {
+              "signature": 5146,
+              "version": "160.0.1"
             },
             {
               "signature": 5147,
@@ -637356,6 +656059,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 5147,
               "version": "159.0.1"
+            },
+            {
+              "signature": 5147,
+              "version": "160.0"
+            },
+            {
+              "signature": 5147,
+              "version": "160.0.1"
             }
           ],
           "labels": [],
@@ -639129,7 +657840,7 @@ SUPPORT_CHARTS = {
                         },
                         "output": []
                       },
-                      "admin_required": true,
+                      "admin_required": false,
                       "notes": ""
                     },
                     "name": "SetAntiphishingState"
@@ -639591,7 +658302,7 @@ SUPPORT_CHARTS = {
                         },
                         "output": []
                       },
-                      "admin_required": true,
+                      "admin_required": false,
                       "notes": ""
                     },
                     "name": "SetAntiphishingState"
@@ -640352,7 +659063,12 @@ SUPPORT_CHARTS = {
         },
         "4407": {
           "id": 4407,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4866,
+              "version": "3.7.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "qutebrowser",
@@ -640385,7 +659101,12 @@ SUPPORT_CHARTS = {
         },
         "4542": {
           "id": 4542,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5003,
+              "version": "0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Supermium",
@@ -640418,7 +659139,12 @@ SUPPORT_CHARTS = {
         },
         "4794": {
           "id": 4794,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5267,
+              "version": "0.2.32"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Simprint",
@@ -640547,6 +659273,146 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "Lagrange",
+              "methods": {}
+            }
+          }
+        },
+        "5047": {
+          "id": 5047,
+          "tested_points": [
+            {
+              "signature": 5528,
+              "version": "0.9.56.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "KUZIRA",
+          "signatures": {
+            "5528": {
+              "signature": 5528,
+              "product": {
+                "id": 5047,
+                "name": "KUZIRA"
+              },
+              "vendor": {
+                "id": 3036,
+                "name": "ZUBOLAND Inc."
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                },
+                "6": {
+                  "id": 6,
+                  "name": "BROWSER"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "KUZIRA",
+              "methods": {}
+            }
+          }
+        },
+        "5083": {
+          "id": 5083,
+          "tested_points": [
+            {
+              "signature": 5564,
+              "version": "2.2.11.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Biscuit",
+          "signatures": {
+            "5564": {
+              "signature": 5564,
+              "product": {
+                "id": 5083,
+                "name": "Biscuit"
+              },
+              "vendor": {
+                "id": 3091,
+                "name": "Biscuit Project"
+              },
+              "categories": {
+                "6": {
+                  "id": 6,
+                  "name": "BROWSER"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Biscuit",
+              "methods": {}
+            }
+          }
+        },
+        "5253": {
+          "id": 5253,
+          "tested_points": [
+            {
+              "signature": 5732,
+              "version": "7.5.3.2400"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Maxthon",
+          "signatures": {
+            "5732": {
+              "signature": 5732,
+              "product": {
+                "id": 5253,
+                "name": "Maxthon"
+              },
+              "vendor": {
+                "id": 3237,
+                "name": "The Maxthon Authors"
+              },
+              "categories": {
+                "6": {
+                  "id": 6,
+                  "name": "BROWSER"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Maxthon",
+              "methods": {}
+            }
+          }
+        },
+        "5331": {
+          "id": 5331,
+          "tested_points": [
+            {
+              "signature": 5810,
+              "version": "2.8.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "TON Browser",
+          "signatures": {
+            "5810": {
+              "signature": 5810,
+              "product": {
+                "id": 5331,
+                "name": "TON Browser"
+              },
+              "vendor": {
+                "id": 3301,
+                "name": "TON Browser Team"
+              },
+              "categories": {
+                "6": {
+                  "id": 6,
+                  "name": "BROWSER"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "TON Browser",
               "methods": {}
             }
           }
@@ -644676,6 +663542,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -653209,6 +672087,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -662302,6 +681192,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 2721,
               "version": "19.2.10.0"
+            },
+            {
+              "signature": 2721,
+              "version": "20.0.7.0"
             }
           ],
           "labels": [],
@@ -665681,6 +684575,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 2866,
               "version": "7.35.20712.0"
+            },
+            {
+              "signature": 2866,
+              "version": "8.11.21510.0"
             }
           ],
           "labels": [
@@ -688211,6 +707109,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -692785,6 +711695,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -704801,6 +723723,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -705821,6 +724755,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -708992,7 +727938,12 @@ SUPPORT_CHARTS = {
         },
         "3838": {
           "id": 3838,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4290,
+              "version": "0.29.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Zen",
@@ -710145,6 +729096,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 4381,
               "version": "14.0.21008"
+            },
+            {
+              "signature": 4381,
+              "version": "14.0.21067"
             }
           ],
           "labels": [],
@@ -710798,7 +729753,12 @@ SUPPORT_CHARTS = {
         },
         "3947": {
           "id": 3947,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4401,
+              "version": "0.4.16"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Captain Kill Switch",
@@ -711213,7 +730173,12 @@ SUPPORT_CHARTS = {
         },
         "4364": {
           "id": 4364,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4823,
+              "version": "1.8.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "CrowdSec",
@@ -711242,7 +730207,12 @@ SUPPORT_CHARTS = {
         },
         "4379": {
           "id": 4379,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4838,
+              "version": "2.2.8"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Portmaster",
@@ -711271,7 +730241,12 @@ SUPPORT_CHARTS = {
         },
         "4491": {
           "id": 4491,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4952,
+              "version": "4.3.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "ProxyBridge",
@@ -714418,7 +733393,7 @@ SUPPORT_CHARTS = {
           "tested_points": [
             {
               "signature": 5311,
-              "version": "0.0"
+              "version": "1.0.4.2"
             }
           ],
           "labels": [],
@@ -714447,7 +733422,238 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "PremiumAV Total Security",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": false,
+                            "_optional": false,
+                            "code": {
+                              "_supported": false,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": false,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  },
+                  "1000": {
+                    "id": 1000,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "skip_connection_check": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "enabled": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "has_internet_connectivity": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "details": {
+                            "_supported": true,
+                            "_optional": false,
+                            "antivirus": {
+                              "_supported": true,
+                              "_optional": true
+                            },
+                            "antispyware": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "other": {
+                              "_supported": false,
+                              "_optional": true,
+                              "name": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "state": {
+                                "_supported": false,
+                                "_optional": true
+                              }
+                            }
+                          },
+                          "managed_by_3rd_party_products": {
+                            "_supported": false,
+                            "_optional": true,
+                            "product_name": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "remediation_path": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "signature": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": "Service PremiumAVServ not running => enabled false (WAAPI_OK, empty details). Not registered in WSC."
+                    },
+                    "name": "GetRealTimeProtectionState"
+                  },
+                  "1001": {
+                    "id": 1001,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "timeframe": {
+                            "_supported": true,
+                            "_optional": true
+                          },
+                          "skip_connection_check": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "is_recent": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "has_internet_connectivity": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "definitions": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "type": {
+                              "_supported": true,
+                              "_optional": false,
+                              "_values": {
+                                "antimalware": false,
+                                "antivirus": false,
+                                "antispyware": false
+                              }
+                            },
+                            "version": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "engine_version": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "last_update": {
+                              "_optional": false,
+                              "_supported": true,
+                              "_optional_override": true
+                            },
+                            "source_time": {
+                              "_optional": false,
+                              "_supported": true,
+                              "_optional_override": true
+                            },
+                            "count": {
+                              "_supported": true,
+                              "_optional": true
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": "Reads %PROGRAMDATA%\\PremiumAV\\Definitions\\pav-manifest.json, falling back to the engine seed manifest; last_update = that manifest's modified time."
+                    },
+                    "name": "GetDefinitionState"
+                  },
+                  "101": {
+                    "id": 101,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "running": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetRunningState"
+                  },
+                  "103": {
+                    "id": 103,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": []
+                      },
+                      "admin_required": true,
+                      "notes": "User mode returns WAAPI_ERROR_ACCESS_DENIED while the PremiumAVServ service runs (stopping it needs elevation)."
+                    },
+                    "name": "TerminateProcesses"
+                  }
+                }
+              }
             }
           }
         },
@@ -720502,6 +739708,18 @@ SUPPORT_CHARTS = {
                           "token": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
                           }
                         },
                         "output": {
@@ -738338,6 +757556,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 2059,
               "version": "4.53.280"
+            },
+            {
+              "signature": 2059,
+              "version": "4.53.287"
+            },
+            {
+              "signature": 2059,
+              "version": "4.53.292"
             }
           ],
           "labels": [],
@@ -739808,6 +759034,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 3797,
               "version": "26276.513.5241.9675"
+            },
+            {
+              "signature": 3797,
+              "version": "26288.2004.5269.3420"
             },
             {
               "signature": 3799,
@@ -745693,7 +764923,12 @@ SUPPORT_CHARTS = {
         },
         "3891": {
           "id": 3891,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4343,
+              "version": "4.4.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Global Relay",
@@ -745722,7 +764957,12 @@ SUPPORT_CHARTS = {
         },
         "3908": {
           "id": 3908,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4360,
+              "version": "4.19.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Rocket.Chat",
@@ -746004,7 +765244,12 @@ SUPPORT_CHARTS = {
         },
         "3938": {
           "id": 3938,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4392,
+              "version": "8.4.7"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Feishu",
@@ -746037,7 +765282,12 @@ SUPPORT_CHARTS = {
         },
         "3939": {
           "id": 3939,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4393,
+              "version": "26.9.2.5342"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "KakaoTalk",
@@ -746066,7 +765316,12 @@ SUPPORT_CHARTS = {
         },
         "3948": {
           "id": 3948,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4402,
+              "version": "2.5.6"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Chatterino",
@@ -746461,7 +765716,12 @@ SUPPORT_CHARTS = {
         },
         "4026": {
           "id": 4026,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4483,
+              "version": "6.3.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Whalebird",
@@ -746490,7 +765750,12 @@ SUPPORT_CHARTS = {
         },
         "4053": {
           "id": 4053,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4511,
+              "version": "3.0.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "JS8Call-improved",
@@ -746519,7 +765784,12 @@ SUPPORT_CHARTS = {
         },
         "4143": {
           "id": 4143,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4601,
+              "version": "6.1.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "AndroidMessages",
@@ -746548,7 +765818,12 @@ SUPPORT_CHARTS = {
         },
         "4272": {
           "id": 4272,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4730,
+              "version": "1.5.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "ZeroWhats",
@@ -746577,7 +765852,12 @@ SUPPORT_CHARTS = {
         },
         "4335": {
           "id": 4335,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4794,
+              "version": "7.0.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "SimpleX Chat",
@@ -746606,7 +765886,12 @@ SUPPORT_CHARTS = {
         },
         "4347": {
           "id": 4347,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4806,
+              "version": "8.35.0-beta.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Signal Beta",
@@ -746635,7 +765920,12 @@ SUPPORT_CHARTS = {
         },
         "4415": {
           "id": 4415,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4874,
+              "version": "2026.1109.42917"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Fluxer",
@@ -746664,7 +765954,12 @@ SUPPORT_CHARTS = {
         },
         "4433": {
           "id": 4433,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4894,
+              "version": "6.6.3.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Keybase",
@@ -746697,7 +765992,12 @@ SUPPORT_CHARTS = {
         },
         "4462": {
           "id": 4462,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4923,
+              "version": "0.37.6"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "ChatLab",
@@ -746726,7 +766026,12 @@ SUPPORT_CHARTS = {
         },
         "4466": {
           "id": 4466,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4927,
+              "version": "2.61.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Caprine",
@@ -746755,7 +766060,12 @@ SUPPORT_CHARTS = {
         },
         "4582": {
           "id": 4582,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5043,
+              "version": "1.3.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Legcord",
@@ -746784,7 +766094,12 @@ SUPPORT_CHARTS = {
         },
         "4613": {
           "id": 4613,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5081,
+              "version": "7.0.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Dorion",
@@ -746813,7 +766128,12 @@ SUPPORT_CHARTS = {
         },
         "4629": {
           "id": 4629,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5097,
+              "version": "6.3.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Mattermost",
@@ -746846,7 +766166,12 @@ SUPPORT_CHARTS = {
         },
         "4672": {
           "id": 4672,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5142,
+              "version": "2.65.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "DeltaChat",
@@ -747043,6 +766368,210 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "RicochetRefresh",
+              "methods": {}
+            }
+          }
+        },
+        "5130": {
+          "id": 5130,
+          "tested_points": [
+            {
+              "signature": 5611,
+              "version": "26.08.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "NeoChat",
+          "signatures": {
+            "5611": {
+              "signature": 5611,
+              "product": {
+                "id": 5130,
+                "name": "NeoChat"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "8": {
+                  "id": 8,
+                  "name": "MESSENGER"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "NeoChat",
+              "methods": {}
+            }
+          }
+        },
+        "5182": {
+          "id": 5182,
+          "tested_points": [
+            {
+              "signature": 5663,
+              "version": "2.0-beta67"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Threema Work Beta",
+          "signatures": {
+            "5663": {
+              "signature": 5663,
+              "product": {
+                "id": 5182,
+                "name": "Threema Work Beta"
+              },
+              "vendor": {
+                "id": 3178,
+                "name": "Threema GmbH"
+              },
+              "categories": {
+                "8": {
+                  "id": 8,
+                  "name": "MESSENGER"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Threema Work Beta",
+              "methods": {}
+            }
+          }
+        },
+        "5256": {
+          "id": 5256,
+          "tested_points": [
+            {
+              "signature": 5735,
+              "version": "1.2.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Messenger Next",
+          "signatures": {
+            "5735": {
+              "signature": 5735,
+              "product": {
+                "id": 5256,
+                "name": "Messenger Next"
+              },
+              "vendor": {
+                "id": 3240,
+                "name": "rozsazoltan"
+              },
+              "categories": {
+                "8": {
+                  "id": 8,
+                  "name": "MESSENGER"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Messenger Next",
+              "methods": {}
+            }
+          }
+        },
+        "5266": {
+          "id": 5266,
+          "tested_points": [
+            {
+              "signature": 5745,
+              "version": "5.39.29.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "google-chat-linux",
+          "signatures": {
+            "5745": {
+              "signature": 5745,
+              "product": {
+                "id": 5266,
+                "name": "google-chat-linux"
+              },
+              "vendor": {
+                "id": 3249,
+                "name": "Roberto Fasciolo"
+              },
+              "categories": {
+                "8": {
+                  "id": 8,
+                  "name": "MESSENGER"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "google-chat-linux",
+              "methods": {}
+            }
+          }
+        },
+        "5307": {
+          "id": 5307,
+          "tested_points": [
+            {
+              "signature": 5786,
+              "version": "2.3.5"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Nextcloud Talk",
+          "signatures": {
+            "5786": {
+              "signature": 5786,
+              "product": {
+                "id": 5307,
+                "name": "Nextcloud Talk"
+              },
+              "vendor": {
+                "id": 1810,
+                "name": "Nextcloud GmbH"
+              },
+              "categories": {
+                "8": {
+                  "id": 8,
+                  "name": "MESSENGER"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Nextcloud Talk",
+              "methods": {}
+            }
+          }
+        },
+        "5313": {
+          "id": 5313,
+          "tested_points": [
+            {
+              "signature": 5792,
+              "version": "2.19.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Zoite Chat",
+          "signatures": {
+            "5792": {
+              "signature": 5792,
+              "product": {
+                "id": 5313,
+                "name": "Zoite Chat"
+              },
+              "vendor": {
+                "id": 3286,
+                "name": "ZoiteChat"
+              },
+              "categories": {
+                "8": {
+                  "id": 8,
+                  "name": "MESSENGER"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Zoite Chat",
               "methods": {}
             }
           }
@@ -748570,6 +768099,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 2543,
               "version": "278.4.3944"
+            },
+            {
+              "signature": 2543,
+              "version": "279.4.5723"
+            },
+            {
+              "signature": 2543,
+              "version": "280.4.5053"
             }
           ],
           "labels": [],
@@ -754048,7 +773585,12 @@ SUPPORT_CHARTS = {
         },
         "3804": {
           "id": 3804,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4256,
+              "version": "4.2.7"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "AeroFTP",
@@ -754081,7 +773623,12 @@ SUPPORT_CHARTS = {
         },
         "3822": {
           "id": 3822,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4274,
+              "version": "3.7.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Rclone UI",
@@ -754114,7 +773661,12 @@ SUPPORT_CHARTS = {
         },
         "3901": {
           "id": 3901,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4353,
+              "version": "2026.10.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Bitwarden",
@@ -754147,7 +773699,12 @@ SUPPORT_CHARTS = {
         },
         "3919": {
           "id": 3919,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4372,
+              "version": "1.47.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Microsoft Azure Storage Explorer",
@@ -754221,7 +773778,12 @@ SUPPORT_CHARTS = {
         },
         "4157": {
           "id": 4157,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4615,
+              "version": "3.0.2"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "PicGo",
@@ -754254,7 +773816,12 @@ SUPPORT_CHARTS = {
         },
         "4187": {
           "id": 4187,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4645,
+              "version": "0.3.4"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "RClone Manager",
@@ -754283,7 +773850,12 @@ SUPPORT_CHARTS = {
         },
         "4375": {
           "id": 4375,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4834,
+              "version": "0.23.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "KopiaUI",
@@ -754320,7 +773892,12 @@ SUPPORT_CHARTS = {
         },
         "4433": {
           "id": 4433,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4894,
+              "version": "6.6.3.3"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Keybase",
@@ -754353,7 +773930,12 @@ SUPPORT_CHARTS = {
         },
         "4487": {
           "id": 4487,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4948,
+              "version": "3.202.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Standard Notes",
@@ -754386,7 +773968,12 @@ SUPPORT_CHARTS = {
         },
         "4532": {
           "id": 4532,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 4993,
+              "version": "0.4.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "aliyunpan",
@@ -754415,7 +774002,12 @@ SUPPORT_CHARTS = {
         },
         "4568": {
           "id": 4568,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5029,
+              "version": "3.6.1"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "PicList",
@@ -754676,6 +774268,108 @@ SUPPORT_CHARTS = {
             }
           }
         },
+        "5111": {
+          "id": 5111,
+          "tested_points": [
+            {
+              "signature": 5592,
+              "version": "3.0.53.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Filen Sync",
+          "signatures": {
+            "5592": {
+              "signature": 5592,
+              "product": {
+                "id": 5111,
+                "name": "Filen Sync"
+              },
+              "vendor": {
+                "id": 3113,
+                "name": "Filen Cloud Dienste UG"
+              },
+              "categories": {
+                "9": {
+                  "id": 9,
+                  "name": "CLOUD_STORAGE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Filen Sync",
+              "methods": {}
+            }
+          }
+        },
+        "5133": {
+          "id": 5133,
+          "tested_points": [
+            {
+              "signature": 5614,
+              "version": "2.7.1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Internxt Drive",
+          "signatures": {
+            "5614": {
+              "signature": 5614,
+              "product": {
+                "id": 5133,
+                "name": "Internxt Drive"
+              },
+              "vendor": {
+                "id": 3133,
+                "name": "Internxt"
+              },
+              "categories": {
+                "9": {
+                  "id": 9,
+                  "name": "CLOUD_STORAGE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Internxt Drive",
+              "methods": {}
+            }
+          }
+        },
+        "5157": {
+          "id": 5157,
+          "tested_points": [
+            {
+              "signature": 5638,
+              "version": "1.7.31.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "ente",
+          "signatures": {
+            "5638": {
+              "signature": 5638,
+              "product": {
+                "id": 5157,
+                "name": "ente"
+              },
+              "vendor": {
+                "id": 3156,
+                "name": "ente"
+              },
+              "categories": {
+                "9": {
+                  "id": 9,
+                  "name": "CLOUD_STORAGE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "ente",
+              "methods": {}
+            }
+          }
+        },
         "522": {
           "id": 522,
           "tested_points": [
@@ -754721,6 +774415,78 @@ SUPPORT_CHARTS = {
             }
           }
         },
+        "5223": {
+          "id": 5223,
+          "tested_points": [
+            {
+              "signature": 5702,
+              "version": "5.1.1.7694"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Cozy Drive (Beta)",
+          "signatures": {
+            "5702": {
+              "signature": 5702,
+              "product": {
+                "id": 5223,
+                "name": "Cozy Drive (Beta)"
+              },
+              "vendor": {
+                "id": 3212,
+                "name": "Cozy Cloud"
+              },
+              "categories": {
+                "2": {
+                  "id": 2,
+                  "name": "BACKUP"
+                },
+                "9": {
+                  "id": 9,
+                  "name": "CLOUD_STORAGE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Cozy Drive (Beta)",
+              "methods": {}
+            }
+          }
+        },
+        "5228": {
+          "id": 5228,
+          "tested_points": [
+            {
+              "signature": 5707,
+              "version": "2.13.1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "cosbrowser",
+          "signatures": {
+            "5707": {
+              "signature": 5707,
+              "product": {
+                "id": 5228,
+                "name": "cosbrowser"
+              },
+              "vendor": {
+                "id": 139,
+                "name": "Tencent"
+              },
+              "categories": {
+                "9": {
+                  "id": 9,
+                  "name": "CLOUD_STORAGE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "cosbrowser",
+              "methods": {}
+            }
+          }
+        },
         "523": {
           "id": 523,
           "tested_points": [
@@ -754755,6 +774521,40 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "Malwarebytes Secure Backup",
+              "methods": {}
+            }
+          }
+        },
+        "5268": {
+          "id": 5268,
+          "tested_points": [
+            {
+              "signature": 5747,
+              "version": "3.0.27.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "SeaDrive",
+          "signatures": {
+            "5747": {
+              "signature": 5747,
+              "product": {
+                "id": 5268,
+                "name": "SeaDrive"
+              },
+              "vendor": {
+                "id": 2865,
+                "name": "HaiWenHuZhi ltd."
+              },
+              "categories": {
+                "9": {
+                  "id": 9,
+                  "name": "CLOUD_STORAGE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "SeaDrive",
               "methods": {}
             }
           }
@@ -757423,6 +777223,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 842,
               "version": "26.183.0920.0005"
+            },
+            {
+              "signature": 842,
+              "version": "26.212.1029.0006"
             }
           ],
           "labels": [],
@@ -758388,6 +778192,6 @@ SUPPORT_CHARTS = {
       "name": "CLOUD_STORAGE"
     }
   },
-  "timestamp": "1794223811",
+  "timestamp": "1795502285",
   "support_chart_type": "CATEGORY"
 }
