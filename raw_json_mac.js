@@ -1408,6 +1408,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100015,
               "version": "160.0"
+            },
+            {
+              "signature": 100015,
+              "version": "161.0"
             }
           ],
           "labels": [],
@@ -11356,6 +11360,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100483,
               "version": "1.147.0"
+            },
+            {
+              "signature": 100483,
+              "version": "1.148.0"
             }
           ],
           "labels": [],
@@ -50793,6 +50801,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100292,
               "version": "160.0.1"
+            },
+            {
+              "signature": 100292,
+              "version": "161.0"
             }
           ],
           "labels": [],
@@ -97358,7 +97370,12 @@ SUPPORT_CHARTS = {
                     "id": 100,
                     "meta_data": {
                       "param_support": {
-                        "input": [],
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
                         "output": {
                           "version": {
                             "_supported": true,
@@ -97369,11 +97386,11 @@ SUPPORT_CHARTS = {
                             "_optional": false,
                             "name": {
                               "_supported": false,
-                              "_optional": true
+                              "_optional": false
                             },
                             "bitness": {
                               "_supported": false,
-                              "_optional": true
+                              "_optional": false
                             }
                           },
                           "language": {
@@ -97387,6 +97404,14 @@ SUPPORT_CHARTS = {
                               "_supported": true,
                               "_optional": false
                             }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
                           }
                         }
                       },
@@ -109319,6 +109344,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100292,
               "version": "160.0.1"
+            },
+            {
+              "signature": 100292,
+              "version": "161.0"
             }
           ],
           "labels": [],
@@ -132613,6 +132642,6 @@ SUPPORT_CHARTS = {
       "name": "CLOUD_STORAGE"
     }
   },
-  "timestamp": "1795502224",
+  "timestamp": "1795769801",
   "support_chart_type": "CATEGORY"
 }
