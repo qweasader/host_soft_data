@@ -1541,10 +1541,6 @@ SUPPORT_CHARTS = {
             },
             {
               "signature": 200096,
-              "version": "157.0"
-            },
-            {
-              "signature": 200096,
               "version": "157.0.1"
             },
             {
@@ -1562,6 +1558,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 200096,
               "version": "160.0"
+            },
+            {
+              "signature": 200096,
+              "version": "161.0"
+            },
+            {
+              "signature": 200096,
+              "version": "162.0"
             }
           ],
           "labels": [],
@@ -1880,7 +1884,7 @@ SUPPORT_CHARTS = {
                           }
                         }
                       },
-                      "admin_required": true,
+                      "admin_required": false,
                       "notes": ""
                     },
                     "name": "GetVersion"
@@ -10760,6 +10764,18 @@ SUPPORT_CHARTS = {
             {
               "signature": 200206,
               "version": "1.147.0"
+            },
+            {
+              "signature": 200206,
+              "version": "1.148.0"
+            },
+            {
+              "signature": 200206,
+              "version": "1.149.0"
+            },
+            {
+              "signature": 200206,
+              "version": "1.150.0"
             }
           ],
           "labels": [],
@@ -11848,7 +11864,7 @@ SUPPORT_CHARTS = {
                           }
                         }
                       },
-                      "admin_required": true,
+                      "admin_required": false,
                       "notes": ""
                     },
                     "name": "GetVersion"
@@ -12021,7 +12037,7 @@ SUPPORT_CHARTS = {
                         },
                         "output": []
                       },
-                      "admin_required": true,
+                      "admin_required": false,
                       "notes": ""
                     },
                     "name": "Run"
@@ -13706,6 +13722,205 @@ SUPPORT_CHARTS = {
                       },
                       "admin_required": false,
                       "notes": ""
+                    },
+                    "name": "GetComponents"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "200237": {
+          "id": 200237,
+          "tested_points": [
+            {
+              "signature": 200256,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Thunderbird ESR",
+          "signatures": {
+            "200256": {
+              "signature": 200256,
+              "product": {
+                "id": 200237,
+                "name": "Thunderbird ESR"
+              },
+              "vendor": {
+                "id": 200008,
+                "name": "Mozilla Corporation"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "Thunderbird ESR",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  },
+                  "101": {
+                    "id": 101,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "running": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": "Verified identical in user/admin/service modes on this guest; process enumeration is readable in all three."
+                    },
+                    "name": "GetRunningState"
+                  },
+                  "102": {
+                    "id": 102,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": []
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "Run"
+                  },
+                  "103": {
+                    "id": 103,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": []
+                      },
+                      "admin_required": false,
+                      "notes": "No systemd service/daemon for this product; verified terminating all 5 processes (main, crashhelper, 3 content helpers) in both user and admin mode, and idempotent (code 0, no-op) when nothing is running."
+                    },
+                    "name": "TerminateProcesses"
+                  },
+                  "104": {
+                    "id": 104,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "main": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "directories": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": "Verified identical in admin and user mode on this guest."
+                    },
+                    "name": "GetInstallationDirectories"
+                  },
+                  "105": {
+                    "id": 105,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "include_services": {
+                            "_supported": true,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "components": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "services": {
+                            "_supported": true,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": "Linux: no per-file description source exists at all (stays literal N/A); version is enriched from application.ini. include_services returns the documented empty-array PASS shape (no systemd unit for this product, no C.Os_GetListServices/SERVICES.* on Linux)."
                     },
                     "name": "GetComponents"
                   }
@@ -22214,10 +22429,6 @@ SUPPORT_CHARTS = {
             {
               "signature": 200219,
               "version": "7.19.1.15"
-            },
-            {
-              "signature": 200219,
-              "version": "7.19.1"
             }
           ],
           "labels": [],
@@ -25414,6 +25625,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 200002,
               "version": "158.0.8127.88"
+            },
+            {
+              "signature": 200002,
+              "version": "158.0.8127.107"
+            },
+            {
+              "signature": 200002,
+              "version": "159.0.8154.58"
             }
           ],
           "labels": [],
@@ -25967,6 +26186,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 200003,
               "version": "160.0.1"
+            },
+            {
+              "signature": 200003,
+              "version": "161.0"
+            },
+            {
+              "signature": 200003,
+              "version": "162.0"
             }
           ],
           "labels": [],
@@ -26655,6 +26882,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 200146,
               "version": "153.7.0"
+            },
+            {
+              "signature": 200146,
+              "version": "153.8.0"
+            },
+            {
+              "signature": 200146,
+              "version": "153.9.0"
             }
           ],
           "labels": [],
@@ -32625,11 +32860,11 @@ SUPPORT_CHARTS = {
                             "_optional": false,
                             "name": {
                               "_supported": false,
-                              "_optional": true
+                              "_optional": false
                             },
                             "bitness": {
                               "_supported": false,
-                              "_optional": true
+                              "_optional": false
                             }
                           },
                           "language": {
@@ -32643,6 +32878,14 @@ SUPPORT_CHARTS = {
                               "_supported": true,
                               "_optional": false
                             }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
                           }
                         }
                       },
@@ -32657,7 +32900,7 @@ SUPPORT_CHARTS = {
                       "param_support": {
                         "input": {
                           "skip_connection_check": {
-                            "_supported": false,
+                            "_supported": true,
                             "_optional": true
                           }
                         },
@@ -32665,6 +32908,16 @@ SUPPORT_CHARTS = {
                           "enabled": {
                             "_supported": true,
                             "_optional": false
+                          },
+                          "state": {
+                            "_supported": false,
+                            "_optional": true,
+                            "_values": {
+                              "enabled": false,
+                              "disabled": false,
+                              "initializing": false,
+                              "unknown": false
+                            }
                           },
                           "has_internet_connectivity": {
                             "_supported": false,
@@ -32692,6 +32945,22 @@ SUPPORT_CHARTS = {
                                 "_supported": false,
                                 "_optional": true
                               }
+                            }
+                          },
+                          "managed_by_3rd_party_products": {
+                            "_supported": false,
+                            "_optional": true,
+                            "product_name": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "remediation_path": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "signature": {
+                              "_supported": false,
+                              "_optional": true
                             }
                           }
                         }
@@ -40852,6 +41121,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 200002,
               "version": "158.0.8127.88"
+            },
+            {
+              "signature": 200002,
+              "version": "158.0.8127.107"
+            },
+            {
+              "signature": 200002,
+              "version": "159.0.8154.58"
             }
           ],
           "labels": [],
@@ -41405,6 +41682,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 200003,
               "version": "160.0.1"
+            },
+            {
+              "signature": 200003,
+              "version": "161.0"
+            },
+            {
+              "signature": 200003,
+              "version": "162.0"
             }
           ],
           "labels": [],
@@ -42060,6 +42345,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 200146,
               "version": "153.7.0"
+            },
+            {
+              "signature": 200146,
+              "version": "153.8.0"
+            },
+            {
+              "signature": 200146,
+              "version": "153.9.0"
             }
           ],
           "labels": [],
@@ -46951,6 +47244,6 @@ SUPPORT_CHARTS = {
       "name": "CLOUD_STORAGE"
     }
   },
-  "timestamp": "1795502206",
+  "timestamp": "1796897998",
   "support_chart_type": "CATEGORY"
 }

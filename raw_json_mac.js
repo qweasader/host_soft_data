@@ -1412,6 +1412,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100015,
               "version": "161.0"
+            },
+            {
+              "signature": 100015,
+              "version": "162.0"
             }
           ],
           "labels": [],
@@ -10041,6 +10045,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100450,
               "version": "1.3.10.2586"
+            },
+            {
+              "signature": 100450,
+              "version": "1.3.11.2657"
             }
           ],
           "labels": [],
@@ -11364,6 +11372,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 100483,
               "version": "1.148.0"
+            },
+            {
+              "signature": 100483,
+              "version": "1.149.0"
+            },
+            {
+              "signature": 100483,
+              "version": "1.150.0"
             }
           ],
           "labels": [],
@@ -16806,6 +16822,40 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "Obsidian",
+              "methods": {}
+            }
+          }
+        },
+        "100609": {
+          "id": 100609,
+          "tested_points": [
+            {
+              "signature": 100667,
+              "version": "2.35"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "TrendAI Vision One Secure Access",
+          "signatures": {
+            "100667": {
+              "signature": 100667,
+              "product": {
+                "id": 100609,
+                "name": "TrendAI Vision One Secure Access"
+              },
+              "vendor": {
+                "id": 100016,
+                "name": "Trend Micro, Inc."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "TrendAI Vision One Secure Access",
               "methods": {}
             }
           }
@@ -31033,6 +31083,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100513,
               "version": "26289.204.5281.6363"
+            },
+            {
+              "signature": 100513,
+              "version": "26304.1206.5384.1209"
             }
           ],
           "labels": [],
@@ -35317,6 +35371,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100405,
               "version": "46.11.0.36194"
+            },
+            {
+              "signature": 100405,
+              "version": "46.12.0.36362"
             }
           ],
           "labels": [],
@@ -35588,6 +35646,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100513,
               "version": "26289.204.5281.6363"
+            },
+            {
+              "signature": 100513,
+              "version": "26304.1206.5384.1209"
             }
           ],
           "labels": [],
@@ -37104,6 +37166,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 100148,
               "version": "280.4.5053"
+            },
+            {
+              "signature": 100148,
+              "version": "281.4.5455"
+            },
+            {
+              "signature": 100148,
+              "version": "282.4.9012"
             }
           ],
           "labels": [],
@@ -38382,6 +38452,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100159,
               "version": "26.204.1019.0009"
+            },
+            {
+              "signature": 100159,
+              "version": "26.213.1101.0009"
             }
           ],
           "labels": [],
@@ -49017,6 +49091,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 100004,
               "version": "158.0.8127.89"
+            },
+            {
+              "signature": 100004,
+              "version": "158.0.8127.108"
+            },
+            {
+              "signature": 100004,
+              "version": "159.0.8154.59"
             }
           ],
           "labels": [],
@@ -50805,6 +50887,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100292,
               "version": "161.0"
+            },
+            {
+              "signature": 100292,
+              "version": "162.0"
             }
           ],
           "labels": [],
@@ -62396,6 +62482,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100474,
               "version": "158.0.4370.33"
+            },
+            {
+              "signature": 100474,
+              "version": "158.0.4370.45"
             }
           ],
           "labels": [],
@@ -107034,6 +107124,154 @@ SUPPORT_CHARTS = {
               }
             }
           }
+        },
+        "100607": {
+          "id": 100607,
+          "tested_points": [
+            {
+              "signature": 100666,
+              "version": "10.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "QI-ANXIN Tianqing",
+          "signatures": {
+            "100666": {
+              "signature": 100666,
+              "product": {
+                "id": 100607,
+                "name": "QI-ANXIN Tianqing"
+              },
+              "vendor": {
+                "id": 100359,
+                "name": "Qi An Xin Group"
+              },
+              "categories": {
+                "5": {
+                  "id": 5,
+                  "name": "ANTIMALWARE"
+                },
+                "7": {
+                  "id": 7,
+                  "name": "FIREWALL"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "QI-ANXIN Tianqing",
+              "methods": {
+                "constant": {
+                  "103": {
+                    "id": 103,
+                    "code": -11,
+                    "name": "TerminateProcesses"
+                  }
+                },
+                "manageability": {
+                  "1007": {
+                    "id": 1007,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "show_profile_details": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "enabled": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "profile_details": {
+                            "_supported": false,
+                            "_optional": true,
+                            "(public or private or domain)": {
+                              "_supported": false,
+                              "_optional": true,
+                              "enabled": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "block_inbound_connections": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "has_allow_all_outbound_rule": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "block_all_inbound_connections": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "block_outbound_connections": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "has_allow_all_inbound_rule": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "has_block_inbound_rule": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "has_block_outbound_rule": {
+                                "_supported": false,
+                                "_optional": true
+                              }
+                            }
+                          },
+                          "managed_by_3rd_party_products": {
+                            "_supported": false,
+                            "_optional": true,
+                            "displayName": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "pathToSignedProductExe": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "signature": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetFirewallState"
+                  },
+                  "101": {
+                    "id": 101,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "running": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetRunningState"
+                  }
+                }
+              }
+            }
+          }
         }
       },
       "name": "ANTIMALWARE"
@@ -107509,6 +107747,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 100004,
               "version": "158.0.8127.89"
+            },
+            {
+              "signature": 100004,
+              "version": "158.0.8127.108"
+            },
+            {
+              "signature": 100004,
+              "version": "159.0.8154.59"
             }
           ],
           "labels": [],
@@ -109348,6 +109594,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100292,
               "version": "161.0"
+            },
+            {
+              "signature": 100292,
+              "version": "162.0"
             }
           ],
           "labels": [],
@@ -110822,6 +111072,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100474,
               "version": "158.0.4370.33"
+            },
+            {
+              "signature": 100474,
+              "version": "158.0.4370.45"
             }
           ],
           "labels": [],
@@ -125360,6 +125614,154 @@ SUPPORT_CHARTS = {
               }
             }
           }
+        },
+        "100607": {
+          "id": 100607,
+          "tested_points": [
+            {
+              "signature": 100666,
+              "version": "10.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "QI-ANXIN Tianqing",
+          "signatures": {
+            "100666": {
+              "signature": 100666,
+              "product": {
+                "id": 100607,
+                "name": "QI-ANXIN Tianqing"
+              },
+              "vendor": {
+                "id": 100359,
+                "name": "Qi An Xin Group"
+              },
+              "categories": {
+                "5": {
+                  "id": 5,
+                  "name": "ANTIMALWARE"
+                },
+                "7": {
+                  "id": 7,
+                  "name": "FIREWALL"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "QI-ANXIN Tianqing",
+              "methods": {
+                "constant": {
+                  "103": {
+                    "id": 103,
+                    "code": -11,
+                    "name": "TerminateProcesses"
+                  }
+                },
+                "manageability": {
+                  "1007": {
+                    "id": 1007,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "show_profile_details": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "enabled": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "profile_details": {
+                            "_supported": false,
+                            "_optional": true,
+                            "(public or private or domain)": {
+                              "_supported": false,
+                              "_optional": true,
+                              "enabled": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "block_inbound_connections": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "has_allow_all_outbound_rule": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "block_all_inbound_connections": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "block_outbound_connections": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "has_allow_all_inbound_rule": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "has_block_inbound_rule": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "has_block_outbound_rule": {
+                                "_supported": false,
+                                "_optional": true
+                              }
+                            }
+                          },
+                          "managed_by_3rd_party_products": {
+                            "_supported": false,
+                            "_optional": true,
+                            "displayName": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "pathToSignedProductExe": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "signature": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetFirewallState"
+                  },
+                  "101": {
+                    "id": 101,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "running": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetRunningState"
+                  }
+                }
+              }
+            }
+          }
         }
       },
       "name": "FIREWALL"
@@ -128021,6 +128423,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100405,
               "version": "46.11.0.36194"
+            },
+            {
+              "signature": 100405,
+              "version": "46.12.0.36362"
             }
           ],
           "labels": [],
@@ -128292,6 +128698,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100513,
               "version": "26289.204.5281.6363"
+            },
+            {
+              "signature": 100513,
+              "version": "26304.1206.5384.1209"
             }
           ],
           "labels": [],
@@ -129944,6 +130354,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 100148,
               "version": "280.4.5053"
+            },
+            {
+              "signature": 100148,
+              "version": "281.4.5455"
+            },
+            {
+              "signature": 100148,
+              "version": "282.4.9012"
             }
           ],
           "labels": [],
@@ -131622,6 +132040,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100159,
               "version": "26.204.1019.0009"
+            },
+            {
+              "signature": 100159,
+              "version": "26.213.1101.0009"
             }
           ],
           "labels": [],
@@ -132642,6 +133064,6 @@ SUPPORT_CHARTS = {
       "name": "CLOUD_STORAGE"
     }
   },
-  "timestamp": "1795769801",
+  "timestamp": "1796898031",
   "support_chart_type": "CATEGORY"
 }

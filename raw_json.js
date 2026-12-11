@@ -2395,6 +2395,10 @@ SUPPORT_CHARTS = {
               "version": "46.11.0.36194"
             },
             {
+              "signature": 3268,
+              "version": "46.12.0.36362"
+            },
+            {
               "signature": 3817,
               "version": "41.1.0.17740"
             },
@@ -4945,6 +4949,108 @@ SUPPORT_CHARTS = {
             }
           }
         },
+        "5423": {
+          "id": 5423,
+          "tested_points": [
+            {
+              "signature": 5903,
+              "version": "0.6.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "HalalDL",
+          "signatures": {
+            "5903": {
+              "signature": 5903,
+              "product": {
+                "id": 5423,
+                "name": "HalalDL"
+              },
+              "vendor": {
+                "id": 3370,
+                "name": "Asdmir786"
+              },
+              "categories": {
+                "1": {
+                  "id": 1,
+                  "name": "PUBLIC_FILE_SHARING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "HalalDL",
+              "methods": {}
+            }
+          }
+        },
+        "5426": {
+          "id": 5426,
+          "tested_points": [
+            {
+              "signature": 5906,
+              "version": "0.6.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "HalalDL Lite",
+          "signatures": {
+            "5906": {
+              "signature": 5906,
+              "product": {
+                "id": 5426,
+                "name": "HalalDL Lite"
+              },
+              "vendor": {
+                "id": 3370,
+                "name": "Asdmir786"
+              },
+              "categories": {
+                "1": {
+                  "id": 1,
+                  "name": "PUBLIC_FILE_SHARING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "HalalDL Lite",
+              "methods": {}
+            }
+          }
+        },
+        "5451": {
+          "id": 5451,
+          "tested_points": [
+            {
+              "signature": 5931,
+              "version": "1.0.15+22"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "DBase Video & Music Downloader",
+          "signatures": {
+            "5931": {
+              "signature": 5931,
+              "product": {
+                "id": 5451,
+                "name": "DBase Video & Music Downloader"
+              },
+              "vendor": {
+                "id": 3389,
+                "name": "DBase"
+              },
+              "categories": {
+                "1": {
+                  "id": 1,
+                  "name": "PUBLIC_FILE_SHARING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "DBase Video & Music Downloader",
+              "methods": {}
+            }
+          }
+        },
         "55": {
           "id": 55,
           "tested_points": [
@@ -4981,6 +5087,40 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "Crux P2P",
+              "methods": {}
+            }
+          }
+        },
+        "5596": {
+          "id": 5596,
+          "tested_points": [
+            {
+              "signature": 6137,
+              "version": "26.12.4.1332"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Fast Media Sorter Folder Share Server",
+          "signatures": {
+            "6137": {
+              "signature": 6137,
+              "product": {
+                "id": 5596,
+                "name": "Fast Media Sorter Folder Share Server"
+              },
+              "vendor": {
+                "id": 3506,
+                "name": "SerZhyAle"
+              },
+              "categories": {
+                "1": {
+                  "id": 1,
+                  "name": "PUBLIC_FILE_SHARING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Fast Media Sorter Folder Share Server",
               "methods": {}
             }
           }
@@ -11052,7 +11192,43 @@ SUPPORT_CHARTS = {
           "tested_points": [
             {
               "signature": 1105,
-              "version": "6.3.3"
+              "version": "2025.2.6.4"
+            },
+            {
+              "signature": 5967,
+              "version": "2025.3.6.3"
+            },
+            {
+              "signature": 5968,
+              "version": "2025.3.6.3"
+            },
+            {
+              "signature": 5969,
+              "version": "2026.1.5.2"
+            },
+            {
+              "signature": 5970,
+              "version": "2026.1.5.2"
+            },
+            {
+              "signature": 5971,
+              "version": "2026.2.5.1"
+            },
+            {
+              "signature": 5972,
+              "version": "2026.2.5.1"
+            },
+            {
+              "signature": 5973,
+              "version": "2026.3.0.1"
+            },
+            {
+              "signature": 5974,
+              "version": "2026.3.0.1"
+            },
+            {
+              "signature": 5975,
+              "version": "2025.2.6.4"
             }
           ],
           "labels": [],
@@ -11076,8 +11252,758 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "JetBrains RubyMine",
-              "methods": {}
+              "sig_name": "JetBrains RubyMine 2025.2",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5967": {
+              "signature": 5967,
+              "product": {
+                "id": 1092,
+                "name": "JetBrains RubyMine"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains RubyMine 2025.3",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5968": {
+              "signature": 5968,
+              "product": {
+                "id": 1092,
+                "name": "JetBrains RubyMine"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains RubyMine 2025.3 (User)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5969": {
+              "signature": 5969,
+              "product": {
+                "id": 1092,
+                "name": "JetBrains RubyMine"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains RubyMine 2026.1",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5970": {
+              "signature": 5970,
+              "product": {
+                "id": 1092,
+                "name": "JetBrains RubyMine"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains RubyMine 2026.1 (User)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5971": {
+              "signature": 5971,
+              "product": {
+                "id": 1092,
+                "name": "JetBrains RubyMine"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains RubyMine 2026.2",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5972": {
+              "signature": 5972,
+              "product": {
+                "id": 1092,
+                "name": "JetBrains RubyMine"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains RubyMine 2026.2 (User)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5973": {
+              "signature": 5973,
+              "product": {
+                "id": 1092,
+                "name": "JetBrains RubyMine"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains RubyMine 2026.3",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5974": {
+              "signature": 5974,
+              "product": {
+                "id": 1092,
+                "name": "JetBrains RubyMine"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains RubyMine 2026.3 (User)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5975": {
+              "signature": 5975,
+              "product": {
+                "id": 1092,
+                "name": "JetBrains RubyMine"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains RubyMine 2025.2 (User)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             }
           }
         },
@@ -11086,31 +12012,43 @@ SUPPORT_CHARTS = {
           "tested_points": [
             {
               "signature": 1106,
-              "version": "7.1.3"
+              "version": "2025.2.6.4"
             },
             {
-              "signature": 1106,
-              "version": "2017.3.7.PS-173.4674.69"
+              "signature": 5953,
+              "version": "2025.2.6.4"
             },
             {
-              "signature": 1106,
-              "version": "2017.3.7"
+              "signature": 5954,
+              "version": "2025.3.6.3"
             },
             {
-              "signature": 1106,
-              "version": "2024.1.4"
+              "signature": 5955,
+              "version": "2025.3.6.3"
             },
             {
-              "signature": 1106,
-              "version": "2021.3.3"
+              "signature": 5956,
+              "version": "2026.1.5.2"
             },
             {
-              "signature": 1106,
-              "version": "2023.3.7"
+              "signature": 5957,
+              "version": "2026.1.5.2"
             },
             {
-              "signature": 1106,
-              "version": "261.25134.104"
+              "signature": 5958,
+              "version": "2026.2.5.1"
+            },
+            {
+              "signature": 5959,
+              "version": "2026.2.5.1"
+            },
+            {
+              "signature": 5960,
+              "version": "2026.3.0.1"
+            },
+            {
+              "signature": 5961,
+              "version": "2026.3"
             }
           ],
           "labels": [],
@@ -11134,7 +12072,7 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "JetBrains PhpStorm",
+              "sig_name": "JetBrains PhpStorm 2025.2",
               "methods": {
                 "manageability": {
                   "100": {
@@ -11347,6 +12285,699 @@ SUPPORT_CHARTS = {
                       "notes": ""
                     },
                     "name": "GetUninstallString"
+                  }
+                }
+              }
+            },
+            "5953": {
+              "signature": 5953,
+              "product": {
+                "id": 1093,
+                "name": "JetBrains PhpStorm"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains PhpStorm 2025.2 (User)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5954": {
+              "signature": 5954,
+              "product": {
+                "id": 1093,
+                "name": "JetBrains PhpStorm"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains PhpStorm 2025.3",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5955": {
+              "signature": 5955,
+              "product": {
+                "id": 1093,
+                "name": "JetBrains PhpStorm"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains PhpStorm 2025.3 (User)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5956": {
+              "signature": 5956,
+              "product": {
+                "id": 1093,
+                "name": "JetBrains PhpStorm"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains PhpStorm 2026.1",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5957": {
+              "signature": 5957,
+              "product": {
+                "id": 1093,
+                "name": "JetBrains PhpStorm"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains PhpStorm 2026.1 (User)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5958": {
+              "signature": 5958,
+              "product": {
+                "id": 1093,
+                "name": "JetBrains PhpStorm"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains PhpStorm 2026.2",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5959": {
+              "signature": 5959,
+              "product": {
+                "id": 1093,
+                "name": "JetBrains PhpStorm"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains PhpStorm 2026.2 (User)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5960": {
+              "signature": 5960,
+              "product": {
+                "id": 1093,
+                "name": "JetBrains PhpStorm"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains PhpStorm 2026.3",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5961": {
+              "signature": 5961,
+              "product": {
+                "id": 1093,
+                "name": "JetBrains PhpStorm"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains PhpStorm 2026.3 (User)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
                   }
                 }
               }
@@ -47961,6 +49592,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 204,
               "version": "1.3.10.2586"
+            },
+            {
+              "signature": 204,
+              "version": "1.3.11.2657"
             }
           ],
           "labels": [],
@@ -81919,6 +83554,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 3033,
               "version": "26.003.22110"
+            },
+            {
+              "signature": 3033,
+              "version": "26.003.22182"
             }
           ],
           "labels": [],
@@ -89807,7 +91446,12 @@ SUPPORT_CHARTS = {
                     "id": 100,
                     "meta_data": {
                       "param_support": {
-                        "input": [],
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
                         "output": {
                           "version": {
                             "_supported": true,
@@ -89818,11 +91462,11 @@ SUPPORT_CHARTS = {
                             "_optional": false,
                             "name": {
                               "_supported": false,
-                              "_optional": true
+                              "_optional": false
                             },
                             "bitness": {
                               "_supported": false,
-                              "_optional": true
+                              "_optional": false
                             }
                           },
                           "language": {
@@ -89836,6 +91480,14 @@ SUPPORT_CHARTS = {
                               "_supported": true,
                               "_optional": false
                             }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
                           }
                         }
                       },
@@ -91135,6 +92787,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 4022,
               "version": "24.0.1.9.1"
+            },
+            {
+              "signature": 6062,
+              "version": "25.0.5.0"
             }
           ],
           "labels": [],
@@ -93873,6 +95529,26 @@ SUPPORT_CHARTS = {
                   }
                 }
               }
+            },
+            "6062": {
+              "signature": 6062,
+              "product": {
+                "id": 3086,
+                "name": "Amazon Corretto"
+              },
+              "vendor": {
+                "id": 699,
+                "name": "Amazon.com"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "Amazon Corretto (x64)",
+              "methods": {}
             }
           }
         },
@@ -94152,6 +95828,14 @@ SUPPORT_CHARTS = {
               "version": "1.148.0"
             },
             {
+              "signature": 3202,
+              "version": "1.149.0"
+            },
+            {
+              "signature": 3202,
+              "version": "1.150.0"
+            },
+            {
               "signature": 3217,
               "version": "1.31.1"
             },
@@ -94384,6 +96068,14 @@ SUPPORT_CHARTS = {
               "version": "1.148.0"
             },
             {
+              "signature": 3217,
+              "version": "1.149.0"
+            },
+            {
+              "signature": 3217,
+              "version": "1.150.0"
+            },
+            {
               "signature": 3218,
               "version": "1.46.0-insider"
             },
@@ -94598,6 +96290,18 @@ SUPPORT_CHARTS = {
               "version": "1.147.0"
             },
             {
+              "signature": 3800,
+              "version": "1.148.0"
+            },
+            {
+              "signature": 3800,
+              "version": "1.149.0"
+            },
+            {
+              "signature": 3800,
+              "version": "1.150.0"
+            },
+            {
               "signature": 3801,
               "version": "1.88.1"
             },
@@ -94796,6 +96500,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 3801,
               "version": "1.148.0"
+            },
+            {
+              "signature": 3801,
+              "version": "1.149.0"
+            },
+            {
+              "signature": 3801,
+              "version": "1.150.0"
             }
           ],
           "labels": [],
@@ -95121,7 +96833,12 @@ SUPPORT_CHARTS = {
                     "id": 101,
                     "meta_data": {
                       "param_support": {
-                        "input": [],
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
                         "output": {
                           "running": {
                             "_supported": true,
@@ -101981,6 +103698,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 3260,
               "version": "2026.3.0.2090.0"
+            },
+            {
+              "signature": 3260,
+              "version": "2026.3.0.2103.0"
             }
           ],
           "labels": [],
@@ -102291,12 +104012,12 @@ SUPPORT_CHARTS = {
                       "param_support": {
                         "input": {
                           "scan_type": {
-                            "_supported": false,
+                            "_supported": true,
                             "_optional": true,
                             "_values": {
-                              "full": false,
-                              "default": false,
-                              "path": false
+                              "full": true,
+                              "default": true,
+                              "path": true
                             }
                           },
                           "api_url": {
@@ -102317,9 +104038,9 @@ SUPPORT_CHARTS = {
                             "_supported": true,
                             "_optional": false,
                             "_values": {
-                              "full": false,
-                              "default": false,
-                              "path": false,
+                              "full": true,
+                              "default": true,
+                              "path": true,
                               "unspecified": false
                             }
                           }
@@ -126558,11 +128279,43 @@ SUPPORT_CHARTS = {
           "tested_points": [
             {
               "signature": 1104,
-              "version": "8.0.4"
+              "version": "2025.2.6.4"
             },
             {
-              "signature": 1104,
-              "version": "2020.3.3"
+              "signature": 6001,
+              "version": "2025.2.6.4"
+            },
+            {
+              "signature": 6002,
+              "version": "2025.3.6.3"
+            },
+            {
+              "signature": 6003,
+              "version": "2025.3.6.3"
+            },
+            {
+              "signature": 6004,
+              "version": "2026.1.5.2"
+            },
+            {
+              "signature": 6005,
+              "version": "2026.1.5.2"
+            },
+            {
+              "signature": 6006,
+              "version": "2026.2.5.1"
+            },
+            {
+              "signature": 6007,
+              "version": "2026.2.5.1"
+            },
+            {
+              "signature": 6020,
+              "version": "2026.3.0.1"
+            },
+            {
+              "signature": 6021,
+              "version": "2026.3.0.1"
             }
           ],
           "labels": [],
@@ -126586,14 +128339,19 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "JetBrains WebStorm",
+              "sig_name": "JetBrains WebStorm 2025.2",
               "methods": {
                 "manageability": {
                   "100": {
                     "id": 100,
                     "meta_data": {
                       "param_support": {
-                        "input": [],
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
                         "output": {
                           "version": {
                             "_supported": true,
@@ -126604,11 +128362,11 @@ SUPPORT_CHARTS = {
                             "_optional": false,
                             "name": {
                               "_supported": false,
-                              "_optional": true
+                              "_optional": false
                             },
                             "bitness": {
                               "_supported": false,
-                              "_optional": true
+                              "_optional": false
                             }
                           },
                           "language": {
@@ -126622,6 +128380,14 @@ SUPPORT_CHARTS = {
                               "_supported": true,
                               "_optional": false
                             }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
                           }
                         }
                       },
@@ -126713,6 +128479,699 @@ SUPPORT_CHARTS = {
                       "notes": ""
                     },
                     "name": "GetUninstallString"
+                  }
+                }
+              }
+            },
+            "6001": {
+              "signature": 6001,
+              "product": {
+                "id": 3304,
+                "name": "JetBrains WebStorm"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains WebStorm 2025.2 (User)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "6002": {
+              "signature": 6002,
+              "product": {
+                "id": 3304,
+                "name": "JetBrains WebStorm"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains WebStorm 2025.3",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "6003": {
+              "signature": 6003,
+              "product": {
+                "id": 3304,
+                "name": "JetBrains WebStorm"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains WebStorm 2025.3 (User)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "6004": {
+              "signature": 6004,
+              "product": {
+                "id": 3304,
+                "name": "JetBrains WebStorm"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains WebStorm 2026.1",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "6005": {
+              "signature": 6005,
+              "product": {
+                "id": 3304,
+                "name": "JetBrains WebStorm"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains WebStorm 2026.1 (User)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "6006": {
+              "signature": 6006,
+              "product": {
+                "id": 3304,
+                "name": "JetBrains WebStorm"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains WebStorm 2026.2",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "6007": {
+              "signature": 6007,
+              "product": {
+                "id": 3304,
+                "name": "JetBrains WebStorm"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains WebStorm 2026.2 (User)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "6020": {
+              "signature": 6020,
+              "product": {
+                "id": 3304,
+                "name": "JetBrains WebStorm"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains WebStorm 2026.3 (User)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "6021": {
+              "signature": 6021,
+              "product": {
+                "id": 3304,
+                "name": "JetBrains WebStorm"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains WebStorm 2026.3",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
                   }
                 }
               }
@@ -126834,6 +129293,178 @@ SUPPORT_CHARTS = {
                       "notes": ""
                     },
                     "name": "TerminateProcesses"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "3308": {
+          "id": 3308,
+          "tested_points": [
+            {
+              "signature": 6018,
+              "version": "2026.3.1"
+            },
+            {
+              "signature": 6019,
+              "version": "2026.3.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "JetBrains PyCharm",
+          "signatures": {
+            "6018": {
+              "signature": 6018,
+              "product": {
+                "id": 3308,
+                "name": "JetBrains PyCharm"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains PyCharm 2026.3",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "6019": {
+              "signature": 6019,
+              "product": {
+                "id": 3308,
+                "name": "JetBrains PyCharm"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains PyCharm 2026.3 (User)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
                   }
                 }
               }
@@ -131552,6 +134183,12 @@ SUPPORT_CHARTS = {
                     },
                     "name": "Run"
                   }
+                },
+                "removal": {
+                  "40000": {
+                    "id": 40000,
+                    "name": "Uninstall"
+                  }
                 }
               }
             }
@@ -131836,26 +134473,743 @@ SUPPORT_CHARTS = {
           "id": 3366,
           "tested_points": [
             {
-              "signature": 800,
-              "version": "13.1.1"
+              "signature": 5992,
+              "version": "2025.2.6.5"
+            },
+            {
+              "signature": 5993,
+              "version": "2025.3.6.3"
+            },
+            {
+              "signature": 5994,
+              "version": "2025.3.6.3"
+            },
+            {
+              "signature": 5995,
+              "version": "2026.1.5.2"
+            },
+            {
+              "signature": 5996,
+              "version": "2026.1.5.2"
+            },
+            {
+              "signature": 5997,
+              "version": "2026.2.5.1"
+            },
+            {
+              "signature": 5998,
+              "version": "2026.2.5.1"
+            },
+            {
+              "signature": 5999,
+              "version": "2026.3.0.1"
+            },
+            {
+              "signature": 6000,
+              "version": "2026.3.0.1"
             },
             {
               "signature": 800,
-              "version": "2021.1.1.IU-211.7142.45"
-            },
-            {
-              "signature": 800,
-              "version": "2022.2.1.IU-222.3739.54"
-            },
-            {
-              "signature": 800,
-              "version": "2022.2.1"
+              "version": "2025.2.6.5"
             }
           ],
           "labels": [],
           "languages": [],
           "name": "IntelliJ IDEA",
           "signatures": {
+            "5992": {
+              "signature": 5992,
+              "product": {
+                "id": 3366,
+                "name": "IntelliJ IDEA"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "IntelliJ IDEA 2025.2 (User)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5993": {
+              "signature": 5993,
+              "product": {
+                "id": 3366,
+                "name": "IntelliJ IDEA"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "IntelliJ IDEA 2025.3",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5994": {
+              "signature": 5994,
+              "product": {
+                "id": 3366,
+                "name": "IntelliJ IDEA"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "IntelliJ IDEA 2025.3 (User)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5995": {
+              "signature": 5995,
+              "product": {
+                "id": 3366,
+                "name": "IntelliJ IDEA"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "IntelliJ IDEA 2026.1",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5996": {
+              "signature": 5996,
+              "product": {
+                "id": 3366,
+                "name": "IntelliJ IDEA"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "IntelliJ IDEA 2026.1 (User)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5997": {
+              "signature": 5997,
+              "product": {
+                "id": 3366,
+                "name": "IntelliJ IDEA"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "IntelliJ IDEA 2026.2",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5998": {
+              "signature": 5998,
+              "product": {
+                "id": 3366,
+                "name": "IntelliJ IDEA"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "IntelliJ IDEA 2026.2 (User)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5999": {
+              "signature": 5999,
+              "product": {
+                "id": 3366,
+                "name": "IntelliJ IDEA"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "IntelliJ IDEA 2026.3",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "6000": {
+              "signature": 6000,
+              "product": {
+                "id": 3366,
+                "name": "IntelliJ IDEA"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "IntelliJ IDEA 2026.3 (User)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
             "800": {
               "signature": 800,
               "product": {
@@ -131873,14 +135227,19 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "IntelliJ IDEA",
+              "sig_name": "IntelliJ IDEA 2025.2",
               "methods": {
                 "manageability": {
                   "100": {
                     "id": 100,
                     "meta_data": {
                       "param_support": {
-                        "input": [],
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
                         "output": {
                           "version": {
                             "_supported": true,
@@ -131891,11 +135250,11 @@ SUPPORT_CHARTS = {
                             "_optional": false,
                             "name": {
                               "_supported": false,
-                              "_optional": true
+                              "_optional": false
                             },
                             "bitness": {
                               "_supported": false,
-                              "_optional": true
+                              "_optional": false
                             }
                           },
                           "language": {
@@ -131909,6 +135268,14 @@ SUPPORT_CHARTS = {
                               "_supported": true,
                               "_optional": false
                             }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
                           }
                         }
                       },
@@ -145157,6 +148524,18 @@ SUPPORT_CHARTS = {
             {
               "signature": 3871,
               "version": "3.12.7"
+            },
+            {
+              "signature": 6027,
+              "version": "3.12.10"
+            },
+            {
+              "signature": 6028,
+              "version": "3.12.10"
+            },
+            {
+              "signature": 6029,
+              "version": "3.12.10"
             }
           ],
           "labels": [],
@@ -145840,6 +149219,405 @@ SUPPORT_CHARTS = {
                       "notes": ""
                     },
                     "name": "GetUninstallHive"
+                  }
+                }
+              }
+            },
+            "6027": {
+              "signature": 6027,
+              "product": {
+                "id": 3515,
+                "name": "Python 3.12"
+              },
+              "vendor": {
+                "id": 555,
+                "name": "Python Software Foundation"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "Python 3.12 (User) (x86)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  },
+                  "101": {
+                    "id": 101,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "running": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetRunningState"
+                  },
+                  "102": {
+                    "id": 102,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": []
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "Run"
+                  },
+                  "103": {
+                    "id": 103,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": []
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "TerminateProcesses"
+                  }
+                }
+              }
+            },
+            "6028": {
+              "signature": 6028,
+              "product": {
+                "id": 3515,
+                "name": "Python 3.12"
+              },
+              "vendor": {
+                "id": 555,
+                "name": "Python Software Foundation"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "Python 3.12 (User) (x64)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  },
+                  "101": {
+                    "id": 101,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "running": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetRunningState"
+                  },
+                  "102": {
+                    "id": 102,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": []
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "Run"
+                  },
+                  "103": {
+                    "id": 103,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": []
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "TerminateProcesses"
+                  }
+                }
+              }
+            },
+            "6029": {
+              "signature": 6029,
+              "product": {
+                "id": 3515,
+                "name": "Python 3.12"
+              },
+              "vendor": {
+                "id": 555,
+                "name": "Python Software Foundation"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "Python 3.12 (User) (Arm64)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  },
+                  "101": {
+                    "id": 101,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "running": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetRunningState"
+                  },
+                  "102": {
+                    "id": 102,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": []
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "Run"
+                  },
+                  "103": {
+                    "id": 103,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": []
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "TerminateProcesses"
                   }
                 }
               }
@@ -149894,6 +153672,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 3907,
               "version": "3.13.0"
+            },
+            {
+              "signature": 6196,
+              "version": "3.13.17"
             }
           ],
           "labels": [],
@@ -150486,6 +154268,26 @@ SUPPORT_CHARTS = {
                   }
                 }
               }
+            },
+            "6196": {
+              "signature": 6196,
+              "product": {
+                "id": 3527,
+                "name": "Python 3.13"
+              },
+              "vendor": {
+                "id": 555,
+                "name": "Python Software Foundation"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "Python 3.13 64-bit (User)",
+              "methods": {}
             }
           }
         },
@@ -176016,6 +179818,18 @@ SUPPORT_CHARTS = {
             {
               "signature": 4157,
               "version": "3.14.0"
+            },
+            {
+              "signature": 6197,
+              "version": "3.14.10"
+            },
+            {
+              "signature": 6198,
+              "version": "3.14.10"
+            },
+            {
+              "signature": 6200,
+              "version": "3.14.10"
             }
           ],
           "labels": [],
@@ -176684,6 +180498,390 @@ SUPPORT_CHARTS = {
                             },
                             "Publisher": {
                               "_supported": true,
+                              "_optional": true
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetUninstallHive"
+                  }
+                }
+              }
+            },
+            "6197": {
+              "signature": 6197,
+              "product": {
+                "id": 3719,
+                "name": "Python 3.14"
+              },
+              "vendor": {
+                "id": 555,
+                "name": "Python Software Foundation"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "Python 3.14 Arm64 (User)",
+              "methods": {
+                "manageability": {
+                  "101": {
+                    "id": 101,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "running": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetRunningState"
+                  },
+                  "103": {
+                    "id": 103,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": []
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "TerminateProcesses"
+                  },
+                  "106": {
+                    "id": 106,
+                    "meta_data": {
+                      "param_support": {
+                        "input": [],
+                        "output": {
+                          "uninstall": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetUninstallString"
+                  },
+                  "110": {
+                    "id": 110,
+                    "meta_data": {
+                      "param_support": {
+                        "input": [],
+                        "output": {
+                          "uninstall_hive": {
+                            "_supported": true,
+                            "_optional": false,
+                            "KeyName": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "DisplayName": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "DisplayVersion": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "InstallLocation": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "UninstallString": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "InstallDate": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "ModifyPath": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "Publisher": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetUninstallHive"
+                  }
+                }
+              }
+            },
+            "6198": {
+              "signature": 6198,
+              "product": {
+                "id": 3719,
+                "name": "Python 3.14"
+              },
+              "vendor": {
+                "id": 555,
+                "name": "Python Software Foundation"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "Python 3.14 32-bit (User)",
+              "methods": {
+                "manageability": {
+                  "101": {
+                    "id": 101,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "running": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetRunningState"
+                  },
+                  "103": {
+                    "id": 103,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": []
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "TerminateProcesses"
+                  },
+                  "106": {
+                    "id": 106,
+                    "meta_data": {
+                      "param_support": {
+                        "input": [],
+                        "output": {
+                          "uninstall": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetUninstallString"
+                  },
+                  "110": {
+                    "id": 110,
+                    "meta_data": {
+                      "param_support": {
+                        "input": [],
+                        "output": {
+                          "uninstall_hive": {
+                            "_supported": true,
+                            "_optional": false,
+                            "KeyName": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "DisplayName": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "DisplayVersion": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "InstallLocation": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "UninstallString": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "InstallDate": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "ModifyPath": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "Publisher": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetUninstallHive"
+                  }
+                }
+              }
+            },
+            "6200": {
+              "signature": 6200,
+              "product": {
+                "id": 3719,
+                "name": "Python 3.14"
+              },
+              "vendor": {
+                "id": 555,
+                "name": "Python Software Foundation"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "Python 3.14 64-bit (User)",
+              "methods": {
+                "manageability": {
+                  "101": {
+                    "id": 101,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "running": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetRunningState"
+                  },
+                  "103": {
+                    "id": 103,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": []
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "TerminateProcesses"
+                  },
+                  "106": {
+                    "id": 106,
+                    "meta_data": {
+                      "param_support": {
+                        "input": [],
+                        "output": {
+                          "uninstall": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetUninstallString"
+                  },
+                  "110": {
+                    "id": 110,
+                    "meta_data": {
+                      "param_support": {
+                        "input": [],
+                        "output": {
+                          "uninstall_hive": {
+                            "_supported": true,
+                            "_optional": false,
+                            "KeyName": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "DisplayName": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "DisplayVersion": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "InstallLocation": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "UninstallString": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "InstallDate": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "ModifyPath": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "Publisher": {
+                              "_supported": false,
                               "_optional": true
                             }
                           }
@@ -180008,7 +184206,15 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "pnpm",
-              "methods": {}
+              "methods": {
+                "constant": {
+                  "102": {
+                    "id": 102,
+                    "code": -11,
+                    "name": "Run"
+                  }
+                }
+              }
             }
           }
         },
@@ -193173,7 +197379,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "Picasa",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             }
           }
         },
@@ -204846,6 +209109,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 5326,
               "version": "0.15.0+f3332e2fc0538aef7a2a4d6d8371eafe27017450"
+            },
+            {
+              "signature": 6194,
+              "version": "0.16.0+966fd82f6edd6b2377067868272ca995ba9b38ca"
             }
           ],
           "labels": [],
@@ -204870,6 +209137,26 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "OpenNetMeter",
+              "methods": {}
+            },
+            "6194": {
+              "signature": 6194,
+              "product": {
+                "id": 4853,
+                "name": "OpenNetMeter"
+              },
+              "vendor": {
+                "id": 2898,
+                "name": "Ashfaaq18"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "OpenNetMeter (x64)",
               "methods": {}
             }
           }
@@ -205016,6 +209303,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 5334,
               "version": "6.1.0"
+            },
+            {
+              "signature": 6187,
+              "version": "5.2.0"
             }
           ],
           "labels": [],
@@ -205040,6 +209331,26 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "Baulk",
+              "methods": {}
+            },
+            "6187": {
+              "signature": 6187,
+              "product": {
+                "id": 4861,
+                "name": "Baulk"
+              },
+              "vendor": {
+                "id": 2906,
+                "name": "Baulk contributors"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "Baulk Machine-Wide",
               "methods": {}
             }
           }
@@ -205370,7 +209681,7 @@ SUPPORT_CHARTS = {
               },
               "vendor": {
                 "id": 2933,
-                "name": "Teclib'"
+                "name": "Teclib"
               },
               "categories": {
                 "10": {
@@ -205380,7 +209691,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "GLPI Agent",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             }
           }
         },
@@ -206216,7 +210584,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "SysManage Agent",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             }
           }
         },
@@ -207754,6 +212179,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 5546,
               "version": "27.03.70"
+            },
+            {
+              "signature": 6141,
+              "version": "26.04.3"
             }
           ],
           "labels": [],
@@ -207777,6 +212206,26 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "winget",
+              "sig_name": "Elisa",
+              "methods": {}
+            },
+            "6141": {
+              "signature": 6141,
+              "product": {
+                "id": 5065,
+                "name": "Elisa"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
               "sig_name": "Elisa",
               "methods": {}
             }
@@ -208897,6 +213346,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 5583,
               "version": "3.9.3.0"
+            },
+            {
+              "signature": 6126,
+              "version": "3.9.2-E"
             }
           ],
           "labels": [],
@@ -208922,6 +213375,26 @@ SUPPORT_CHARTS = {
               "data_source": "winget",
               "sig_name": "Kiwix JS",
               "methods": {}
+            },
+            "6126": {
+              "signature": 6126,
+              "product": {
+                "id": 5102,
+                "name": "Kiwix JS"
+              },
+              "vendor": {
+                "id": 3107,
+                "name": "Kiwix"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "Kiwix JS Electron",
+              "methods": {}
             }
           }
         },
@@ -208931,6 +213404,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 5584,
               "version": "3.9.5.0"
+            },
+            {
+              "signature": 6127,
+              "version": "3.8.2-E"
             }
           ],
           "labels": [],
@@ -208954,6 +213431,26 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "winget",
+              "sig_name": "Wikivoyage by Kiwix",
+              "methods": {}
+            },
+            "6127": {
+              "signature": 6127,
+              "product": {
+                "id": 5103,
+                "name": "Wikivoyage by Kiwix"
+              },
+              "vendor": {
+                "id": 3107,
+                "name": "Kiwix"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
               "sig_name": "Wikivoyage by Kiwix",
               "methods": {}
             }
@@ -209281,7 +213778,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "WinTin++",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             }
           }
         },
@@ -209291,6 +213845,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 5597,
               "version": "6.0.0.0"
+            },
+            {
+              "signature": 6120,
+              "version": "6.1.0.0"
             }
           ],
           "labels": [],
@@ -209314,6 +213872,26 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "winget",
+              "sig_name": "Website 2 APK Builder Pro",
+              "methods": {}
+            },
+            "6120": {
+              "signature": 6120,
+              "product": {
+                "id": 5116,
+                "name": "Website 2 APK Builder Pro"
+              },
+              "vendor": {
+                "id": 3118,
+                "name": "Goyal Softech Pvt. Ltd."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
               "sig_name": "Website 2 APK Builder Pro",
               "methods": {}
             }
@@ -210272,6 +214850,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 5633,
               "version": "1.0"
+            },
+            {
+              "signature": 6103,
+              "version": "0.26"
             }
           ],
           "labels": [],
@@ -210296,6 +214878,26 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "gettext + iconv",
+              "methods": {}
+            },
+            "6103": {
+              "signature": 6103,
+              "product": {
+                "id": 5152,
+                "name": "gettext + iconv"
+              },
+              "vendor": {
+                "id": 3151,
+                "name": "Michele Locati"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "gettext + iconv Machine-Wide",
               "methods": {}
             }
           }
@@ -210500,7 +215102,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "RYCOM",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             }
           }
         },
@@ -210937,7 +215596,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "Subloader",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             }
           }
         },
@@ -211278,6 +215994,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 5667,
               "version": "3.0.0+f67d16907405490b5c0acd8792d0bae7cdd3a8bb"
+            },
+            {
+              "signature": 6093,
+              "version": "2.3"
             }
           ],
           "labels": [],
@@ -211301,6 +216021,26 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "winget",
+              "sig_name": "IntuneDebugTools",
+              "methods": {}
+            },
+            "6093": {
+              "signature": 6093,
+              "product": {
+                "id": 5186,
+                "name": "IntuneDebugTools"
+              },
+              "vendor": {
+                "id": 3182,
+                "name": "MSEndpointMgr"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
               "sig_name": "IntuneDebugTools",
               "methods": {}
             }
@@ -211662,7 +216402,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "WorkFlowy",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             }
           }
         },
@@ -213678,6 +218475,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 5757,
               "version": "4.1.5"
+            },
+            {
+              "signature": 6066,
+              "version": "4.2.2"
             }
           ],
           "labels": [],
@@ -213701,6 +218502,26 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "winget",
+              "sig_name": "Tellico",
+              "methods": {}
+            },
+            "6066": {
+              "signature": 6066,
+              "product": {
+                "id": 5278,
+                "name": "Tellico"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
               "sig_name": "Tellico",
               "methods": {}
             }
@@ -213838,7 +218659,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "NetAssistant",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             }
           }
         },
@@ -214168,7 +219046,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "TerrSet liberaGIS",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             }
           }
         },
@@ -215020,7 +219955,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "ZPL2PDF",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             }
           }
         },
@@ -215122,7 +220114,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "DroidCam Client (New)",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             }
           }
         },
@@ -217146,6 +222195,142 @@ SUPPORT_CHARTS = {
             }
           }
         },
+        "5413": {
+          "id": 5413,
+          "tested_points": [
+            {
+              "signature": 5893,
+              "version": "2.10.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "QontrolPanel",
+          "signatures": {
+            "5893": {
+              "signature": 5893,
+              "product": {
+                "id": 5413,
+                "name": "QontrolPanel"
+              },
+              "vendor": {
+                "id": 2005,
+                "name": "ChrisLauinger77"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "QontrolPanel",
+              "methods": {}
+            }
+          }
+        },
+        "5415": {
+          "id": 5415,
+          "tested_points": [
+            {
+              "signature": 5895,
+              "version": "0.45.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Dora",
+          "signatures": {
+            "5895": {
+              "signature": 5895,
+              "product": {
+                "id": 5415,
+                "name": "Dora"
+              },
+              "vendor": {
+                "id": 2282,
+                "name": "Remco Stoeten"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Dora",
+              "methods": {}
+            }
+          }
+        },
+        "5417": {
+          "id": 5417,
+          "tested_points": [
+            {
+              "signature": 5897,
+              "version": "2.7.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Cantara",
+          "signatures": {
+            "5897": {
+              "signature": 5897,
+              "product": {
+                "id": 5417,
+                "name": "Cantara"
+              },
+              "vendor": {
+                "id": 3365,
+                "name": "Jan Martin Reckel"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Cantara",
+              "methods": {}
+            }
+          }
+        },
+        "5419": {
+          "id": 5419,
+          "tested_points": [
+            {
+              "signature": 5899,
+              "version": "1.0.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "STL Renderer",
+          "signatures": {
+            "5899": {
+              "signature": 5899,
+              "product": {
+                "id": 5419,
+                "name": "STL Renderer"
+              },
+              "vendor": {
+                "id": 3366,
+                "name": "SynrgStudio"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "STL Renderer",
+              "methods": {}
+            }
+          }
+        },
         "542": {
           "id": 542,
           "tested_points": [
@@ -217197,6 +222382,176 @@ SUPPORT_CHARTS = {
             }
           }
         },
+        "5420": {
+          "id": 5420,
+          "tested_points": [
+            {
+              "signature": 5900,
+              "version": "2026.4.13"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "YTDown",
+          "signatures": {
+            "5900": {
+              "signature": 5900,
+              "product": {
+                "id": 5420,
+                "name": "YTDown"
+              },
+              "vendor": {
+                "id": 3367,
+                "name": "JustinNguyen"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "YTDown",
+              "methods": {}
+            }
+          }
+        },
+        "5421": {
+          "id": 5421,
+          "tested_points": [
+            {
+              "signature": 5901,
+              "version": "6.2.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Albayan",
+          "signatures": {
+            "5901": {
+              "signature": 5901,
+              "product": {
+                "id": 5421,
+                "name": "Albayan"
+              },
+              "vendor": {
+                "id": 3368,
+                "name": "tecwindow"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Albayan",
+              "methods": {}
+            }
+          }
+        },
+        "5422": {
+          "id": 5422,
+          "tested_points": [
+            {
+              "signature": 5902,
+              "version": "0.9.5.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Radioss",
+          "signatures": {
+            "5902": {
+              "signature": 5902,
+              "product": {
+                "id": 5422,
+                "name": "Radioss"
+              },
+              "vendor": {
+                "id": 3369,
+                "name": "DasCanard"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Radioss",
+              "methods": {}
+            }
+          }
+        },
+        "5424": {
+          "id": 5424,
+          "tested_points": [
+            {
+              "signature": 5904,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "BridgeLink",
+          "signatures": {
+            "5904": {
+              "signature": 5904,
+              "product": {
+                "id": 5424,
+                "name": "BridgeLink"
+              },
+              "vendor": {
+                "id": 3371,
+                "name": "WSDOT"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "BridgeLink",
+              "methods": {}
+            }
+          }
+        },
+        "5427": {
+          "id": 5427,
+          "tested_points": [
+            {
+              "signature": 5907,
+              "version": "0.2.40"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Santui",
+          "signatures": {
+            "5907": {
+              "signature": 5907,
+              "product": {
+                "id": 5427,
+                "name": "Santui"
+              },
+              "vendor": {
+                "id": 3373,
+                "name": "Sony Arianto"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Santui",
+              "methods": {}
+            }
+          }
+        },
         "543": {
           "id": 543,
           "tested_points": [
@@ -217238,6 +222593,278 @@ SUPPORT_CHARTS = {
             }
           }
         },
+        "5431": {
+          "id": 5431,
+          "tested_points": [
+            {
+              "signature": 5911,
+              "version": "0.22.47"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "KatanA Desktop",
+          "signatures": {
+            "5911": {
+              "signature": 5911,
+              "product": {
+                "id": 5431,
+                "name": "KatanA Desktop"
+              },
+              "vendor": {
+                "id": 3374,
+                "name": "HiroyukiFuruno"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "KatanA Desktop",
+              "methods": {}
+            }
+          }
+        },
+        "5432": {
+          "id": 5432,
+          "tested_points": [
+            {
+              "signature": 5912,
+              "version": "1.2.2"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Yames",
+          "signatures": {
+            "5912": {
+              "signature": 5912,
+              "product": {
+                "id": 5432,
+                "name": "Yames"
+              },
+              "vendor": {
+                "id": 3375,
+                "name": "turutupa"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Yames",
+              "methods": {}
+            }
+          }
+        },
+        "5433": {
+          "id": 5433,
+          "tested_points": [
+            {
+              "signature": 5913,
+              "version": "21.0.13.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "IBM Semeru Runtime Open Edition (JRE)",
+          "signatures": {
+            "5913": {
+              "signature": 5913,
+              "product": {
+                "id": 5433,
+                "name": "IBM Semeru Runtime Open Edition (JRE)"
+              },
+              "vendor": {
+                "id": 1837,
+                "name": "Semeru"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "IBM Semeru Runtime Open Edition (JRE)",
+              "methods": {}
+            }
+          }
+        },
+        "5434": {
+          "id": 5434,
+          "tested_points": [
+            {
+              "signature": 5914,
+              "version": "21.0.13.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "IBM Semeru Runtime Open Edition (JDK)",
+          "signatures": {
+            "5914": {
+              "signature": 5914,
+              "product": {
+                "id": 5434,
+                "name": "IBM Semeru Runtime Open Edition (JDK)"
+              },
+              "vendor": {
+                "id": 1837,
+                "name": "Semeru"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "IBM Semeru Runtime Open Edition (JDK)",
+              "methods": {}
+            }
+          }
+        },
+        "5435": {
+          "id": 5435,
+          "tested_points": [
+            {
+              "signature": 5915,
+              "version": "0.16.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "grp",
+          "signatures": {
+            "5915": {
+              "signature": 5915,
+              "product": {
+                "id": 5435,
+                "name": "grp"
+              },
+              "vendor": {
+                "id": 3376,
+                "name": "feraxhp"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "grp",
+              "methods": {}
+            }
+          }
+        },
+        "5436": {
+          "id": 5436,
+          "tested_points": [
+            {
+              "signature": 5916,
+              "version": "0.4.3"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Lumina Terminal",
+          "signatures": {
+            "5916": {
+              "signature": 5916,
+              "product": {
+                "id": 5436,
+                "name": "Lumina Terminal"
+              },
+              "vendor": {
+                "id": 3377,
+                "name": "iewnfod"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Lumina Terminal",
+              "methods": {}
+            }
+          }
+        },
+        "5437": {
+          "id": 5437,
+          "tested_points": [
+            {
+              "signature": 5917,
+              "version": "1.11.77"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "crocson",
+          "signatures": {
+            "5917": {
+              "signature": 5917,
+              "product": {
+                "id": 5437,
+                "name": "crocson"
+              },
+              "vendor": {
+                "id": 3378,
+                "name": "abakum"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "crocson",
+              "methods": {}
+            }
+          }
+        },
+        "5439": {
+          "id": 5439,
+          "tested_points": [
+            {
+              "signature": 5919,
+              "version": "1.3.9"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Cubby Clipboard",
+          "signatures": {
+            "5919": {
+              "signature": 5919,
+              "product": {
+                "id": 5439,
+                "name": "Cubby Clipboard"
+              },
+              "vendor": {
+                "id": 3380,
+                "name": "Brandon South"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Cubby Clipboard",
+              "methods": {}
+            }
+          }
+        },
         "544": {
           "id": 544,
           "tested_points": [
@@ -217268,6 +222895,278 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "Anvi Ultimate Defrag",
+              "methods": {}
+            }
+          }
+        },
+        "5440": {
+          "id": 5440,
+          "tested_points": [
+            {
+              "signature": 5920,
+              "version": "1.3.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Ellosoft AWS Credentials Manager CLI",
+          "signatures": {
+            "5920": {
+              "signature": 5920,
+              "product": {
+                "id": 5440,
+                "name": "Ellosoft AWS Credentials Manager CLI"
+              },
+              "vendor": {
+                "id": 3381,
+                "name": "Ellosoft Limited"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Ellosoft AWS Credentials Manager CLI",
+              "methods": {}
+            }
+          }
+        },
+        "5441": {
+          "id": 5441,
+          "tested_points": [
+            {
+              "signature": 5921,
+              "version": "1.1.3+3b59ec4a5b44d4e841139d612492edf090fa0472"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "DeskRipple",
+          "signatures": {
+            "5921": {
+              "signature": 5921,
+              "product": {
+                "id": 5441,
+                "name": "DeskRipple"
+              },
+              "vendor": {
+                "id": 3382,
+                "name": "DeskRipple"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "DeskRipple",
+              "methods": {}
+            }
+          }
+        },
+        "5442": {
+          "id": 5442,
+          "tested_points": [
+            {
+              "signature": 5922,
+              "version": "0.14.4.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "dfetch",
+          "signatures": {
+            "5922": {
+              "signature": 5922,
+              "product": {
+                "id": 5442,
+                "name": "dfetch"
+              },
+              "vendor": {
+                "id": 3383,
+                "name": "DFetch-org"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "dfetch",
+              "methods": {}
+            }
+          }
+        },
+        "5443": {
+          "id": 5443,
+          "tested_points": [
+            {
+              "signature": 5923,
+              "version": "1.0.6+baa3e8b5aeda5e4a38daffe807ebd3b88a8996bc"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Forecast Center",
+          "signatures": {
+            "5923": {
+              "signature": 5923,
+              "product": {
+                "id": 5443,
+                "name": "Forecast Center"
+              },
+              "vendor": {
+                "id": 3384,
+                "name": "Wrenchware"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Forecast Center",
+              "methods": {}
+            }
+          }
+        },
+        "5444": {
+          "id": 5444,
+          "tested_points": [
+            {
+              "signature": 5924,
+              "version": "1.3.1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "02Engine",
+          "signatures": {
+            "5924": {
+              "signature": 5924,
+              "product": {
+                "id": 5444,
+                "name": "02Engine"
+              },
+              "vendor": {
+                "id": 3385,
+                "name": "ZPTStudio"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "02Engine",
+              "methods": {}
+            }
+          }
+        },
+        "5446": {
+          "id": 5446,
+          "tested_points": [
+            {
+              "signature": 5926,
+              "version": "25.03.70"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Karp",
+          "signatures": {
+            "5926": {
+              "signature": 5926,
+              "product": {
+                "id": 5446,
+                "name": "Karp"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Karp",
+              "methods": {}
+            }
+          }
+        },
+        "5448": {
+          "id": 5448,
+          "tested_points": [
+            {
+              "signature": 5928,
+              "version": "1.13.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Sundry",
+          "signatures": {
+            "5928": {
+              "signature": 5928,
+              "product": {
+                "id": 5448,
+                "name": "Sundry"
+              },
+              "vendor": {
+                "id": 3386,
+                "name": "DuckStudio"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Sundry",
+              "methods": {}
+            }
+          }
+        },
+        "5449": {
+          "id": 5449,
+          "tested_points": [
+            {
+              "signature": 5929,
+              "version": "0.2.5"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "jellytoast",
+          "signatures": {
+            "5929": {
+              "signature": 5929,
+              "product": {
+                "id": 5449,
+                "name": "jellytoast"
+              },
+              "vendor": {
+                "id": 3387,
+                "name": "wolfgangwarehaus"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "jellytoast",
               "methods": {}
             }
           }
@@ -217306,6 +223205,5054 @@ SUPPORT_CHARTS = {
             }
           }
         },
+        "5450": {
+          "id": 5450,
+          "tested_points": [
+            {
+              "signature": 5930,
+              "version": "2.7.3"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Lockbox Local",
+          "signatures": {
+            "5930": {
+              "signature": 5930,
+              "product": {
+                "id": 5450,
+                "name": "Lockbox Local"
+              },
+              "vendor": {
+                "id": 3388,
+                "name": "Bleriot Noguia"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Lockbox Local",
+              "methods": {}
+            }
+          }
+        },
+        "5452": {
+          "id": 5452,
+          "tested_points": [
+            {
+              "signature": 5932,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Universal Search Suggestions",
+          "signatures": {
+            "5932": {
+              "signature": 5932,
+              "product": {
+                "id": 5452,
+                "name": "Universal Search Suggestions"
+              },
+              "vendor": {
+                "id": 3390,
+                "name": "Fefe_du_973"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Universal Search Suggestions",
+              "methods": {}
+            }
+          }
+        },
+        "5453": {
+          "id": 5453,
+          "tested_points": [
+            {
+              "signature": 5933,
+              "version": "0.20.0+5692ba079784330ae042ebdfcd0a7c4f5b3baef2"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "VRCLI",
+          "signatures": {
+            "5933": {
+              "signature": 5933,
+              "product": {
+                "id": 5453,
+                "name": "VRCLI"
+              },
+              "vendor": {
+                "id": 3391,
+                "name": "KIBA_"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "VRCLI",
+              "methods": {}
+            }
+          }
+        },
+        "5455": {
+          "id": 5455,
+          "tested_points": [],
+          "labels": [],
+          "languages": [],
+          "name": "PXLobster",
+          "signatures": {
+            "5936": {
+              "signature": 5936,
+              "product": {
+                "id": 5455,
+                "name": "PXLobster"
+              },
+              "vendor": {
+                "id": 3393,
+                "name": "molqzone"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "PXLobster",
+              "methods": {}
+            }
+          }
+        },
+        "5457": {
+          "id": 5457,
+          "tested_points": [
+            {
+              "signature": 5938,
+              "version": "0.6.6"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "OrcaSVN",
+          "signatures": {
+            "5938": {
+              "signature": 5938,
+              "product": {
+                "id": 5457,
+                "name": "OrcaSVN"
+              },
+              "vendor": {
+                "id": 3394,
+                "name": "OrcaSVN"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "OrcaSVN",
+              "methods": {}
+            }
+          }
+        },
+        "5458": {
+          "id": 5458,
+          "tested_points": [
+            {
+              "signature": 5939,
+              "version": "2026.3.0.2"
+            },
+            {
+              "signature": 5941,
+              "version": "2026.2.5.1"
+            },
+            {
+              "signature": 5942,
+              "version": "2026.1.5.3"
+            },
+            {
+              "signature": 5943,
+              "version": "2025.3.6.4"
+            },
+            {
+              "signature": 5944,
+              "version": "2025.2.6.4"
+            },
+            {
+              "signature": 5981,
+              "version": "2026.3.0.3"
+            },
+            {
+              "signature": 5982,
+              "version": "2026.2.5.1"
+            },
+            {
+              "signature": 5984,
+              "version": "2026.1.5.3"
+            },
+            {
+              "signature": 5985,
+              "version": "2025.2.6.4"
+            },
+            {
+              "signature": 5986,
+              "version": "2025.3.6.4"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "CLion",
+          "signatures": {
+            "5939": {
+              "signature": 5939,
+              "product": {
+                "id": 5458,
+                "name": "CLion"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "CLion 2026.3",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": false,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": "First script for (5939, 100) — Add-Support ticket MDESDK-15522 (new JetBrains CLion signature, zero methods entries). Returns the marketing version from product-info.json (matches the product's own UI/About dialog), not the exe's internal build-number ProductVersion — same pattern already fixed for PhpStorm (sig 1106, MDESDK-15529) on this JetBrains 2026.3 release line."
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5941": {
+              "signature": 5941,
+              "product": {
+                "id": 5458,
+                "name": "CLion"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "CLion 2026.2",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": false,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": "First script for (5941, 100) - Add-Support ticket MDESDK-15665. Same logic as CLion 2026.3 (5939, FVPD-27576): product-info.json version, then HKLM-only DisplayName version suffix."
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5942": {
+              "signature": 5942,
+              "product": {
+                "id": 5458,
+                "name": "CLion"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "CLion 2026.1",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": false,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": "First script for (5942, 100) - Add-Support ticket MDESDK-15666. Same logic as CLion 2026.3 (5939, FVPD-27576): product-info.json version, then HKLM-only DisplayName version suffix."
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5943": {
+              "signature": 5943,
+              "product": {
+                "id": 5458,
+                "name": "CLion"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "CLion 2025.3",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": false,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": "First script for (5943, 100) - Add-Support ticket MDESDK-15667. Same logic as CLion 2026.3 (5939, FVPD-27576): product-info.json version, then HKLM-only DisplayName version suffix."
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5944": {
+              "signature": 5944,
+              "product": {
+                "id": 5458,
+                "name": "CLion"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "CLion 2025.2",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": false,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": "First script for (5944, 100) - Add-Support ticket MDESDK-15668. Same logic as CLion 2026.3 (5939, FVPD-27576): product-info.json version, then HKLM-only DisplayName version suffix."
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5981": {
+              "signature": 5981,
+              "product": {
+                "id": 5458,
+                "name": "CLion"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "CLion 2026.3 (user)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": false,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": "First script for (5981, 100) - CLion 2026.3 per-user install. Same logic as CLion 2026.3 all-users (5939): product-info.json version, then HKCU-only DisplayName version suffix."
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5982": {
+              "signature": 5982,
+              "product": {
+                "id": 5458,
+                "name": "CLion"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "CLion 2026.2 (user)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": false,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": "First script for (5982, 100) - CLion 2026.2 per-user install. Same logic as CLion 2026 all-users (5942 / 5939): product-info.json version, then HKCU-only DisplayName version suffix."
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5984": {
+              "signature": 5984,
+              "product": {
+                "id": 5458,
+                "name": "CLion"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "CLion 2026.1 (user)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": false,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": "First script for (5984, 100) - CLion 2026.1 per-user install. Same logic as CLion 2026 all-users (5942 / 5939): product-info.json version, then HKCU-only DisplayName version suffix."
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5985": {
+              "signature": 5985,
+              "product": {
+                "id": 5458,
+                "name": "CLion"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "CLion 2025.2 (user)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": false,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": "First script for (5985, 100) - CLion 2025.2 per-user install. Same logic as the all-users CLion 100 scripts (5942 / 5939): product-info.json version, then HKCU-only DisplayName version suffix."
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "5986": {
+              "signature": 5986,
+              "product": {
+                "id": 5458,
+                "name": "CLion"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "CLion 2025.3 (user)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": false,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": "First script for (5986, 100) - CLion 2025.3 per-user install. Same logic as CLion 2025.3 all-users (5943 / 5939): product-info.json version, then HKCU-only DisplayName version suffix."
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "5459": {
+          "id": 5459,
+          "tested_points": [
+            {
+              "signature": 5940,
+              "version": "1.3.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Nova",
+          "signatures": {
+            "5940": {
+              "signature": 5940,
+              "product": {
+                "id": 5459,
+                "name": "Nova"
+              },
+              "vendor": {
+                "id": 3395,
+                "name": "pmqueiroz"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Nova",
+              "methods": {}
+            }
+          }
+        },
+        "5460": {
+          "id": 5460,
+          "tested_points": [
+            {
+              "signature": 5945,
+              "version": "5.6.0.9000"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "ideaMaker",
+          "signatures": {
+            "5945": {
+              "signature": 5945,
+              "product": {
+                "id": 5460,
+                "name": "ideaMaker"
+              },
+              "vendor": {
+                "id": 3396,
+                "name": "Raise3D"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "ideaMaker",
+              "methods": {}
+            }
+          }
+        },
+        "5461": {
+          "id": 5461,
+          "tested_points": [
+            {
+              "signature": 5946,
+              "version": "27.03.70"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "kbruch",
+          "signatures": {
+            "5946": {
+              "signature": 5946,
+              "product": {
+                "id": 5461,
+                "name": "kbruch"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "kbruch",
+              "methods": {}
+            }
+          }
+        },
+        "5462": {
+          "id": 5462,
+          "tested_points": [
+            {
+              "signature": 5947,
+              "version": "0.3.4.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Translator for Command Palette",
+          "signatures": {
+            "5947": {
+              "signature": 5947,
+              "product": {
+                "id": 5462,
+                "name": "Translator for Command Palette"
+              },
+              "vendor": {
+                "id": 3397,
+                "name": "Poy Chang"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Translator for Command Palette",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "5464": {
+          "id": 5464,
+          "tested_points": [
+            {
+              "signature": 5949,
+              "version": "master"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Skrooge",
+          "signatures": {
+            "5949": {
+              "signature": 5949,
+              "product": {
+                "id": 5464,
+                "name": "Skrooge"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Skrooge",
+              "methods": {}
+            }
+          }
+        },
+        "5465": {
+          "id": 5465,
+          "tested_points": [
+            {
+              "signature": 5950,
+              "version": "1.2.0+d5c185add66fb4ca131f27ab6fb3fbdb6c33c38a"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Sensitivity",
+          "signatures": {
+            "5950": {
+              "signature": 5950,
+              "product": {
+                "id": 5465,
+                "name": "Sensitivity"
+              },
+              "vendor": {
+                "id": 3399,
+                "name": "Chromatic"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Sensitivity",
+              "methods": {}
+            }
+          }
+        },
+        "5466": {
+          "id": 5466,
+          "tested_points": [
+            {
+              "signature": 5951,
+              "version": "1.0.5"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Melofy",
+          "signatures": {
+            "5951": {
+              "signature": 5951,
+              "product": {
+                "id": 5466,
+                "name": "Melofy"
+              },
+              "vendor": {
+                "id": 3400,
+                "name": "lazy shrey"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Melofy",
+              "methods": {}
+            }
+          }
+        },
+        "5467": {
+          "id": 5467,
+          "tested_points": [
+            {
+              "signature": 5952,
+              "version": "3.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "ImageType",
+          "signatures": {
+            "5952": {
+              "signature": 5952,
+              "product": {
+                "id": 5467,
+                "name": "ImageType"
+              },
+              "vendor": {
+                "id": 3401,
+                "name": "Ahmed Samy Elkhouly"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "ImageType",
+              "methods": {}
+            }
+          }
+        },
+        "5469": {
+          "id": 5469,
+          "tested_points": [
+            {
+              "signature": 5963,
+              "version": "2.48.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Keboola CLI",
+          "signatures": {
+            "5963": {
+              "signature": 5963,
+              "product": {
+                "id": 5469,
+                "name": "Keboola CLI"
+              },
+              "vendor": {
+                "id": 3402,
+                "name": "Keboola Industries SE"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Keboola CLI",
+              "methods": {}
+            }
+          }
+        },
+        "5470": {
+          "id": 5470,
+          "tested_points": [
+            {
+              "signature": 5964,
+              "version": "0.13.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "gitwink",
+          "signatures": {
+            "5964": {
+              "signature": 5964,
+              "product": {
+                "id": 5470,
+                "name": "gitwink"
+              },
+              "vendor": {
+                "id": 3403,
+                "name": "var-gg"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "gitwink",
+              "methods": {}
+            }
+          }
+        },
+        "5471": {
+          "id": 5471,
+          "tested_points": [
+            {
+              "signature": 5965,
+              "version": "0.6.6.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Builder.io",
+          "signatures": {
+            "5965": {
+              "signature": 5965,
+              "product": {
+                "id": 5471,
+                "name": "Builder.io"
+              },
+              "vendor": {
+                "id": 3404,
+                "name": "Builder.io"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Builder.io",
+              "methods": {}
+            }
+          }
+        },
+        "5472": {
+          "id": 5472,
+          "tested_points": [
+            {
+              "signature": 5966,
+              "version": "1.10.5+5b2c3af54fe18eb5f3d9fb9712ff72b2cf8eb69c"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "AppSwitcher",
+          "signatures": {
+            "5966": {
+              "signature": 5966,
+              "product": {
+                "id": 5472,
+                "name": "AppSwitcher"
+              },
+              "vendor": {
+                "id": 3405,
+                "name": "ipatalas"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "AppSwitcher",
+              "methods": {}
+            }
+          }
+        },
+        "5473": {
+          "id": 5473,
+          "tested_points": [
+            {
+              "signature": 5976,
+              "version": "1.9.2"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Snap2Link",
+          "signatures": {
+            "5976": {
+              "signature": 5976,
+              "product": {
+                "id": 5473,
+                "name": "Snap2Link"
+              },
+              "vendor": {
+                "id": 3406,
+                "name": "Steven Abittan"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Snap2Link",
+              "methods": {}
+            }
+          }
+        },
+        "5474": {
+          "id": 5474,
+          "tested_points": [
+            {
+              "signature": 5977,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "InFlow",
+          "signatures": {
+            "5977": {
+              "signature": 5977,
+              "product": {
+                "id": 5474,
+                "name": "InFlow"
+              },
+              "vendor": {
+                "id": 3407,
+                "name": "Jarwin, Inc."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "InFlow",
+              "methods": {}
+            }
+          }
+        },
+        "5476": {
+          "id": 5476,
+          "tested_points": [
+            {
+              "signature": 5979,
+              "version": "1.2.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Premiere Companion",
+          "signatures": {
+            "5979": {
+              "signature": 5979,
+              "product": {
+                "id": 5476,
+                "name": "Premiere Companion"
+              },
+              "vendor": {
+                "id": 3409,
+                "name": "Ephraem"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Premiere Companion",
+              "methods": {}
+            }
+          }
+        },
+        "5477": {
+          "id": 5477,
+          "tested_points": [
+            {
+              "signature": 5980,
+              "version": "1.1.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Compose for Windows",
+          "signatures": {
+            "5980": {
+              "signature": 5980,
+              "product": {
+                "id": 5477,
+                "name": "Compose for Windows"
+              },
+              "vendor": {
+                "id": 3410,
+                "name": "Randy Fellmy aka Coises"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Compose for Windows",
+              "methods": {}
+            }
+          }
+        },
+        "5481": {
+          "id": 5481,
+          "tested_points": [
+            {
+              "signature": 5989,
+              "version": "0.45.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Tally",
+          "signatures": {
+            "5989": {
+              "signature": 5989,
+              "product": {
+                "id": 5481,
+                "name": "Tally"
+              },
+              "vendor": {
+                "id": 3412,
+                "name": "Wharflab"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Tally",
+              "methods": {}
+            }
+          }
+        },
+        "5482": {
+          "id": 5482,
+          "tested_points": [
+            {
+              "signature": 5990,
+              "version": "4.02"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "XFB",
+          "signatures": {
+            "5990": {
+              "signature": 5990,
+              "product": {
+                "id": 5482,
+                "name": "XFB"
+              },
+              "vendor": {
+                "id": 3413,
+                "name": "Netpack - Online Solutions"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "XFB",
+              "methods": {}
+            }
+          }
+        },
+        "5483": {
+          "id": 5483,
+          "tested_points": [
+            {
+              "signature": 5991,
+              "version": "11.0.33"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "IBM Semeru Runtime Open Edition (JRE) 11",
+          "signatures": {
+            "5991": {
+              "signature": 5991,
+              "product": {
+                "id": 5483,
+                "name": "IBM Semeru Runtime Open Edition (JRE) 11"
+              },
+              "vendor": {
+                "id": 1837,
+                "name": "Semeru"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "IBM Semeru Runtime Open Edition (JRE) 11",
+              "methods": {}
+            }
+          }
+        },
+        "5484": {
+          "id": 5484,
+          "tested_points": [
+            {
+              "signature": 6008,
+              "version": "11.0.33"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "IBM Semeru Runtime Open Edition (JDK) 11",
+          "signatures": {
+            "6008": {
+              "signature": 6008,
+              "product": {
+                "id": 5484,
+                "name": "IBM Semeru Runtime Open Edition (JDK) 11"
+              },
+              "vendor": {
+                "id": 1837,
+                "name": "Semeru"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "IBM Semeru Runtime Open Edition (JDK) 11",
+              "methods": {}
+            }
+          }
+        },
+        "5485": {
+          "id": 5485,
+          "tested_points": [
+            {
+              "signature": 6009,
+              "version": "1.0.3.1+9bc454e25c6f5216f2cb91644478debfdfc46cfa"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "BassBoom",
+          "signatures": {
+            "6009": {
+              "signature": 6009,
+              "product": {
+                "id": 5485,
+                "name": "BassBoom"
+              },
+              "vendor": {
+                "id": 3414,
+                "name": "Aptivi"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "BassBoom",
+              "methods": {}
+            }
+          }
+        },
+        "5486": {
+          "id": 5486,
+          "tested_points": [
+            {
+              "signature": 6010,
+              "version": "2.9.1+7f3019a171700921bdbc10aec919ed9a72fb6fc8"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Daily Prayer Timer",
+          "signatures": {
+            "6010": {
+              "signature": 6010,
+              "product": {
+                "id": 5486,
+                "name": "Daily Prayer Timer"
+              },
+              "vendor": {
+                "id": 3415,
+                "name": "Abiruzzaman Molla"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Daily Prayer Timer",
+              "methods": {}
+            }
+          }
+        },
+        "5487": {
+          "id": 5487,
+          "tested_points": [
+            {
+              "signature": 6011,
+              "version": "0.0.2"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Racemo",
+          "signatures": {
+            "6011": {
+              "signature": 6011,
+              "product": {
+                "id": 5487,
+                "name": "Racemo"
+              },
+              "vendor": {
+                "id": 3416,
+                "name": "racemo-dev"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Racemo",
+              "methods": {}
+            }
+          }
+        },
+        "5488": {
+          "id": 5488,
+          "tested_points": [
+            {
+              "signature": 6012,
+              "version": "0.3.4"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "VersoCon",
+          "signatures": {
+            "6012": {
+              "signature": 6012,
+              "product": {
+                "id": 5488,
+                "name": "VersoCon"
+              },
+              "vendor": {
+                "id": 3417,
+                "name": "hikari22"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "VersoCon",
+              "methods": {}
+            }
+          }
+        },
+        "5489": {
+          "id": 5489,
+          "tested_points": [
+            {
+              "signature": 6013,
+              "version": "3.1.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "JaTubePlayer",
+          "signatures": {
+            "6013": {
+              "signature": 6013,
+              "product": {
+                "id": 5489,
+                "name": "JaTubePlayer"
+              },
+              "vendor": {
+                "id": 3418,
+                "name": "Jackaopen"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "JaTubePlayer",
+              "methods": {}
+            }
+          }
+        },
+        "5490": {
+          "id": 5490,
+          "tested_points": [
+            {
+              "signature": 6014,
+              "version": "0.9.2"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Fount",
+          "signatures": {
+            "6014": {
+              "signature": 6014,
+              "product": {
+                "id": 5490,
+                "name": "Fount"
+              },
+              "vendor": {
+                "id": 3419,
+                "name": "BeetleBot"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Fount",
+              "methods": {}
+            }
+          }
+        },
+        "5491": {
+          "id": 5491,
+          "tested_points": [
+            {
+              "signature": 6015,
+              "version": "4.10.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "NetCDF",
+          "signatures": {
+            "6015": {
+              "signature": 6015,
+              "product": {
+                "id": 5491,
+                "name": "NetCDF"
+              },
+              "vendor": {
+                "id": 3420,
+                "name": "Unidata"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "NetCDF",
+              "methods": {}
+            }
+          }
+        },
+        "5492": {
+          "id": 5492,
+          "tested_points": [
+            {
+              "signature": 6016,
+              "version": "1.1.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "MagicBox",
+          "signatures": {
+            "6016": {
+              "signature": 6016,
+              "product": {
+                "id": 5492,
+                "name": "MagicBox"
+              },
+              "vendor": {
+                "id": 3421,
+                "name": "dmqj123"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "MagicBox",
+              "methods": {}
+            }
+          }
+        },
+        "5493": {
+          "id": 5493,
+          "tested_points": [
+            {
+              "signature": 6017,
+              "version": "1.1.0+Branch.main.Sha.b35949a3361a26cf99a57e4fd3a81d02e92142b0.b35949a3361a26cf99a57e4fd3a81d02e92142b0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "PingoMeter",
+          "signatures": {
+            "6017": {
+              "signature": 6017,
+              "product": {
+                "id": 5493,
+                "name": "PingoMeter"
+              },
+              "vendor": {
+                "id": 3422,
+                "name": "Justin Grote (github.com/JustinGrote)"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "PingoMeter",
+              "methods": {}
+            }
+          }
+        },
+        "5494": {
+          "id": 5494,
+          "tested_points": [
+            {
+              "signature": 6022,
+              "version": "2.4.0-alpha"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "ThemisDB",
+          "signatures": {
+            "6022": {
+              "signature": 6022,
+              "product": {
+                "id": 5494,
+                "name": "ThemisDB"
+              },
+              "vendor": {
+                "id": 3423,
+                "name": "ThemisDB Team"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "ThemisDB",
+              "methods": {}
+            }
+          }
+        },
+        "5496": {
+          "id": 5496,
+          "tested_points": [
+            {
+              "signature": 6024,
+              "version": "0.7.11"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "BaseMaster",
+          "signatures": {
+            "6024": {
+              "signature": 6024,
+              "product": {
+                "id": 5496,
+                "name": "BaseMaster"
+              },
+              "vendor": {
+                "id": 3083,
+                "name": "Wilson Glasser"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "BaseMaster",
+              "methods": {}
+            }
+          }
+        },
+        "5497": {
+          "id": 5497,
+          "tested_points": [],
+          "labels": [],
+          "languages": [],
+          "name": "Project-Env CLI",
+          "signatures": {
+            "6025": {
+              "signature": 6025,
+              "product": {
+                "id": 5497,
+                "name": "Project-Env CLI"
+              },
+              "vendor": {
+                "id": 3424,
+                "name": "Project-Env"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Project-Env CLI",
+              "methods": {}
+            }
+          }
+        },
+        "5498": {
+          "id": 5498,
+          "tested_points": [
+            {
+              "signature": 6026,
+              "version": "2.46.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Midi Router Client",
+          "signatures": {
+            "6026": {
+              "signature": 6026,
+              "product": {
+                "id": 5498,
+                "name": "Midi Router Client"
+              },
+              "vendor": {
+                "id": 3425,
+                "name": "Shemeshg"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Midi Router Client",
+              "methods": {}
+            }
+          }
+        },
+        "5499": {
+          "id": 5499,
+          "tested_points": [
+            {
+              "signature": 6030,
+              "version": "1.6.2"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Bing Wallpaper Now",
+          "signatures": {
+            "6030": {
+              "signature": 6030,
+              "product": {
+                "id": 5499,
+                "name": "Bing Wallpaper Now"
+              },
+              "vendor": {
+                "id": 3426,
+                "name": "qiyuey"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Bing Wallpaper Now",
+              "methods": {}
+            }
+          }
+        },
+        "5500": {
+          "id": 5500,
+          "tested_points": [
+            {
+              "signature": 6031,
+              "version": "1.11.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "GEDCOM Navigator",
+          "signatures": {
+            "6031": {
+              "signature": 6031,
+              "product": {
+                "id": 5500,
+                "name": "GEDCOM Navigator"
+              },
+              "vendor": {
+                "id": 3427,
+                "name": "Adam Kessel"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "GEDCOM Navigator",
+              "methods": {}
+            }
+          }
+        },
+        "5501": {
+          "id": 5501,
+          "tested_points": [
+            {
+              "signature": 6032,
+              "version": "0.6.6"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Pier-X",
+          "signatures": {
+            "6032": {
+              "signature": 6032,
+              "product": {
+                "id": 5501,
+                "name": "Pier-X"
+              },
+              "vendor": {
+                "id": 3428,
+                "name": "chenqi92"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Pier-X",
+              "methods": {}
+            }
+          }
+        },
+        "5504": {
+          "id": 5504,
+          "tested_points": [
+            {
+              "signature": 6035,
+              "version": "0.5.3"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "GitTop",
+          "signatures": {
+            "6035": {
+              "signature": 6035,
+              "product": {
+                "id": 5504,
+                "name": "GitTop"
+              },
+              "vendor": {
+                "id": 3430,
+                "name": "AmarBego"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "GitTop",
+              "methods": {}
+            }
+          }
+        },
+        "5505": {
+          "id": 5505,
+          "tested_points": [
+            {
+              "signature": 6036,
+              "version": "0.1.8"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Rusty",
+          "signatures": {
+            "6036": {
+              "signature": 6036,
+              "product": {
+                "id": 5505,
+                "name": "Rusty"
+              },
+              "vendor": {
+                "id": 3431,
+                "name": "hexajohnny"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Rusty",
+              "methods": {}
+            }
+          }
+        },
+        "5506": {
+          "id": 5506,
+          "tested_points": [
+            {
+              "signature": 6037,
+              "version": "1.2.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "apic-gui",
+          "signatures": {
+            "6037": {
+              "signature": 6037,
+              "product": {
+                "id": 5506,
+                "name": "apic-gui"
+              },
+              "vendor": {
+                "id": 3432,
+                "name": "Rizki Rakasiwi"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "apic-gui",
+              "methods": {}
+            }
+          }
+        },
+        "5507": {
+          "id": 5507,
+          "tested_points": [
+            {
+              "signature": 6038,
+              "version": "4.4"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "pstoedit",
+          "signatures": {
+            "6038": {
+              "signature": 6038,
+              "product": {
+                "id": 5507,
+                "name": "pstoedit"
+              },
+              "vendor": {
+                "id": 3433,
+                "name": "H&W Glunz"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "pstoedit",
+              "methods": {}
+            }
+          }
+        },
+        "5508": {
+          "id": 5508,
+          "tested_points": [
+            {
+              "signature": 6039,
+              "version": "1.13.1+809485f96f3a209d10a3b21976523c63cf45d752"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Elevate",
+          "signatures": {
+            "6039": {
+              "signature": 6039,
+              "product": {
+                "id": 5508,
+                "name": "Elevate"
+              },
+              "vendor": {
+                "id": 3434,
+                "name": "Reothor"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Elevate",
+              "methods": {}
+            }
+          }
+        },
+        "5509": {
+          "id": 5509,
+          "tested_points": [
+            {
+              "signature": 6040,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "xonsh-winget",
+          "signatures": {
+            "6040": {
+              "signature": 6040,
+              "product": {
+                "id": 5509,
+                "name": "xonsh-winget"
+              },
+              "vendor": {
+                "id": 3435,
+                "name": "xonsh"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "xonsh-winget",
+              "methods": {}
+            }
+          }
+        },
+        "5511": {
+          "id": 5511,
+          "tested_points": [
+            {
+              "signature": 6042,
+              "version": "1.7.2"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Flowtake",
+          "signatures": {
+            "6042": {
+              "signature": 6042,
+              "product": {
+                "id": 5511,
+                "name": "Flowtake"
+              },
+              "vendor": {
+                "id": 3437,
+                "name": "Jnx03"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Flowtake",
+              "methods": {}
+            }
+          }
+        },
+        "5512": {
+          "id": 5512,
+          "tested_points": [
+            {
+              "signature": 6043,
+              "version": "2.9.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Winget-Repo Client",
+          "signatures": {
+            "6043": {
+              "signature": 6043,
+              "product": {
+                "id": 5512,
+                "name": "Winget-Repo Client"
+              },
+              "vendor": {
+                "id": 3438,
+                "name": "dev-fYnn"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Winget-Repo Client",
+              "methods": {}
+            }
+          }
+        },
+        "5515": {
+          "id": 5515,
+          "tested_points": [
+            {
+              "signature": 6046,
+              "version": "26.3.26+ead769fe6e775d3e61705027cd340e98f56a099d"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "AMR Interpretation Engine",
+          "signatures": {
+            "6046": {
+              "signature": 6046,
+              "product": {
+                "id": 5515,
+                "name": "AMR Interpretation Engine"
+              },
+              "vendor": {
+                "id": 3439,
+                "name": "Brigham and Women's Hospital"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "AMR Interpretation Engine",
+              "methods": {}
+            }
+          }
+        },
+        "5516": {
+          "id": 5516,
+          "tested_points": [
+            {
+              "signature": 6047,
+              "version": "0.2.35"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Sideglass",
+          "signatures": {
+            "6047": {
+              "signature": 6047,
+              "product": {
+                "id": 5516,
+                "name": "Sideglass"
+              },
+              "vendor": {
+                "id": 3440,
+                "name": "Moises Valero"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Sideglass",
+              "methods": {}
+            }
+          }
+        },
+        "5517": {
+          "id": 5517,
+          "tested_points": [
+            {
+              "signature": 6048,
+              "version": "26.9.67"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "sast",
+          "signatures": {
+            "6048": {
+              "signature": 6048,
+              "product": {
+                "id": 5517,
+                "name": "sast"
+              },
+              "vendor": {
+                "id": 3441,
+                "name": "leonsnajdr"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "sast",
+              "methods": {}
+            }
+          }
+        },
+        "5518": {
+          "id": 5518,
+          "tested_points": [
+            {
+              "signature": 6049,
+              "version": "1.9.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "LRGEX Compress",
+          "signatures": {
+            "6049": {
+              "signature": 6049,
+              "product": {
+                "id": 5518,
+                "name": "LRGEX Compress"
+              },
+              "vendor": {
+                "id": 3442,
+                "name": "LRGEX"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "LRGEX Compress",
+              "methods": {}
+            }
+          }
+        },
+        "5519": {
+          "id": 5519,
+          "tested_points": [
+            {
+              "signature": 6050,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "ADB Extension for Command Palette",
+          "signatures": {
+            "6050": {
+              "signature": 6050,
+              "product": {
+                "id": 5519,
+                "name": "ADB Extension for Command Palette"
+              },
+              "vendor": {
+                "id": 3443,
+                "name": "Costa Fotiadis"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "ADB Extension for Command Palette",
+              "methods": {}
+            }
+          }
+        },
+        "5520": {
+          "id": 5520,
+          "tested_points": [
+            {
+              "signature": 6051,
+              "version": "0.2.2"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "SAP OData Explorer",
+          "signatures": {
+            "6051": {
+              "signature": 6051,
+              "product": {
+                "id": 5520,
+                "name": "SAP OData Explorer"
+              },
+              "vendor": {
+                "id": 3444,
+                "name": "kts982"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "SAP OData Explorer",
+              "methods": {}
+            }
+          }
+        },
+        "5521": {
+          "id": 5521,
+          "tested_points": [
+            {
+              "signature": 6052,
+              "version": "1.4.0.0+411ca3676ad08aa4f0c8138e2359f43db0cb187e"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Fluent Scrobbler",
+          "signatures": {
+            "6052": {
+              "signature": 6052,
+              "product": {
+                "id": 5521,
+                "name": "Fluent Scrobbler"
+              },
+              "vendor": {
+                "id": 3445,
+                "name": "Snow Mint"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Fluent Scrobbler",
+              "methods": {}
+            }
+          }
+        },
+        "5522": {
+          "id": 5522,
+          "tested_points": [
+            {
+              "signature": 6053,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "MiniMediaEdit",
+          "signatures": {
+            "6053": {
+              "signature": 6053,
+              "product": {
+                "id": 5522,
+                "name": "MiniMediaEdit"
+              },
+              "vendor": {
+                "id": 3446,
+                "name": "Jicé"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "MiniMediaEdit",
+              "methods": {}
+            }
+          }
+        },
+        "5523": {
+          "id": 5523,
+          "tested_points": [
+            {
+              "signature": 6054,
+              "version": "1.2.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Центр администрирования 1С",
+          "signatures": {
+            "6054": {
+              "signature": 6054,
+              "product": {
+                "id": 5523,
+                "name": "Центр администрирования 1С"
+              },
+              "vendor": {
+                "id": 3447,
+                "name": "PlotnikovDL"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Центр администрирования 1С",
+              "methods": {}
+            }
+          }
+        },
+        "5525": {
+          "id": 5525,
+          "tested_points": [
+            {
+              "signature": 6056,
+              "version": "0.94.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "ExeBundle",
+          "signatures": {
+            "6056": {
+              "signature": 6056,
+              "product": {
+                "id": 5525,
+                "name": "ExeBundle"
+              },
+              "vendor": {
+                "id": 3449,
+                "name": "Florian Muecke"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "ExeBundle",
+              "methods": {}
+            }
+          }
+        },
+        "5526": {
+          "id": 5526,
+          "tested_points": [
+            {
+              "signature": 6057,
+              "version": "2.1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Pars Local Player",
+          "signatures": {
+            "6057": {
+              "signature": 6057,
+              "product": {
+                "id": 5526,
+                "name": "Pars Local Player"
+              },
+              "vendor": {
+                "id": 3450,
+                "name": "ParrotHat Foundation"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Pars Local Player",
+              "methods": {}
+            }
+          }
+        },
+        "5527": {
+          "id": 5527,
+          "tested_points": [
+            {
+              "signature": 6058,
+              "version": "1.1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "AudioShelf",
+          "signatures": {
+            "6058": {
+              "signature": 6058,
+              "product": {
+                "id": 5527,
+                "name": "AudioShelf"
+              },
+              "vendor": {
+                "id": 3451,
+                "name": "M-Rajabi-Dev"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "AudioShelf",
+              "methods": {}
+            }
+          }
+        },
+        "5530": {
+          "id": 5530,
+          "tested_points": [
+            {
+              "signature": 6061,
+              "version": "3000.338.3"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "On-premises data gateway",
+          "signatures": {
+            "6061": {
+              "signature": 6061,
+              "product": {
+                "id": 5530,
+                "name": "On-premises data gateway"
+              },
+              "vendor": {
+                "id": 90,
+                "name": "Microsoft Corporation"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "On-premises data gateway",
+              "methods": {}
+            }
+          }
+        },
+        "5531": {
+          "id": 5531,
+          "tested_points": [
+            {
+              "signature": 6063,
+              "version": "1.18.9"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Metanorma",
+          "signatures": {
+            "6063": {
+              "signature": 6063,
+              "product": {
+                "id": 5531,
+                "name": "Metanorma"
+              },
+              "vendor": {
+                "id": 3452,
+                "name": "Ribose Group Inc"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Metanorma",
+              "methods": {}
+            }
+          }
+        },
+        "5532": {
+          "id": 5532,
+          "tested_points": [
+            {
+              "signature": 6064,
+              "version": "3.5.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "O2",
+          "signatures": {
+            "6064": {
+              "signature": 6064,
+              "product": {
+                "id": 5532,
+                "name": "O2"
+              },
+              "vendor": {
+                "id": 3453,
+                "name": "maurizuki"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "O2",
+              "methods": {}
+            }
+          }
+        },
+        "5533": {
+          "id": 5533,
+          "tested_points": [
+            {
+              "signature": 6065,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "env2op-cli",
+          "signatures": {
+            "6065": {
+              "signature": 6065,
+              "product": {
+                "id": 5533,
+                "name": "env2op-cli"
+              },
+              "vendor": {
+                "id": 3454,
+                "name": "Tolga O."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "env2op-cli",
+              "methods": {}
+            }
+          }
+        },
+        "5534": {
+          "id": 5534,
+          "tested_points": [
+            {
+              "signature": 6067,
+              "version": "0.10.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "timeglyph",
+          "signatures": {
+            "6067": {
+              "signature": 6067,
+              "product": {
+                "id": 5534,
+                "name": "timeglyph"
+              },
+              "vendor": {
+                "id": 3455,
+                "name": "Security Ronin Ltd"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "timeglyph",
+              "methods": {}
+            }
+          }
+        },
+        "5535": {
+          "id": 5535,
+          "tested_points": [
+            {
+              "signature": 6068,
+              "version": "0.9.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Solarxy",
+          "signatures": {
+            "6068": {
+              "signature": 6068,
+              "product": {
+                "id": 5535,
+                "name": "Solarxy"
+              },
+              "vendor": {
+                "id": 3456,
+                "name": "Marko Koljancic"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Solarxy",
+              "methods": {}
+            }
+          }
+        },
+        "5536": {
+          "id": 5536,
+          "tested_points": [
+            {
+              "signature": 6069,
+              "version": "25.0.5.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "IBM Semeru Runtime Open Edition (JRE) 25",
+          "signatures": {
+            "6069": {
+              "signature": 6069,
+              "product": {
+                "id": 5536,
+                "name": "IBM Semeru Runtime Open Edition (JRE) 25"
+              },
+              "vendor": {
+                "id": 1837,
+                "name": "Semeru"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "IBM Semeru Runtime Open Edition (JRE) 25",
+              "methods": {}
+            }
+          }
+        },
+        "5537": {
+          "id": 5537,
+          "tested_points": [
+            {
+              "signature": 6070,
+              "version": "25.0.5.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "IBM Semeru Runtime Open Edition (JDK) 25",
+          "signatures": {
+            "6070": {
+              "signature": 6070,
+              "product": {
+                "id": 5537,
+                "name": "IBM Semeru Runtime Open Edition (JDK) 25"
+              },
+              "vendor": {
+                "id": 1837,
+                "name": "Semeru"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "IBM Semeru Runtime Open Edition (JDK) 25",
+              "methods": {}
+            }
+          }
+        },
+        "5539": {
+          "id": 5539,
+          "tested_points": [
+            {
+              "signature": 6072,
+              "version": "1.2.2-beta+b47676d18afb12773b577eb96b68fa038c1ac036"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "ClipMate",
+          "signatures": {
+            "6072": {
+              "signature": 6072,
+              "product": {
+                "id": 5539,
+                "name": "ClipMate"
+              },
+              "vendor": {
+                "id": 3458,
+                "name": "Tsabo"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "ClipMate",
+              "methods": {}
+            }
+          }
+        },
+        "5540": {
+          "id": 5540,
+          "tested_points": [
+            {
+              "signature": 6073,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Amazon Corretto 26",
+          "signatures": {
+            "6073": {
+              "signature": 6073,
+              "product": {
+                "id": 5540,
+                "name": "Amazon Corretto 26"
+              },
+              "vendor": {
+                "id": 1830,
+                "name": "Amazon"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Amazon Corretto 26",
+              "methods": {}
+            }
+          }
+        },
+        "5541": {
+          "id": 5541,
+          "tested_points": [
+            {
+              "signature": 6074,
+              "version": "5.5.0.0+7cc9eed20ecc239a44a4d180e5cfa5fc15d3c7a4"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Bisnor",
+          "signatures": {
+            "6074": {
+              "signature": 6074,
+              "product": {
+                "id": 5541,
+                "name": "Bisnor"
+              },
+              "vendor": {
+                "id": 3459,
+                "name": "HNN"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Bisnor",
+              "methods": {}
+            }
+          }
+        },
+        "5542": {
+          "id": 5542,
+          "tested_points": [
+            {
+              "signature": 6075,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Apache NetBeans",
+          "signatures": {
+            "6075": {
+              "signature": 6075,
+              "product": {
+                "id": 5542,
+                "name": "Apache NetBeans"
+              },
+              "vendor": {
+                "id": 3460,
+                "name": "Apache NetBeans"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Apache NetBeans",
+              "methods": {}
+            }
+          }
+        },
+        "5543": {
+          "id": 5543,
+          "tested_points": [
+            {
+              "signature": 6076,
+              "version": "2.0.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "SVG Preview",
+          "signatures": {
+            "6076": {
+              "signature": 6076,
+              "product": {
+                "id": 5543,
+                "name": "SVG Preview"
+              },
+              "vendor": {
+                "id": 3461,
+                "name": "Gabriel Sartori"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "SVG Preview",
+              "methods": {}
+            }
+          }
+        },
+        "5544": {
+          "id": 5544,
+          "tested_points": [],
+          "labels": [],
+          "languages": [],
+          "name": "mysh",
+          "signatures": {
+            "6077": {
+              "signature": 6077,
+              "product": {
+                "id": 5544,
+                "name": "mysh"
+              },
+              "vendor": {
+                "id": 3462,
+                "name": "atani"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "mysh",
+              "methods": {}
+            }
+          }
+        },
+        "5546": {
+          "id": 5546,
+          "tested_points": [
+            {
+              "signature": 6079,
+              "version": "0.4.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Netpbm Windows Imaging Component Codec",
+          "signatures": {
+            "6079": {
+              "signature": 6079,
+              "product": {
+                "id": 5546,
+                "name": "Netpbm Windows Imaging Component Codec"
+              },
+              "vendor": {
+                "id": 3464,
+                "name": "Team Charls"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Netpbm Windows Imaging Component Codec",
+              "methods": {}
+            }
+          }
+        },
+        "5547": {
+          "id": 5547,
+          "tested_points": [
+            {
+              "signature": 6080,
+              "version": "0.8.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "scout",
+          "signatures": {
+            "6080": {
+              "signature": 6080,
+              "product": {
+                "id": 5547,
+                "name": "scout"
+              },
+              "vendor": {
+                "id": 2348,
+                "name": "willibrandon"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "scout",
+              "methods": {}
+            }
+          }
+        },
+        "5549": {
+          "id": 5549,
+          "tested_points": [
+            {
+              "signature": 6082,
+              "version": "6.2.9.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Quick Rotate",
+          "signatures": {
+            "6082": {
+              "signature": 6082,
+              "product": {
+                "id": 5549,
+                "name": "Quick Rotate"
+              },
+              "vendor": {
+                "id": 3466,
+                "name": "ArKT-7"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Quick Rotate",
+              "methods": {}
+            }
+          }
+        },
+        "5550": {
+          "id": 5550,
+          "tested_points": [],
+          "labels": [],
+          "languages": [],
+          "name": "Oahu",
+          "signatures": {
+            "6083": {
+              "signature": 6083,
+              "product": {
+                "id": 5550,
+                "name": "Oahu"
+              },
+              "vendor": {
+                "id": 3467,
+                "name": "David Obando"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Oahu",
+              "methods": {}
+            }
+          }
+        },
+        "5552": {
+          "id": 5552,
+          "tested_points": [
+            {
+              "signature": 6085,
+              "version": "1.1.0.22"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "SIC!",
+          "signatures": {
+            "6085": {
+              "signature": 6085,
+              "product": {
+                "id": 5552,
+                "name": "SIC!"
+              },
+              "vendor": {
+                "id": 3469,
+                "name": "Oire Software SARL"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "SIC!",
+              "methods": {}
+            }
+          }
+        },
+        "5554": {
+          "id": 5554,
+          "tested_points": [
+            {
+              "signature": 6087,
+              "version": "1.3.0+cad57d1f51b1a762c454e600e5393ee4286edcf5"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Resume Builder",
+          "signatures": {
+            "6087": {
+              "signature": 6087,
+              "product": {
+                "id": 5554,
+                "name": "Resume Builder"
+              },
+              "vendor": {
+                "id": 2139,
+                "name": "Gentian Shkembi"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Resume Builder",
+              "methods": {}
+            }
+          }
+        },
+        "5555": {
+          "id": 5555,
+          "tested_points": [
+            {
+              "signature": 6088,
+              "version": "2.0.1+fcec6fce22209a9187d6d3207677e00735ab7b50"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Tailscale Command Palette",
+          "signatures": {
+            "6088": {
+              "signature": 6088,
+              "product": {
+                "id": 5555,
+                "name": "Tailscale Command Palette"
+              },
+              "vendor": {
+                "id": 3470,
+                "name": "nickknissen"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Tailscale Command Palette",
+              "methods": {}
+            }
+          }
+        },
+        "5556": {
+          "id": 5556,
+          "tested_points": [
+            {
+              "signature": 6089,
+              "version": "1.2.0+83c1a55ca727ff16acb035433bb44df1e181fb79"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Keylegend",
+          "signatures": {
+            "6089": {
+              "signature": 6089,
+              "product": {
+                "id": 5556,
+                "name": "Keylegend"
+              },
+              "vendor": {
+                "id": 3471,
+                "name": "Keylegend contributors"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Keylegend",
+              "methods": {}
+            }
+          }
+        },
+        "5557": {
+          "id": 5557,
+          "tested_points": [
+            {
+              "signature": 6090,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "AzPin",
+          "signatures": {
+            "6090": {
+              "signature": 6090,
+              "product": {
+                "id": 5557,
+                "name": "AzPin"
+              },
+              "vendor": {
+                "id": 3472,
+                "name": "KimDim"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "AzPin",
+              "methods": {}
+            }
+          }
+        },
+        "5558": {
+          "id": 5558,
+          "tested_points": [
+            {
+              "signature": 6091,
+              "version": "0.1.5"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "donotsleep",
+          "signatures": {
+            "6091": {
+              "signature": 6091,
+              "product": {
+                "id": 5558,
+                "name": "donotsleep"
+              },
+              "vendor": {
+                "id": 3473,
+                "name": "everettjf"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "donotsleep",
+              "methods": {}
+            }
+          }
+        },
+        "5559": {
+          "id": 5559,
+          "tested_points": [
+            {
+              "signature": 6092,
+              "version": "2.4.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Leaklog",
+          "signatures": {
+            "6092": {
+              "signature": 6092,
+              "product": {
+                "id": 5559,
+                "name": "Leaklog"
+              },
+              "vendor": {
+                "id": 3474,
+                "name": "SZ CHKT"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Leaklog",
+              "methods": {}
+            }
+          }
+        },
+        "5560": {
+          "id": 5560,
+          "tested_points": [
+            {
+              "signature": 6094,
+              "version": "1.6.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "KanjiWidget",
+          "signatures": {
+            "6094": {
+              "signature": 6094,
+              "product": {
+                "id": 5560,
+                "name": "KanjiWidget"
+              },
+              "vendor": {
+                "id": 3475,
+                "name": "KanjiWidget"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "KanjiWidget",
+              "methods": {}
+            }
+          }
+        },
+        "5561": {
+          "id": 5561,
+          "tested_points": [
+            {
+              "signature": 6095,
+              "version": "1.4.0+b798e394e1bf806e09ff9f0f16f81fdbd2924af3"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Palisades",
+          "signatures": {
+            "6095": {
+              "signature": 6095,
+              "product": {
+                "id": 5561,
+                "name": "Palisades"
+              },
+              "vendor": {
+                "id": 3476,
+                "name": "Walkoud"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Palisades",
+              "methods": {}
+            }
+          }
+        },
+        "5565": {
+          "id": 5565,
+          "tested_points": [
+            {
+              "signature": 6099,
+              "version": "1.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "ReelGeek",
+          "signatures": {
+            "6099": {
+              "signature": 6099,
+              "product": {
+                "id": 5565,
+                "name": "ReelGeek"
+              },
+              "vendor": {
+                "id": 3448,
+                "name": "TechyGeeksHome"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "ReelGeek",
+              "methods": {}
+            }
+          }
+        },
+        "5566": {
+          "id": 5566,
+          "tested_points": [
+            {
+              "signature": 6100,
+              "version": "0.3.2"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "rpkg",
+          "signatures": {
+            "6100": {
+              "signature": 6100,
+              "product": {
+                "id": 5566,
+                "name": "rpkg"
+              },
+              "vendor": {
+                "id": 3480,
+                "name": "Alberson Miranda"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "rpkg",
+              "methods": {}
+            }
+          }
+        },
+        "5567": {
+          "id": 5567,
+          "tested_points": [
+            {
+              "signature": 6101,
+              "version": "1.10.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "awase",
+          "signatures": {
+            "6101": {
+              "signature": 6101,
+              "product": {
+                "id": 5567,
+                "name": "awase"
+              },
+              "vendor": {
+                "id": 3481,
+                "name": "cuzic"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "awase",
+              "methods": {}
+            }
+          }
+        },
+        "5568": {
+          "id": 5568,
+          "tested_points": [],
+          "labels": [],
+          "languages": [],
+          "name": "Sumbo",
+          "signatures": {
+            "6102": {
+              "signature": 6102,
+              "product": {
+                "id": 5568,
+                "name": "Sumbo"
+              },
+              "vendor": {
+                "id": 3482,
+                "name": "koprodev"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Sumbo",
+              "methods": {}
+            }
+          }
+        },
+        "5570": {
+          "id": 5570,
+          "tested_points": [
+            {
+              "signature": 6105,
+              "version": "25.0.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Arrow Flight SQL ODBC Driver",
+          "signatures": {
+            "6105": {
+              "signature": 6105,
+              "product": {
+                "id": 5570,
+                "name": "Arrow Flight SQL ODBC Driver"
+              },
+              "vendor": {
+                "id": 3484,
+                "name": "Dremio Corporation"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Arrow Flight SQL ODBC Driver",
+              "methods": {}
+            }
+          }
+        },
+        "5572": {
+          "id": 5572,
+          "tested_points": [
+            {
+              "signature": 6108,
+              "version": "1.25.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "zux",
+          "signatures": {
+            "6108": {
+              "signature": 6108,
+              "product": {
+                "id": 5572,
+                "name": "zux"
+              },
+              "vendor": {
+                "id": 1918,
+                "name": "hrzlgnm"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "zux",
+              "methods": {}
+            }
+          }
+        },
+        "5573": {
+          "id": 5573,
+          "tested_points": [
+            {
+              "signature": 6109,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "GitHubView (Nightly)",
+          "signatures": {
+            "6109": {
+              "signature": 6109,
+              "product": {
+                "id": 5573,
+                "name": "GitHubView (Nightly)"
+              },
+              "vendor": {
+                "id": 3486,
+                "name": "鸭鸭「カモ」"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "GitHubView (Nightly)",
+              "methods": {}
+            }
+          }
+        },
+        "5575": {
+          "id": 5575,
+          "tested_points": [
+            {
+              "signature": 6111,
+              "version": "2.13.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "3va",
+          "signatures": {
+            "6111": {
+              "signature": 6111,
+              "product": {
+                "id": 5575,
+                "name": "3va"
+              },
+              "vendor": {
+                "id": 3488,
+                "name": "OdinoCano"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "3va",
+              "methods": {}
+            }
+          }
+        },
+        "5576": {
+          "id": 5576,
+          "tested_points": [
+            {
+              "signature": 6113,
+              "version": "26.12.4.1332"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "FastMediaSorter LITE",
+          "signatures": {
+            "6113": {
+              "signature": 6113,
+              "product": {
+                "id": 5576,
+                "name": "FastMediaSorter LITE"
+              },
+              "vendor": {
+                "id": 3489,
+                "name": "SZA"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "FastMediaSorter LITE",
+              "methods": {}
+            }
+          }
+        },
+        "5577": {
+          "id": 5577,
+          "tested_points": [
+            {
+              "signature": 6114,
+              "version": "0.6.2"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "winshotx",
+          "signatures": {
+            "6114": {
+              "signature": 6114,
+              "product": {
+                "id": 5577,
+                "name": "winshotx"
+              },
+              "vendor": {
+                "id": 3490,
+                "name": "Munir Torres"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "winshotx",
+              "methods": {}
+            }
+          }
+        },
+        "5578": {
+          "id": 5578,
+          "tested_points": [
+            {
+              "signature": 6115,
+              "version": "1.0.14+30fff153e6f95b8a2a81c746c43ba317b08f5eea"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "App Center",
+          "signatures": {
+            "6115": {
+              "signature": 6115,
+              "product": {
+                "id": 5578,
+                "name": "App Center"
+              },
+              "vendor": {
+                "id": 3491,
+                "name": "Arnstein Skara"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "App Center",
+              "methods": {}
+            }
+          }
+        },
+        "5579": {
+          "id": 5579,
+          "tested_points": [
+            {
+              "signature": 6116,
+              "version": "0.7.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Table View",
+          "signatures": {
+            "6116": {
+              "signature": 6116,
+              "product": {
+                "id": 5579,
+                "name": "Table View"
+              },
+              "vendor": {
+                "id": 3492,
+                "name": "Toan Nguyen"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Table View",
+              "methods": {}
+            }
+          }
+        },
+        "5581": {
+          "id": 5581,
+          "tested_points": [
+            {
+              "signature": 6118,
+              "version": "7.30.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "GitTools",
+          "signatures": {
+            "6118": {
+              "signature": 6118,
+              "product": {
+                "id": 5581,
+                "name": "GitTools"
+              },
+              "vendor": {
+                "id": 2365,
+                "name": "yyqh01"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "GitTools",
+              "methods": {}
+            }
+          }
+        },
+        "5582": {
+          "id": 5582,
+          "tested_points": [
+            {
+              "signature": 6119,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "GitHubView",
+          "signatures": {
+            "6119": {
+              "signature": 6119,
+              "product": {
+                "id": 5582,
+                "name": "GitHubView"
+              },
+              "vendor": {
+                "id": 3486,
+                "name": "鸭鸭「カモ」"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "GitHubView",
+              "methods": {}
+            }
+          }
+        },
+        "5583": {
+          "id": 5583,
+          "tested_points": [
+            {
+              "signature": 6121,
+              "version": "0.15.49"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Sound Mixer",
+          "signatures": {
+            "6121": {
+              "signature": 6121,
+              "product": {
+                "id": 5583,
+                "name": "Sound Mixer"
+              },
+              "vendor": {
+                "id": 3494,
+                "name": "Get it Simple"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Sound Mixer",
+              "methods": {}
+            }
+          }
+        },
+        "5584": {
+          "id": 5584,
+          "tested_points": [
+            {
+              "signature": 6122,
+              "version": "3.3.3"
+            },
+            {
+              "signature": 6124,
+              "version": "3.4.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "VSS Programming Language",
+          "signatures": {
+            "6122": {
+              "signature": 6122,
+              "product": {
+                "id": 5584,
+                "name": "VSS Programming Language"
+              },
+              "vendor": {
+                "id": 3495,
+                "name": "Siddharth"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "VSS Programming Language",
+              "methods": {}
+            },
+            "6124": {
+              "signature": 6124,
+              "product": {
+                "id": 5584,
+                "name": "VSS Programming Language"
+              },
+              "vendor": {
+                "id": 3495,
+                "name": "Siddharth"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "VSS Programming Language",
+              "methods": {}
+            }
+          }
+        },
+        "5585": {
+          "id": 5585,
+          "tested_points": [
+            {
+              "signature": 6123,
+              "version": "2.6.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Docutaz",
+          "signatures": {
+            "6123": {
+              "signature": 6123,
+              "product": {
+                "id": 5585,
+                "name": "Docutaz"
+              },
+              "vendor": {
+                "id": 3496,
+                "name": "Illimitable Consulting Private Limited"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Docutaz",
+              "methods": {}
+            }
+          }
+        },
+        "5586": {
+          "id": 5586,
+          "tested_points": [
+            {
+              "signature": 6125,
+              "version": "1.16.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "mdmdview",
+          "signatures": {
+            "6125": {
+              "signature": 6125,
+              "product": {
+                "id": 5586,
+                "name": "mdmdview"
+              },
+              "vendor": {
+                "id": 3498,
+                "name": "0x4D44"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "mdmdview",
+              "methods": {}
+            }
+          }
+        },
+        "5587": {
+          "id": 5587,
+          "tested_points": [
+            {
+              "signature": 6128,
+              "version": "4.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Lexorium",
+          "signatures": {
+            "6128": {
+              "signature": 6128,
+              "product": {
+                "id": 5587,
+                "name": "Lexorium"
+              },
+              "vendor": {
+                "id": 3499,
+                "name": "antnsn"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Lexorium",
+              "methods": {}
+            }
+          }
+        },
+        "5588": {
+          "id": 5588,
+          "tested_points": [
+            {
+              "signature": 6129,
+              "version": "4.3.8.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "CarePackage",
+          "signatures": {
+            "6129": {
+              "signature": 6129,
+              "product": {
+                "id": 5588,
+                "name": "CarePackage"
+              },
+              "vendor": {
+                "id": 3500,
+                "name": "Caprine Logic"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "CarePackage",
+              "methods": {}
+            }
+          }
+        },
+        "5589": {
+          "id": 5589,
+          "tested_points": [
+            {
+              "signature": 6130,
+              "version": "2.0.3+81fe156bcfbc8b4ff1bf449849f8fdd1ee6a0951"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "INTERCAL-64",
+          "signatures": {
+            "6130": {
+              "signature": 6130,
+              "product": {
+                "id": 5589,
+                "name": "INTERCAL-64"
+              },
+              "vendor": {
+                "id": 3501,
+                "name": "jawhitti"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "INTERCAL-64",
+              "methods": {}
+            }
+          }
+        },
+        "5590": {
+          "id": 5590,
+          "tested_points": [
+            {
+              "signature": 6131,
+              "version": "0.6.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Confold",
+          "signatures": {
+            "6131": {
+              "signature": 6131,
+              "product": {
+                "id": 5590,
+                "name": "Confold"
+              },
+              "vendor": {
+                "id": 3502,
+                "name": "confold"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Confold",
+              "methods": {}
+            }
+          }
+        },
+        "5591": {
+          "id": 5591,
+          "tested_points": [
+            {
+              "signature": 6132,
+              "version": "4.2.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "PortFinder",
+          "signatures": {
+            "6132": {
+              "signature": 6132,
+              "product": {
+                "id": 5591,
+                "name": "PortFinder"
+              },
+              "vendor": {
+                "id": 3307,
+                "name": "packetThrower"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "PortFinder",
+              "methods": {}
+            }
+          }
+        },
+        "5593": {
+          "id": 5593,
+          "tested_points": [],
+          "labels": [],
+          "languages": [],
+          "name": "Radio Automation",
+          "signatures": {
+            "6134": {
+              "signature": 6134,
+              "product": {
+                "id": 5593,
+                "name": "Radio Automation"
+              },
+              "vendor": {
+                "id": 3504,
+                "name": "JTDev"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Radio Automation",
+              "methods": {}
+            }
+          }
+        },
+        "5595": {
+          "id": 5595,
+          "tested_points": [
+            {
+              "signature": 6136,
+              "version": "1.1.1+f658145adde600c5824d13ab8a3e0a540605efc8"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "PDFGeek",
+          "signatures": {
+            "6136": {
+              "signature": 6136,
+              "product": {
+                "id": 5595,
+                "name": "PDFGeek"
+              },
+              "vendor": {
+                "id": 3448,
+                "name": "TechyGeeksHome"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "PDFGeek",
+              "methods": {}
+            }
+          }
+        },
+        "5598": {
+          "id": 5598,
+          "tested_points": [
+            {
+              "signature": 6139,
+              "version": "0.1.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Auto-Rotate",
+          "signatures": {
+            "6139": {
+              "signature": 6139,
+              "product": {
+                "id": 5598,
+                "name": "Auto-Rotate"
+              },
+              "vendor": {
+                "id": 3508,
+                "name": "Edwin de Jong"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Auto-Rotate",
+              "methods": {}
+            }
+          }
+        },
+        "5599": {
+          "id": 5599,
+          "tested_points": [
+            {
+              "signature": 6140,
+              "version": "1.0.14+8aff90a2db9b1a378324208f39aecb15f504e235"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "NoteStitch",
+          "signatures": {
+            "6140": {
+              "signature": 6140,
+              "product": {
+                "id": 5599,
+                "name": "NoteStitch"
+              },
+              "vendor": {
+                "id": 3509,
+                "name": "BDvirus"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "NoteStitch",
+              "methods": {}
+            }
+          }
+        },
+        "5600": {
+          "id": 5600,
+          "tested_points": [
+            {
+              "signature": 6142,
+              "version": "0.3.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "NekoBeat",
+          "signatures": {
+            "6142": {
+              "signature": 6142,
+              "product": {
+                "id": 5600,
+                "name": "NekoBeat"
+              },
+              "vendor": {
+                "id": 3510,
+                "name": "Nishal"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "NekoBeat",
+              "methods": {}
+            }
+          }
+        },
+        "5601": {
+          "id": 5601,
+          "tested_points": [],
+          "labels": [],
+          "languages": [],
+          "name": "Sticker",
+          "signatures": {
+            "6143": {
+              "signature": 6143,
+              "product": {
+                "id": 5601,
+                "name": "Sticker"
+              },
+              "vendor": {
+                "id": 3511,
+                "name": "Zophie"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Sticker",
+              "methods": {}
+            }
+          }
+        },
+        "5602": {
+          "id": 5602,
+          "tested_points": [
+            {
+              "signature": 6144,
+              "version": "1.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Heat Save Manager",
+          "signatures": {
+            "6144": {
+              "signature": 6144,
+              "product": {
+                "id": 5602,
+                "name": "Heat Save Manager"
+              },
+              "vendor": {
+                "id": 3512,
+                "name": "Eduardo Baltra"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Heat Save Manager",
+              "methods": {}
+            }
+          }
+        },
+        "5604": {
+          "id": 5604,
+          "tested_points": [
+            {
+              "signature": 6146,
+              "version": "2.0.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "ShortGeek",
+          "signatures": {
+            "6146": {
+              "signature": 6146,
+              "product": {
+                "id": 5604,
+                "name": "ShortGeek"
+              },
+              "vendor": {
+                "id": 3448,
+                "name": "TechyGeeksHome"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "ShortGeek",
+              "methods": {}
+            }
+          }
+        },
+        "5605": {
+          "id": 5605,
+          "tested_points": [
+            {
+              "signature": 6147,
+              "version": "1.1.2.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "WSLPad",
+          "signatures": {
+            "6147": {
+              "signature": 6147,
+              "product": {
+                "id": 5605,
+                "name": "WSLPad"
+              },
+              "vendor": {
+                "id": 3514,
+                "name": "r2cuerdame"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "WSLPad",
+              "methods": {}
+            }
+          }
+        },
+        "5606": {
+          "id": 5606,
+          "tested_points": [
+            {
+              "signature": 6148,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "EarthBackground",
+          "signatures": {
+            "6148": {
+              "signature": 6148,
+              "product": {
+                "id": 5606,
+                "name": "EarthBackground"
+              },
+              "vendor": {
+                "id": 3515,
+                "name": "LGinC"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "EarthBackground",
+              "methods": {}
+            }
+          }
+        },
+        "5608": {
+          "id": 5608,
+          "tested_points": [
+            {
+              "signature": 6150,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Random Riddle Extension",
+          "signatures": {
+            "6150": {
+              "signature": 6150,
+              "product": {
+                "id": 5608,
+                "name": "Random Riddle Extension"
+              },
+              "vendor": {
+                "id": 3517,
+                "name": "Jessica Dene Earley-Cha"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Random Riddle Extension",
+              "methods": {}
+            }
+          }
+        },
+        "5609": {
+          "id": 5609,
+          "tested_points": [
+            {
+              "signature": 6151,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Cat Pet Extension",
+          "signatures": {
+            "6151": {
+              "signature": 6151,
+              "product": {
+                "id": 5609,
+                "name": "Cat Pet Extension"
+              },
+              "vendor": {
+                "id": 3517,
+                "name": "Jessica Dene Earley-Cha"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Cat Pet Extension",
+              "methods": {}
+            }
+          }
+        },
         "561": {
           "id": 561,
           "tested_points": [
@@ -217336,6 +228283,2617 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "Constant Guard Protection Suite",
+              "methods": {}
+            }
+          }
+        },
+        "5610": {
+          "id": 5610,
+          "tested_points": [
+            {
+              "signature": 6152,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Cat Fun Extension",
+          "signatures": {
+            "6152": {
+              "signature": 6152,
+              "product": {
+                "id": 5610,
+                "name": "Cat Fun Extension"
+              },
+              "vendor": {
+                "id": 3517,
+                "name": "Jessica Dene Earley-Cha"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Cat Fun Extension",
+              "methods": {}
+            }
+          }
+        },
+        "5613": {
+          "id": 5613,
+          "tested_points": [
+            {
+              "signature": 6155,
+              "version": "1.10.2+110"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "KnitCalc",
+          "signatures": {
+            "6155": {
+              "signature": 6155,
+              "product": {
+                "id": 5613,
+                "name": "KnitCalc"
+              },
+              "vendor": {
+                "id": 3519,
+                "name": "Dmitry Mezhnov"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "KnitCalc",
+              "methods": {}
+            }
+          }
+        },
+        "5614": {
+          "id": 5614,
+          "tested_points": [
+            {
+              "signature": 6156,
+              "version": "0.15.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Gitmun",
+          "signatures": {
+            "6156": {
+              "signature": 6156,
+              "product": {
+                "id": 5614,
+                "name": "Gitmun"
+              },
+              "vendor": {
+                "id": 3520,
+                "name": "cst8t"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Gitmun",
+              "methods": {}
+            }
+          }
+        },
+        "5615": {
+          "id": 5615,
+          "tested_points": [
+            {
+              "signature": 6157,
+              "version": "2.2.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Monghoul",
+          "signatures": {
+            "6157": {
+              "signature": 6157,
+              "product": {
+                "id": 5615,
+                "name": "Monghoul"
+              },
+              "vendor": {
+                "id": 3521,
+                "name": "Kontsedal"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Monghoul",
+              "methods": {}
+            }
+          }
+        },
+        "5616": {
+          "id": 5616,
+          "tested_points": [
+            {
+              "signature": 6158,
+              "version": "0.9.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Findra",
+          "signatures": {
+            "6158": {
+              "signature": 6158,
+              "product": {
+                "id": 5616,
+                "name": "Findra"
+              },
+              "vendor": {
+                "id": 3522,
+                "name": "blakazulu"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Findra",
+              "methods": {}
+            }
+          }
+        },
+        "5617": {
+          "id": 5617,
+          "tested_points": [],
+          "labels": [],
+          "languages": [],
+          "name": "InLook",
+          "signatures": {
+            "6159": {
+              "signature": 6159,
+              "product": {
+                "id": 5617,
+                "name": "InLook"
+              },
+              "vendor": {
+                "id": 3523,
+                "name": "Struis ICT"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "InLook",
+              "methods": {}
+            }
+          }
+        },
+        "5618": {
+          "id": 5618,
+          "tested_points": [
+            {
+              "signature": 6160,
+              "version": "1.2.0+3a5399e17ae5cb4c486abd0854a404f02194a9ce"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Bandwidth Calculator",
+          "signatures": {
+            "6160": {
+              "signature": 6160,
+              "product": {
+                "id": 5618,
+                "name": "Bandwidth Calculator"
+              },
+              "vendor": {
+                "id": 3524,
+                "name": "BryanCandi"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Bandwidth Calculator",
+              "methods": {}
+            }
+          }
+        },
+        "5621": {
+          "id": 5621,
+          "tested_points": [
+            {
+              "signature": 6163,
+              "version": "252.28539.162.0-DB"
+            },
+            {
+              "signature": 6164,
+              "version": "252.28539.162.0-DB"
+            },
+            {
+              "signature": 6165,
+              "version": "253.33813.116.0-DB"
+            },
+            {
+              "signature": 6166,
+              "version": "253.33813.116.0-DB"
+            },
+            {
+              "signature": 6167,
+              "version": "261.27258.165.0-DB"
+            },
+            {
+              "signature": 6168,
+              "version": "261.27258.165.0-DB"
+            },
+            {
+              "signature": 6169,
+              "version": "262.13037.17.0-DB"
+            },
+            {
+              "signature": 6170,
+              "version": "262.13037.17.0-DB"
+            },
+            {
+              "signature": 6171,
+              "version": "263.8311.197.0-DB"
+            },
+            {
+              "signature": 6172,
+              "version": "263.8311.197.0-DB"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "DataGrip",
+          "signatures": {
+            "6163": {
+              "signature": 6163,
+              "product": {
+                "id": 5621,
+                "name": "DataGrip"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "DataGrip 2025.2 (User)",
+              "methods": {}
+            },
+            "6164": {
+              "signature": 6164,
+              "product": {
+                "id": 5621,
+                "name": "DataGrip"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "DataGrip 2025.2",
+              "methods": {}
+            },
+            "6165": {
+              "signature": 6165,
+              "product": {
+                "id": 5621,
+                "name": "DataGrip"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "DataGrip 2025.3 (User)",
+              "methods": {}
+            },
+            "6166": {
+              "signature": 6166,
+              "product": {
+                "id": 5621,
+                "name": "DataGrip"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "DataGrip 2025.3",
+              "methods": {}
+            },
+            "6167": {
+              "signature": 6167,
+              "product": {
+                "id": 5621,
+                "name": "DataGrip"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "DataGrip 2026.1 (User)",
+              "methods": {}
+            },
+            "6168": {
+              "signature": 6168,
+              "product": {
+                "id": 5621,
+                "name": "DataGrip"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "DataGrip 2026.1",
+              "methods": {}
+            },
+            "6169": {
+              "signature": 6169,
+              "product": {
+                "id": 5621,
+                "name": "DataGrip"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "DataGrip 2026.2 (User)",
+              "methods": {}
+            },
+            "6170": {
+              "signature": 6170,
+              "product": {
+                "id": 5621,
+                "name": "DataGrip"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "DataGrip 2026.2",
+              "methods": {}
+            },
+            "6171": {
+              "signature": 6171,
+              "product": {
+                "id": 5621,
+                "name": "DataGrip"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "DataGrip 2026.3 (User)",
+              "methods": {}
+            },
+            "6172": {
+              "signature": 6172,
+              "product": {
+                "id": 5621,
+                "name": "DataGrip"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "DataGrip 2026.3",
+              "methods": {}
+            }
+          }
+        },
+        "5622": {
+          "id": 5622,
+          "tested_points": [
+            {
+              "signature": 6173,
+              "version": "1.9.3"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "VideoKidnapper",
+          "signatures": {
+            "6173": {
+              "signature": 6173,
+              "product": {
+                "id": 5622,
+                "name": "VideoKidnapper"
+              },
+              "vendor": {
+                "id": 3527,
+                "name": "AES256Afro"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "VideoKidnapper",
+              "methods": {}
+            }
+          }
+        },
+        "5623": {
+          "id": 5623,
+          "tested_points": [
+            {
+              "signature": 6174,
+              "version": "252.28539.163.0-DS"
+            },
+            {
+              "signature": 6175,
+              "version": "252.28539.163.0-DS"
+            },
+            {
+              "signature": 6176,
+              "version": "253.33813.117.0-DS"
+            },
+            {
+              "signature": 6177,
+              "version": "253.33813.117.0-DS"
+            },
+            {
+              "signature": 6178,
+              "version": "261.27258.166.0-DS"
+            },
+            {
+              "signature": 6179,
+              "version": "261.27258.166.0-DS"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "DataSpell",
+          "signatures": {
+            "6174": {
+              "signature": 6174,
+              "product": {
+                "id": 5623,
+                "name": "DataSpell"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "DataSpell 2025.2 (User)",
+              "methods": {}
+            },
+            "6175": {
+              "signature": 6175,
+              "product": {
+                "id": 5623,
+                "name": "DataSpell"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "DataSpell 2025.2",
+              "methods": {}
+            },
+            "6176": {
+              "signature": 6176,
+              "product": {
+                "id": 5623,
+                "name": "DataSpell"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "DataSpell 2025.3 (User)",
+              "methods": {}
+            },
+            "6177": {
+              "signature": 6177,
+              "product": {
+                "id": 5623,
+                "name": "DataSpell"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "DataSpell 2025.3",
+              "methods": {}
+            },
+            "6178": {
+              "signature": 6178,
+              "product": {
+                "id": 5623,
+                "name": "DataSpell"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "DataSpell 2026.1 (User)",
+              "methods": {}
+            },
+            "6179": {
+              "signature": 6179,
+              "product": {
+                "id": 5623,
+                "name": "DataSpell"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "DataSpell 2026.1",
+              "methods": {}
+            }
+          }
+        },
+        "5624": {
+          "id": 5624,
+          "tested_points": [
+            {
+              "signature": 6180,
+              "version": "4.1.9796.26818"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Dalux Desktop",
+          "signatures": {
+            "6180": {
+              "signature": 6180,
+              "product": {
+                "id": 5624,
+                "name": "Dalux Desktop"
+              },
+              "vendor": {
+                "id": 3528,
+                "name": "Dalux ApS"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "Dalux Desktop",
+              "methods": {}
+            }
+          }
+        },
+        "5625": {
+          "id": 5625,
+          "tested_points": [
+            {
+              "signature": 6181,
+              "version": "0.7.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "JustQuery",
+          "signatures": {
+            "6181": {
+              "signature": 6181,
+              "product": {
+                "id": 5625,
+                "name": "JustQuery"
+              },
+              "vendor": {
+                "id": 3529,
+                "name": "votinvv"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "JustQuery",
+              "methods": {}
+            }
+          }
+        },
+        "5626": {
+          "id": 5626,
+          "tested_points": [
+            {
+              "signature": 6182,
+              "version": "1.4.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "AvUpload",
+          "signatures": {
+            "6182": {
+              "signature": 6182,
+              "product": {
+                "id": 5626,
+                "name": "AvUpload"
+              },
+              "vendor": {
+                "id": 2992,
+                "name": "NASS e.K."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "AvUpload",
+              "methods": {}
+            }
+          }
+        },
+        "5628": {
+          "id": 5628,
+          "tested_points": [
+            {
+              "signature": 6184,
+              "version": "0.13.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "mdedit",
+          "signatures": {
+            "6184": {
+              "signature": 6184,
+              "product": {
+                "id": 5628,
+                "name": "mdedit"
+              },
+              "vendor": {
+                "id": 3530,
+                "name": "Lexandro's App Factory"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "mdedit",
+              "methods": {}
+            }
+          }
+        },
+        "5629": {
+          "id": 5629,
+          "tested_points": [
+            {
+              "signature": 6185,
+              "version": "4.1.3"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "TotalCare Address Lookup Tool",
+          "signatures": {
+            "6185": {
+              "signature": 6185,
+              "product": {
+                "id": 5629,
+                "name": "TotalCare Address Lookup Tool"
+              },
+              "vendor": {
+                "id": 3531,
+                "name": "TotalCare Central Florida, LLC"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "TotalCare Address Lookup Tool",
+              "methods": {}
+            }
+          }
+        },
+        "5630": {
+          "id": 5630,
+          "tested_points": [
+            {
+              "signature": 6186,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Semanta Modeler",
+          "signatures": {
+            "6186": {
+              "signature": 6186,
+              "product": {
+                "id": 5630,
+                "name": "Semanta Modeler"
+              },
+              "vendor": {
+                "id": 3532,
+                "name": "COAS, your partner in computer aided services"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Semanta Modeler",
+              "methods": {}
+            }
+          }
+        },
+        "5631": {
+          "id": 5631,
+          "tested_points": [
+            {
+              "signature": 6188,
+              "version": "0.2.4.0+f5312021e83bae7ae6891fb9975d3b8d31917d4d"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Quick Shell",
+          "signatures": {
+            "6188": {
+              "signature": 6188,
+              "product": {
+                "id": 5631,
+                "name": "Quick Shell"
+              },
+              "vendor": {
+                "id": 2335,
+                "name": "Tony Thompson"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Quick Shell",
+              "methods": {}
+            }
+          }
+        },
+        "5632": {
+          "id": 5632,
+          "tested_points": [
+            {
+              "signature": 6189,
+              "version": "4.8.1.4"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "RVTools",
+          "signatures": {
+            "6189": {
+              "signature": 6189,
+              "product": {
+                "id": 5632,
+                "name": "RVTools"
+              },
+              "vendor": {
+                "id": 196,
+                "name": "Dell Inc."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "RVTools",
+              "methods": {}
+            }
+          }
+        },
+        "5634": {
+          "id": 5634,
+          "tested_points": [
+            {
+              "signature": 6191,
+              "version": "2.2.10"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "TruthID",
+          "signatures": {
+            "6191": {
+              "signature": 6191,
+              "product": {
+                "id": 5634,
+                "name": "TruthID"
+              },
+              "vendor": {
+                "id": 3533,
+                "name": "masterlxz"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "TruthID",
+              "methods": {}
+            }
+          }
+        },
+        "5635": {
+          "id": 5635,
+          "tested_points": [
+            {
+              "signature": 6192,
+              "version": "0.6.2+c5076d63ef3bd6a9d5300cb8443ca968c76bb745"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Omnigit",
+          "signatures": {
+            "6192": {
+              "signature": 6192,
+              "product": {
+                "id": 5635,
+                "name": "Omnigit"
+              },
+              "vendor": {
+                "id": 3534,
+                "name": "Polemus"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Omnigit",
+              "methods": {}
+            }
+          }
+        },
+        "5636": {
+          "id": 5636,
+          "tested_points": [
+            {
+              "signature": 6193,
+              "version": "3.1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "AptiStockX",
+          "signatures": {
+            "6193": {
+              "signature": 6193,
+              "product": {
+                "id": 5636,
+                "name": "AptiStockX"
+              },
+              "vendor": {
+                "id": 3535,
+                "name": "AptiStock LLC"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "AptiStockX",
+              "methods": {}
+            }
+          }
+        },
+        "5637": {
+          "id": 5637,
+          "tested_points": [
+            {
+              "signature": 6195,
+              "version": "0.11.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Amader Bangla Keyboard",
+          "signatures": {
+            "6195": {
+              "signature": 6195,
+              "product": {
+                "id": 5637,
+                "name": "Amader Bangla Keyboard"
+              },
+              "vendor": {
+                "id": 3536,
+                "name": "WindowsBanglaKeyboard"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Amader Bangla Keyboard",
+              "methods": {}
+            }
+          }
+        },
+        "5640": {
+          "id": 5640,
+          "tested_points": [
+            {
+              "signature": 6202,
+              "version": "1.2.0+7a87c63290ed83af19a22cb4cc65558439f2eade"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Darshan Player",
+          "signatures": {
+            "6202": {
+              "signature": 6202,
+              "product": {
+                "id": 5640,
+                "name": "Darshan Player"
+              },
+              "vendor": {
+                "id": 3539,
+                "name": "Ujjwal Dadhich"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Darshan Player",
+              "methods": {}
+            }
+          }
+        },
+        "5641": {
+          "id": 5641,
+          "tested_points": [
+            {
+              "signature": 6203,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Power Translate",
+          "signatures": {
+            "6203": {
+              "signature": 6203,
+              "product": {
+                "id": 5641,
+                "name": "Power Translate"
+              },
+              "vendor": {
+                "id": 3540,
+                "name": "CN=4B22C9A6-04CC-4DE0-A7BE-ED219F6F2DA2"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Power Translate",
+              "methods": {}
+            }
+          }
+        },
+        "5642": {
+          "id": 5642,
+          "tested_points": [
+            {
+              "signature": 6204,
+              "version": "252.28238.6.0-GW"
+            },
+            {
+              "signature": 6205,
+              "version": "252.28238.6.0-GW"
+            },
+            {
+              "signature": 6206,
+              "version": "253.30387.104.0-GW"
+            },
+            {
+              "signature": 6207,
+              "version": "253.30387.104.0-GW"
+            },
+            {
+              "signature": 6208,
+              "version": "262.11879.99.0-GW"
+            },
+            {
+              "signature": 6209,
+              "version": "261.25134.98.0-GW"
+            },
+            {
+              "signature": 6210,
+              "version": "262.11879.99.0-GW"
+            },
+            {
+              "signature": 6211,
+              "version": "262.11879.99.0-GW"
+            },
+            {
+              "signature": 6212,
+              "version": "263.8311.151.0-GW"
+            },
+            {
+              "signature": 6213,
+              "version": "263.8311.151.0-GW"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "JetBrains Gateway",
+          "signatures": {
+            "6204": {
+              "signature": 6204,
+              "product": {
+                "id": 5642,
+                "name": "JetBrains Gateway"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains Gateway 2025.2 (User)",
+              "methods": {}
+            },
+            "6205": {
+              "signature": 6205,
+              "product": {
+                "id": 5642,
+                "name": "JetBrains Gateway"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains Gateway 2025.2",
+              "methods": {}
+            },
+            "6206": {
+              "signature": 6206,
+              "product": {
+                "id": 5642,
+                "name": "JetBrains Gateway"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains Gateway 2025.3 (User)",
+              "methods": {}
+            },
+            "6207": {
+              "signature": 6207,
+              "product": {
+                "id": 5642,
+                "name": "JetBrains Gateway"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains Gateway 2025.3",
+              "methods": {}
+            },
+            "6208": {
+              "signature": 6208,
+              "product": {
+                "id": 5642,
+                "name": "JetBrains Gateway"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains Gateway 2026.1 (User)",
+              "methods": {}
+            },
+            "6209": {
+              "signature": 6209,
+              "product": {
+                "id": 5642,
+                "name": "JetBrains Gateway"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains Gateway 2026.1",
+              "methods": {}
+            },
+            "6210": {
+              "signature": 6210,
+              "product": {
+                "id": 5642,
+                "name": "JetBrains Gateway"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains Gateway 2026.2 (User)",
+              "methods": {}
+            },
+            "6211": {
+              "signature": 6211,
+              "product": {
+                "id": 5642,
+                "name": "JetBrains Gateway"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains Gateway 2026.2",
+              "methods": {}
+            },
+            "6212": {
+              "signature": 6212,
+              "product": {
+                "id": 5642,
+                "name": "JetBrains Gateway"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains Gateway 2026.3 (User)",
+              "methods": {}
+            },
+            "6213": {
+              "signature": 6213,
+              "product": {
+                "id": 5642,
+                "name": "JetBrains Gateway"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains Gateway 2026.3",
+              "methods": {}
+            }
+          }
+        },
+        "5643": {
+          "id": 5643,
+          "tested_points": [
+            {
+              "signature": 6214,
+              "version": "0.0.1.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "NBA Command Palette Extension",
+          "signatures": {
+            "6214": {
+              "signature": 6214,
+              "product": {
+                "id": 5643,
+                "name": "NBA Command Palette Extension"
+              },
+              "vendor": {
+                "id": 3541,
+                "name": "joadoumie"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "NBA Command Palette Extension",
+              "methods": {}
+            }
+          }
+        },
+        "5644": {
+          "id": 5644,
+          "tested_points": [
+            {
+              "signature": 6215,
+              "version": "26.0.2"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "GrappleHook",
+          "signatures": {
+            "6215": {
+              "signature": 6215,
+              "product": {
+                "id": 5644,
+                "name": "GrappleHook"
+              },
+              "vendor": {
+                "id": 3542,
+                "name": "grapplerobotics"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "GrappleHook",
+              "methods": {}
+            }
+          }
+        },
+        "5645": {
+          "id": 5645,
+          "tested_points": [
+            {
+              "signature": 6216,
+              "version": "0.3.4"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Activity",
+          "signatures": {
+            "6216": {
+              "signature": 6216,
+              "product": {
+                "id": 5645,
+                "name": "Activity"
+              },
+              "vendor": {
+                "id": 3543,
+                "name": "Drrakendu78"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Activity",
+              "methods": {}
+            }
+          }
+        },
+        "5647": {
+          "id": 5647,
+          "tested_points": [
+            {
+              "signature": 6218,
+              "version": "0.3.2"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "WinLux",
+          "signatures": {
+            "6218": {
+              "signature": 6218,
+              "product": {
+                "id": 5647,
+                "name": "WinLux"
+              },
+              "vendor": {
+                "id": 3545,
+                "name": "Lparksi"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "WinLux",
+              "methods": {}
+            }
+          }
+        },
+        "5649": {
+          "id": 5649,
+          "tested_points": [
+            {
+              "signature": 6220,
+              "version": "0.15.4"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Quillpane",
+          "signatures": {
+            "6220": {
+              "signature": 6220,
+              "product": {
+                "id": 5649,
+                "name": "Quillpane"
+              },
+              "vendor": {
+                "id": 3547,
+                "name": "Shreyam Adhikari"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Quillpane",
+              "methods": {}
+            }
+          }
+        },
+        "5650": {
+          "id": 5650,
+          "tested_points": [
+            {
+              "signature": 6221,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "OnvifLib.Gui",
+          "signatures": {
+            "6221": {
+              "signature": 6221,
+              "product": {
+                "id": 5650,
+                "name": "OnvifLib.Gui"
+              },
+              "vendor": {
+                "id": 3548,
+                "name": "treealarm"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "OnvifLib.Gui",
+              "methods": {}
+            }
+          }
+        },
+        "5651": {
+          "id": 5651,
+          "tested_points": [
+            {
+              "signature": 6222,
+              "version": "1.0.0+4b757fa6a8247242a8bd3f7e6c92dec16f9f01cd"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "SoundGeek",
+          "signatures": {
+            "6222": {
+              "signature": 6222,
+              "product": {
+                "id": 5651,
+                "name": "SoundGeek"
+              },
+              "vendor": {
+                "id": 3448,
+                "name": "TechyGeeksHome"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "SoundGeek",
+              "methods": {}
+            }
+          }
+        },
+        "5652": {
+          "id": 5652,
+          "tested_points": [
+            {
+              "signature": 6223,
+              "version": "1.0.1+1e78b5619711ecce16eb275109134e6eb83fff88"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "CutGeek",
+          "signatures": {
+            "6223": {
+              "signature": 6223,
+              "product": {
+                "id": 5652,
+                "name": "CutGeek"
+              },
+              "vendor": {
+                "id": 3448,
+                "name": "TechyGeeksHome"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "CutGeek",
+              "methods": {}
+            }
+          }
+        },
+        "5653": {
+          "id": 5653,
+          "tested_points": [
+            {
+              "signature": 6224,
+              "version": "3.5.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Nepali Date Widget",
+          "signatures": {
+            "6224": {
+              "signature": 6224,
+              "product": {
+                "id": 5653,
+                "name": "Nepali Date Widget"
+              },
+              "vendor": {
+                "id": 3549,
+                "name": "Aayush"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Nepali Date Widget",
+              "methods": {}
+            }
+          }
+        },
+        "5654": {
+          "id": 5654,
+          "tested_points": [
+            {
+              "signature": 6225,
+              "version": "1.3.2"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "btText",
+          "signatures": {
+            "6225": {
+              "signature": 6225,
+              "product": {
+                "id": 5654,
+                "name": "btText"
+              },
+              "vendor": {
+                "id": 3550,
+                "name": "Adrian Kurz"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "btText",
+              "methods": {}
+            }
+          }
+        },
+        "5656": {
+          "id": 5656,
+          "tested_points": [
+            {
+              "signature": 6227,
+              "version": "1.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Multi Screen Recorder",
+          "signatures": {
+            "6227": {
+              "signature": 6227,
+              "product": {
+                "id": 5656,
+                "name": "Multi Screen Recorder"
+              },
+              "vendor": {
+                "id": 3552,
+                "name": "doanduc"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Multi Screen Recorder",
+              "methods": {}
+            }
+          }
+        },
+        "5657": {
+          "id": 5657,
+          "tested_points": [
+            {
+              "signature": 6228,
+              "version": "1.0.3"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Elevated Launcher",
+          "signatures": {
+            "6228": {
+              "signature": 6228,
+              "product": {
+                "id": 5657,
+                "name": "Elevated Launcher"
+              },
+              "vendor": {
+                "id": 2290,
+                "name": "roob-p"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Elevated Launcher",
+              "methods": {}
+            }
+          }
+        },
+        "5658": {
+          "id": 5658,
+          "tested_points": [
+            {
+              "signature": 6229,
+              "version": "2.2.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "MDViewer+ for Windows",
+          "signatures": {
+            "6229": {
+              "signature": 6229,
+              "product": {
+                "id": 5658,
+                "name": "MDViewer+ for Windows"
+              },
+              "vendor": {
+                "id": 3553,
+                "name": "Torsten Mahr"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "MDViewer+ for Windows",
+              "methods": {}
+            }
+          }
+        },
+        "5659": {
+          "id": 5659,
+          "tested_points": [
+            {
+              "signature": 6230,
+              "version": "1.0.1+0631eebcddc39989adc9337af99c6e30fa9c3cd0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Archura Windrop",
+          "signatures": {
+            "6230": {
+              "signature": 6230,
+              "product": {
+                "id": 5659,
+                "name": "Archura Windrop"
+              },
+              "vendor": {
+                "id": 3554,
+                "name": "Archura"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Archura Windrop",
+              "methods": {}
+            }
+          }
+        },
+        "5660": {
+          "id": 5660,
+          "tested_points": [
+            {
+              "signature": 5894,
+              "version": "2.40.0.1044"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "TrendAI Vision One Secure Access",
+          "signatures": {
+            "5894": {
+              "signature": 5894,
+              "product": {
+                "id": 5660,
+                "name": "TrendAI Vision One Secure Access"
+              },
+              "vendor": {
+                "id": 148,
+                "name": "Trend Micro, Inc."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "TrendAI Vision One Secure Access",
+              "methods": {}
+            }
+          }
+        },
+        "5661": {
+          "id": 5661,
+          "tested_points": [
+            {
+              "signature": 6231,
+              "version": "1.3.0+0aca48d5b96a108d2477f4c06183d054f33cf628"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Muralis",
+          "signatures": {
+            "6231": {
+              "signature": 6231,
+              "product": {
+                "id": 5661,
+                "name": "Muralis"
+              },
+              "vendor": {
+                "id": 3555,
+                "name": "Aetherishq"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Muralis",
+              "methods": {}
+            }
+          }
+        },
+        "5662": {
+          "id": 5662,
+          "tested_points": [
+            {
+              "signature": 6232,
+              "version": "1.4.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "BongoCat Todo",
+          "signatures": {
+            "6232": {
+              "signature": 6232,
+              "product": {
+                "id": 5662,
+                "name": "BongoCat Todo"
+              },
+              "vendor": {
+                "id": 3556,
+                "name": "ChHsiching"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "BongoCat Todo",
+              "methods": {}
+            }
+          }
+        },
+        "5663": {
+          "id": 5663,
+          "tested_points": [
+            {
+              "signature": 6233,
+              "version": "1.3.18.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "APRSNET Desktop",
+          "signatures": {
+            "6233": {
+              "signature": 6233,
+              "product": {
+                "id": 5663,
+                "name": "APRSNET Desktop"
+              },
+              "vendor": {
+                "id": 3557,
+                "name": "Daren Loxley 2E0LXY"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "APRSNET Desktop",
+              "methods": {}
+            }
+          }
+        },
+        "5664": {
+          "id": 5664,
+          "tested_points": [
+            {
+              "signature": 6234,
+              "version": "252.28539.165.0-GO"
+            },
+            {
+              "signature": 6235,
+              "version": "252.28539.165.0-GO"
+            },
+            {
+              "signature": 6236,
+              "version": "253.33813.119.0-GO"
+            },
+            {
+              "signature": 6237,
+              "version": "253.33813.119.0-GO"
+            },
+            {
+              "signature": 6238,
+              "version": "261.27258.168.0-GO"
+            },
+            {
+              "signature": 6239,
+              "version": "261.27258.168.0-GO"
+            },
+            {
+              "signature": 6240,
+              "version": "262.13037.27.0-GO"
+            },
+            {
+              "signature": 6241,
+              "version": "262.13037.27.0-GO"
+            },
+            {
+              "signature": 6242,
+              "version": "263.8311.214.0-GO"
+            },
+            {
+              "signature": 6243,
+              "version": "263.8311.214.0-GO"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "GoLand",
+          "signatures": {
+            "6234": {
+              "signature": 6234,
+              "product": {
+                "id": 5664,
+                "name": "GoLand"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "GoLand 2025.2 (User)",
+              "methods": {}
+            },
+            "6235": {
+              "signature": 6235,
+              "product": {
+                "id": 5664,
+                "name": "GoLand"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "GoLand 2025.2",
+              "methods": {}
+            },
+            "6236": {
+              "signature": 6236,
+              "product": {
+                "id": 5664,
+                "name": "GoLand"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "GoLand 2025.3 (User)",
+              "methods": {}
+            },
+            "6237": {
+              "signature": 6237,
+              "product": {
+                "id": 5664,
+                "name": "GoLand"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "GoLand 2025.3",
+              "methods": {}
+            },
+            "6238": {
+              "signature": 6238,
+              "product": {
+                "id": 5664,
+                "name": "GoLand"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "GoLand 2026.1 (User)",
+              "methods": {}
+            },
+            "6239": {
+              "signature": 6239,
+              "product": {
+                "id": 5664,
+                "name": "GoLand"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "GoLand 2026.1",
+              "methods": {}
+            },
+            "6240": {
+              "signature": 6240,
+              "product": {
+                "id": 5664,
+                "name": "GoLand"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "GoLand 2026.2 (User)",
+              "methods": {}
+            },
+            "6241": {
+              "signature": 6241,
+              "product": {
+                "id": 5664,
+                "name": "GoLand"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "GoLand 2026.2",
+              "methods": {}
+            },
+            "6242": {
+              "signature": 6242,
+              "product": {
+                "id": 5664,
+                "name": "GoLand"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "GoLand 2026.3 (User)",
+              "methods": {}
+            },
+            "6243": {
+              "signature": 6243,
+              "product": {
+                "id": 5664,
+                "name": "GoLand"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "GoLand 2026.3",
+              "methods": {}
+            }
+          }
+        },
+        "5666": {
+          "id": 5666,
+          "tested_points": [
+            {
+              "signature": 6245,
+              "version": "0.1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "TaseDeck",
+          "signatures": {
+            "6245": {
+              "signature": 6245,
+              "product": {
+                "id": 5666,
+                "name": "TaseDeck"
+              },
+              "vendor": {
+                "id": 3559,
+                "name": "limboprog"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "TaseDeck",
+              "methods": {}
+            }
+          }
+        },
+        "5667": {
+          "id": 5667,
+          "tested_points": [
+            {
+              "signature": 6246,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Markets Extension for Command Palette",
+          "signatures": {
+            "6246": {
+              "signature": 6246,
+              "product": {
+                "id": 5667,
+                "name": "Markets Extension for Command Palette"
+              },
+              "vendor": {
+                "id": 3443,
+                "name": "Costa Fotiadis"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Markets Extension for Command Palette",
+              "methods": {}
+            }
+          }
+        },
+        "5668": {
+          "id": 5668,
+          "tested_points": [
+            {
+              "signature": 6247,
+              "version": "263.8311.205.0-RD"
+            },
+            {
+              "signature": 6248,
+              "version": "263.8311.205.0-RD"
+            },
+            {
+              "signature": 6249,
+              "version": "262.12573.64.0-RD"
+            },
+            {
+              "signature": 6250,
+              "version": "262.12573.64.0-RD"
+            },
+            {
+              "signature": 6251,
+              "version": "261.27258.175.0-RD"
+            },
+            {
+              "signature": 6252,
+              "version": "261.27258.175.0-RD"
+            },
+            {
+              "signature": 6254,
+              "version": "253.33813.126.0-RD"
+            },
+            {
+              "signature": 6255,
+              "version": "253.33813.126.0-RD"
+            },
+            {
+              "signature": 6256,
+              "version": "252.28539.172.0-RD"
+            },
+            {
+              "signature": 6257,
+              "version": "252.28539.172.0-RD"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "JetBrains Rider",
+          "signatures": {
+            "6247": {
+              "signature": 6247,
+              "product": {
+                "id": 5668,
+                "name": "JetBrains Rider"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains Rider 2026.3",
+              "methods": {}
+            },
+            "6248": {
+              "signature": 6248,
+              "product": {
+                "id": 5668,
+                "name": "JetBrains Rider"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains Rider 2026.3 (User)",
+              "methods": {}
+            },
+            "6249": {
+              "signature": 6249,
+              "product": {
+                "id": 5668,
+                "name": "JetBrains Rider"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains Rider 2026.2",
+              "methods": {}
+            },
+            "6250": {
+              "signature": 6250,
+              "product": {
+                "id": 5668,
+                "name": "JetBrains Rider"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains Rider 2026.2 (User)",
+              "methods": {}
+            },
+            "6251": {
+              "signature": 6251,
+              "product": {
+                "id": 5668,
+                "name": "JetBrains Rider"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains Rider 2026.1",
+              "methods": {}
+            },
+            "6252": {
+              "signature": 6252,
+              "product": {
+                "id": 5668,
+                "name": "JetBrains Rider"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains Rider 2026.1 (User)",
+              "methods": {}
+            },
+            "6254": {
+              "signature": 6254,
+              "product": {
+                "id": 5668,
+                "name": "JetBrains Rider"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains Rider 2025.3",
+              "methods": {}
+            },
+            "6255": {
+              "signature": 6255,
+              "product": {
+                "id": 5668,
+                "name": "JetBrains Rider"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains Rider 2025.3 (User)",
+              "methods": {}
+            },
+            "6256": {
+              "signature": 6256,
+              "product": {
+                "id": 5668,
+                "name": "JetBrains Rider"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains Rider 2025.2",
+              "methods": {}
+            },
+            "6257": {
+              "signature": 6257,
+              "product": {
+                "id": 5668,
+                "name": "JetBrains Rider"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains Rider 2025.2 (User)",
+              "methods": {}
+            }
+          }
+        },
+        "5669": {
+          "id": 5669,
+          "tested_points": [
+            {
+              "signature": 6253,
+              "version": "V1.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Keyboard Cleaner",
+          "signatures": {
+            "6253": {
+              "signature": 6253,
+              "product": {
+                "id": 5669,
+                "name": "Keyboard Cleaner"
+              },
+              "vendor": {
+                "id": 3560,
+                "name": "Naplon_"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Keyboard Cleaner",
               "methods": {}
             }
           }
@@ -222484,6 +236042,10 @@ SUPPORT_CHARTS = {
               "version": "25.1.0.6239"
             },
             {
+              "signature": 5935,
+              "version": "26.4.0.12714"
+            },
+            {
               "signature": 771,
               "version": "11.4.2"
             },
@@ -223006,6 +236568,26 @@ SUPPORT_CHARTS = {
                   }
                 }
               }
+            },
+            "5935": {
+              "signature": 5935,
+              "product": {
+                "id": 763,
+                "name": "Snagit"
+              },
+              "vendor": {
+                "id": 518,
+                "name": "TechSmith Corporation"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "Snagit",
+              "methods": {}
             },
             "771": {
               "signature": 771,
@@ -224583,6 +238165,10 @@ SUPPORT_CHARTS = {
               "version": "161.0"
             },
             {
+              "signature": 3023,
+              "version": "162.0"
+            },
+            {
               "signature": 813,
               "version": "24.5.0"
             },
@@ -224723,6 +238309,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 813,
               "version": "161.0"
+            },
+            {
+              "signature": 813,
+              "version": "162.0"
             }
           ],
           "labels": [],
@@ -237465,6 +251055,66 @@ SUPPORT_CHARTS = {
             }
           }
         },
+        "5412": {
+          "id": 5412,
+          "tested_points": [
+            {
+              "signature": 5892,
+              "version": "14.0.21127"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "TrendAI Apex One Security Agent",
+          "signatures": {
+            "5892": {
+              "signature": 5892,
+              "product": {
+                "id": 5412,
+                "name": "TrendAI Apex One Security Agent"
+              },
+              "vendor": {
+                "id": 148,
+                "name": "Trend Micro, Inc."
+              },
+              "categories": {
+                "11": {
+                  "id": 11,
+                  "name": "DATA_LOSS_PREVENTION"
+                },
+                "4": {
+                  "id": 4,
+                  "name": "ANTIPHISHING"
+                },
+                "5": {
+                  "id": 5,
+                  "name": "ANTIMALWARE"
+                },
+                "7": {
+                  "id": 7,
+                  "name": "FIREWALL"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "TrendAI Apex One Security Agent",
+              "methods": {
+                "constant": {
+                  "103": {
+                    "id": 103,
+                    "code": -11,
+                    "name": "TerminateProcesses"
+                  }
+                },
+                "local": {
+                  "1000": {
+                    "id": 1000,
+                    "name": "GetRealTimeProtectionState"
+                  }
+                }
+              }
+            }
+          }
+        },
         "610": {
           "id": 610,
           "tested_points": [
@@ -239105,6 +252755,18 @@ SUPPORT_CHARTS = {
               "signature": 1103,
               "version": "1512.2611.3032.0",
               "release": "Preview"
+            },
+            {
+              "signature": 1103,
+              "version": "1512.2611.3032.0"
+            },
+            {
+              "signature": 1103,
+              "version": "1407.2611.3012.0"
+            },
+            {
+              "signature": 1103,
+              "version": "1506.2611.3012.0"
             }
           ],
           "labels": [],
@@ -260024,6 +273686,32 @@ SUPPORT_CHARTS = {
                     },
                     "name": "TerminateProcesses"
                   },
+                  "104": {
+                    "id": 104,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "main": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "directories": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetInstallationDirectories"
+                  },
                   "108": {
                     "id": 108,
                     "meta_data": {
@@ -262575,6 +276263,40 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "Orayo",
+              "methods": {}
+            }
+          }
+        },
+        "5612": {
+          "id": 5612,
+          "tested_points": [
+            {
+              "signature": 6154,
+              "version": "8.4.15.14706"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "CyberGhost VPN",
+          "signatures": {
+            "6154": {
+              "signature": 6154,
+              "product": {
+                "id": 5612,
+                "name": "CyberGhost VPN"
+              },
+              "vendor": {
+                "id": 574,
+                "name": "CyberGhost S.R.L."
+              },
+              "categories": {
+                "13": {
+                  "id": 13,
+                  "name": "VPN_CLIENT"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "CyberGhost VPN 8",
               "methods": {}
             }
           }
@@ -265478,7 +279200,12 @@ SUPPORT_CHARTS = {
         },
         "5411": {
           "id": 5411,
-          "tested_points": [],
+          "tested_points": [
+            {
+              "signature": 5891,
+              "version": "2.0.0.0"
+            }
+          ],
           "labels": [],
           "languages": [],
           "name": "Rancher Desktop",
@@ -265501,6 +279228,40 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "Rancher Desktop",
+              "methods": {}
+            }
+          }
+        },
+        "5619": {
+          "id": 5619,
+          "tested_points": [
+            {
+              "signature": 6161,
+              "version": "0.0.27"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Herdr Sandbox",
+          "signatures": {
+            "6161": {
+              "signature": 6161,
+              "product": {
+                "id": 5619,
+                "name": "Herdr Sandbox"
+              },
+              "vendor": {
+                "id": 3525,
+                "name": "hdosys"
+              },
+              "categories": {
+                "14": {
+                  "id": 14,
+                  "name": "VIRTUAL_MACHINE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Herdr Sandbox",
               "methods": {}
             }
           }
@@ -277886,6 +291647,10 @@ SUPPORT_CHARTS = {
               "version": "26304.1207.5384.858"
             },
             {
+              "signature": 3797,
+              "version": "26304.1215.5447.8183"
+            },
+            {
               "signature": 3799,
               "version": "24060.3102.2733.5911"
             },
@@ -284708,6 +298473,74 @@ SUPPORT_CHARTS = {
             }
           }
         },
+        "5416": {
+          "id": 5416,
+          "tested_points": [
+            {
+              "signature": 5896,
+              "version": "3.8.10"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Remio Host",
+          "signatures": {
+            "5896": {
+              "signature": 5896,
+              "product": {
+                "id": 5416,
+                "name": "Remio Host"
+              },
+              "vendor": {
+                "id": 3364,
+                "name": "Remio"
+              },
+              "categories": {
+                "16": {
+                  "id": 16,
+                  "name": "REMOTE_CONTROL"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Remio Host",
+              "methods": {}
+            }
+          }
+        },
+        "5480": {
+          "id": 5480,
+          "tested_points": [
+            {
+              "signature": 5988,
+              "version": "2.32.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Rustty",
+          "signatures": {
+            "5988": {
+              "signature": 5988,
+              "product": {
+                "id": 5480,
+                "name": "Rustty"
+              },
+              "vendor": {
+                "id": 3411,
+                "name": "rustty"
+              },
+              "categories": {
+                "16": {
+                  "id": 16,
+                  "name": "REMOTE_CONTROL"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Rustty",
+              "methods": {}
+            }
+          }
+        },
         "774": {
           "id": 774,
           "tested_points": [
@@ -287470,6 +301303,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 5628,
               "version": "2.0.0"
+            },
+            {
+              "signature": 6106,
+              "version": "1.3.4"
             }
           ],
           "labels": [],
@@ -287494,6 +301331,26 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "Minerva",
+              "methods": {}
+            },
+            "6106": {
+              "signature": 6106,
+              "product": {
+                "id": 5147,
+                "name": "Minerva"
+              },
+              "vendor": {
+                "id": 3146,
+                "name": "minerva-archive"
+              },
+              "categories": {
+                "17": {
+                  "id": 17,
+                  "name": "P2PA"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "Minerva Machine-Wide",
               "methods": {}
             }
           }
@@ -287754,6 +301611,44 @@ SUPPORT_CHARTS = {
             }
           }
         },
+        "5502": {
+          "id": 5502,
+          "tested_points": [
+            {
+              "signature": 6033,
+              "version": "1.7.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "I2PChat TUI",
+          "signatures": {
+            "6033": {
+              "signature": 6033,
+              "product": {
+                "id": 5502,
+                "name": "I2PChat TUI"
+              },
+              "vendor": {
+                "id": 3429,
+                "name": "MetanoicArmor"
+              },
+              "categories": {
+                "17": {
+                  "id": 17,
+                  "name": "P2PA"
+                },
+                "8": {
+                  "id": 8,
+                  "name": "MESSENGER"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "I2PChat TUI",
+              "methods": {}
+            }
+          }
+        },
         "56": {
           "id": 56,
           "tested_points": [
@@ -287802,6 +301697,40 @@ SUPPORT_CHARTS = {
                   }
                 }
               }
+            }
+          }
+        },
+        "5603": {
+          "id": 5603,
+          "tested_points": [
+            {
+              "signature": 6145,
+              "version": "0.3.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "TorrentOxide",
+          "signatures": {
+            "6145": {
+              "signature": 6145,
+              "product": {
+                "id": 5603,
+                "name": "TorrentOxide"
+              },
+              "vendor": {
+                "id": 3513,
+                "name": "TorrentOxide"
+              },
+              "categories": {
+                "17": {
+                  "id": 17,
+                  "name": "P2PA"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "TorrentOxide",
+              "methods": {}
             }
           }
         },
@@ -291977,6 +305906,10 @@ SUPPORT_CHARTS = {
               "version": "26304.1207.5384.858"
             },
             {
+              "signature": 3797,
+              "version": "26304.1215.5447.8183"
+            },
+            {
               "signature": 3799,
               "version": "24060.3102.2733.5911"
             },
@@ -295112,6 +309045,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 3268,
               "version": "46.11.0.36194"
+            },
+            {
+              "signature": 3268,
+              "version": "46.12.0.36362"
             },
             {
               "signature": 3817,
@@ -298602,6 +312539,40 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "FreifunkMeet",
+              "methods": {}
+            }
+          }
+        },
+        "5580": {
+          "id": 5580,
+          "tested_points": [
+            {
+              "signature": 6117,
+              "version": "0.6.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Hiroba",
+          "signatures": {
+            "6117": {
+              "signature": 6117,
+              "product": {
+                "id": 5580,
+                "name": "Hiroba"
+              },
+              "vendor": {
+                "id": 3493,
+                "name": "Ludo Technologies"
+              },
+              "categories": {
+                "18": {
+                  "id": 18,
+                  "name": "WEB_CONFERENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Hiroba",
               "methods": {}
             }
           }
@@ -303243,7 +317214,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "Jerry - Das Schachprogramm",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             }
           }
         },
@@ -303782,6 +317810,992 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "knetwalk",
+              "methods": {}
+            }
+          }
+        },
+        "5418": {
+          "id": 5418,
+          "tested_points": [
+            {
+              "signature": 5898,
+              "version": "master"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "kshisen",
+          "signatures": {
+            "5898": {
+              "signature": 5898,
+              "product": {
+                "id": 5418,
+                "name": "kshisen"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "kshisen",
+              "methods": {}
+            }
+          }
+        },
+        "5425": {
+          "id": 5425,
+          "tested_points": [
+            {
+              "signature": 5905,
+              "version": "0.9.8"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "KPix",
+          "signatures": {
+            "5905": {
+              "signature": 5905,
+              "product": {
+                "id": 5425,
+                "name": "KPix"
+              },
+              "vendor": {
+                "id": 3372,
+                "name": "krush62"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "KPix",
+              "methods": {}
+            }
+          }
+        },
+        "5428": {
+          "id": 5428,
+          "tested_points": [
+            {
+              "signature": 5908,
+              "version": "master"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "kbounce",
+          "signatures": {
+            "5908": {
+              "signature": 5908,
+              "product": {
+                "id": 5428,
+                "name": "kbounce"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "kbounce",
+              "methods": {}
+            }
+          }
+        },
+        "5429": {
+          "id": 5429,
+          "tested_points": [
+            {
+              "signature": 5909,
+              "version": "master"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "picmi",
+          "signatures": {
+            "5909": {
+              "signature": 5909,
+              "product": {
+                "id": 5429,
+                "name": "picmi"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "picmi",
+              "methods": {}
+            }
+          }
+        },
+        "5430": {
+          "id": 5430,
+          "tested_points": [
+            {
+              "signature": 5910,
+              "version": "master"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "kblocks",
+          "signatures": {
+            "5910": {
+              "signature": 5910,
+              "product": {
+                "id": 5430,
+                "name": "kblocks"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "kblocks",
+              "methods": {}
+            }
+          }
+        },
+        "5445": {
+          "id": 5445,
+          "tested_points": [
+            {
+              "signature": 5925,
+              "version": "master"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "kdiamond",
+          "signatures": {
+            "5925": {
+              "signature": 5925,
+              "product": {
+                "id": 5445,
+                "name": "kdiamond"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "kdiamond",
+              "methods": {}
+            }
+          }
+        },
+        "5447": {
+          "id": 5447,
+          "tested_points": [
+            {
+              "signature": 5927,
+              "version": "master"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "bovo",
+          "signatures": {
+            "5927": {
+              "signature": 5927,
+              "product": {
+                "id": 5447,
+                "name": "bovo"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "bovo",
+              "methods": {}
+            }
+          }
+        },
+        "5454": {
+          "id": 5454,
+          "tested_points": [
+            {
+              "signature": 5934,
+              "version": "1.6.3.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Onyx Launcher",
+          "signatures": {
+            "5934": {
+              "signature": 5934,
+              "product": {
+                "id": 5454,
+                "name": "Onyx Launcher"
+              },
+              "vendor": {
+                "id": 3392,
+                "name": "Onyx Launcher contributors"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Onyx Launcher",
+              "methods": {}
+            }
+          }
+        },
+        "5456": {
+          "id": 5456,
+          "tested_points": [
+            {
+              "signature": 5937,
+              "version": "master"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "kollision",
+          "signatures": {
+            "5937": {
+              "signature": 5937,
+              "product": {
+                "id": 5456,
+                "name": "kollision"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "kollision",
+              "methods": {}
+            }
+          }
+        },
+        "5468": {
+          "id": 5468,
+          "tested_points": [
+            {
+              "signature": 5962,
+              "version": "master"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "klines",
+          "signatures": {
+            "5962": {
+              "signature": 5962,
+              "product": {
+                "id": 5468,
+                "name": "klines"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "klines",
+              "methods": {}
+            }
+          }
+        },
+        "5475": {
+          "id": 5475,
+          "tested_points": [
+            {
+              "signature": 5978,
+              "version": "1.6.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "ImeModePersistence",
+          "signatures": {
+            "5978": {
+              "signature": 5978,
+              "product": {
+                "id": 5475,
+                "name": "ImeModePersistence"
+              },
+              "vendor": {
+                "id": 3408,
+                "name": "mangokingTW"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "ImeModePersistence",
+              "methods": {}
+            }
+          }
+        },
+        "5478": {
+          "id": 5478,
+          "tested_points": [
+            {
+              "signature": 5983,
+              "version": "master"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "killbots",
+          "signatures": {
+            "5983": {
+              "signature": 5983,
+              "product": {
+                "id": 5478,
+                "name": "killbots"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "killbots",
+              "methods": {}
+            }
+          }
+        },
+        "5479": {
+          "id": 5479,
+          "tested_points": [
+            {
+              "signature": 5987,
+              "version": "master"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "bomber",
+          "signatures": {
+            "5987": {
+              "signature": 5987,
+              "product": {
+                "id": 5479,
+                "name": "bomber"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "bomber",
+              "methods": {}
+            }
+          }
+        },
+        "5495": {
+          "id": 5495,
+          "tested_points": [
+            {
+              "signature": 6023,
+              "version": "master"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "kblackbox",
+          "signatures": {
+            "6023": {
+              "signature": 6023,
+              "product": {
+                "id": 5495,
+                "name": "kblackbox"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "kblackbox",
+              "methods": {}
+            }
+          }
+        },
+        "5513": {
+          "id": 5513,
+          "tested_points": [
+            {
+              "signature": 6044,
+              "version": "master"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "lskat",
+          "signatures": {
+            "6044": {
+              "signature": 6044,
+              "product": {
+                "id": 5513,
+                "name": "lskat"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "lskat",
+              "methods": {}
+            }
+          }
+        },
+        "5514": {
+          "id": 5514,
+          "tested_points": [
+            {
+              "signature": 6045,
+              "version": "master"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "kspaceduel",
+          "signatures": {
+            "6045": {
+              "signature": 6045,
+              "product": {
+                "id": 5514,
+                "name": "kspaceduel"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "kspaceduel",
+              "methods": {}
+            }
+          }
+        },
+        "5528": {
+          "id": 5528,
+          "tested_points": [
+            {
+              "signature": 6059,
+              "version": "master"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "klickety",
+          "signatures": {
+            "6059": {
+              "signature": 6059,
+              "product": {
+                "id": 5528,
+                "name": "klickety"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "klickety",
+              "methods": {}
+            }
+          }
+        },
+        "5529": {
+          "id": 5529,
+          "tested_points": [
+            {
+              "signature": 6060,
+              "version": "master"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "kfourinline",
+          "signatures": {
+            "6060": {
+              "signature": 6060,
+              "product": {
+                "id": 5529,
+                "name": "kfourinline"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "kfourinline",
+              "methods": {}
+            }
+          }
+        },
+        "5538": {
+          "id": 5538,
+          "tested_points": [
+            {
+              "signature": 6071,
+              "version": "1.0.4.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Halky Launcher",
+          "signatures": {
+            "6071": {
+              "signature": 6071,
+              "product": {
+                "id": 5538,
+                "name": "Halky Launcher"
+              },
+              "vendor": {
+                "id": 3457,
+                "name": "HalkyLauncher"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Halky Launcher",
+              "methods": {}
+            }
+          }
+        },
+        "5548": {
+          "id": 5548,
+          "tested_points": [
+            {
+              "signature": 6081,
+              "version": "2.3.0+7da62a7"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "ClypDat",
+          "signatures": {
+            "6081": {
+              "signature": 6081,
+              "product": {
+                "id": 5548,
+                "name": "ClypDat"
+              },
+              "vendor": {
+                "id": 3465,
+                "name": "ClypLabs"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "ClypDat",
+              "methods": {}
+            }
+          }
+        },
+        "5553": {
+          "id": 5553,
+          "tested_points": [
+            {
+              "signature": 6086,
+              "version": "2.0.1+542a66044896e9725feacd864d06b8d3ba530c41"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "LightCrosshair",
+          "signatures": {
+            "6086": {
+              "signature": 6086,
+              "product": {
+                "id": 5553,
+                "name": "LightCrosshair"
+              },
+              "vendor": {
+                "id": 2263,
+                "name": "PrimeBuild"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "LightCrosshair",
+              "methods": {}
+            }
+          }
+        },
+        "5562": {
+          "id": 5562,
+          "tested_points": [
+            {
+              "signature": 6096,
+              "version": "1.0.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "HARE",
+          "signatures": {
+            "6096": {
+              "signature": 6096,
+              "product": {
+                "id": 5562,
+                "name": "HARE"
+              },
+              "vendor": {
+                "id": 3477,
+                "name": "Ravitz Computers"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "HARE",
+              "methods": {}
+            }
+          }
+        },
+        "5569": {
+          "id": 5569,
+          "tested_points": [
+            {
+              "signature": 6104,
+              "version": "0.1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "TungSay",
+          "signatures": {
+            "6104": {
+              "signature": 6104,
+              "product": {
+                "id": 5569,
+                "name": "TungSay"
+              },
+              "vendor": {
+                "id": 3483,
+                "name": "Soltrubeg"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "TungSay",
+              "methods": {}
+            }
+          }
+        },
+        "5574": {
+          "id": 5574,
+          "tested_points": [
+            {
+              "signature": 6110,
+              "version": "8.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "HexPlayer",
+          "signatures": {
+            "6110": {
+              "signature": 6110,
+              "product": {
+                "id": 5574,
+                "name": "HexPlayer"
+              },
+              "vendor": {
+                "id": 3487,
+                "name": "makhlwf"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "HexPlayer",
+              "methods": {}
+            }
+          }
+        },
+        "5592": {
+          "id": 5592,
+          "tested_points": [
+            {
+              "signature": 6133,
+              "version": "6.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Audio_Arcade",
+          "signatures": {
+            "6133": {
+              "signature": 6133,
+              "product": {
+                "id": 5592,
+                "name": "Audio_Arcade"
+              },
+              "vendor": {
+                "id": 3503,
+                "name": "Audio_Arcade"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Audio_Arcade",
+              "methods": {}
+            }
+          }
+        },
+        "5594": {
+          "id": 5594,
+          "tested_points": [
+            {
+              "signature": 6135,
+              "version": "1.8.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "CachyMonitor",
+          "signatures": {
+            "6135": {
+              "signature": 6135,
+              "product": {
+                "id": 5594,
+                "name": "CachyMonitor"
+              },
+              "vendor": {
+                "id": 3505,
+                "name": "YOUNES-2-wq"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "CachyMonitor",
+              "methods": {}
+            }
+          }
+        },
+        "5611": {
+          "id": 5611,
+          "tested_points": [
+            {
+              "signature": 6153,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Mazerator",
+          "signatures": {
+            "6153": {
+              "signature": 6153,
+              "product": {
+                "id": 5611,
+                "name": "Mazerator"
+              },
+              "vendor": {
+                "id": 3518,
+                "name": "Waterbug Studios/Awesome Arcade"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Mazerator",
+              "methods": {}
+            }
+          }
+        },
+        "5639": {
+          "id": 5639,
+          "tested_points": [
+            {
+              "signature": 6201,
+              "version": "0.1.6.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Tritium",
+          "signatures": {
+            "6201": {
+              "signature": 6201,
+              "product": {
+                "id": 5639,
+                "name": "Tritium"
+              },
+              "vendor": {
+                "id": 3538,
+                "name": "FooterManDev"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Tritium",
+              "methods": {}
+            }
+          }
+        },
+        "5655": {
+          "id": 5655,
+          "tested_points": [
+            {
+              "signature": 6226,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "V-Pad Helper",
+          "signatures": {
+            "6226": {
+              "signature": 6226,
+              "product": {
+                "id": 5655,
+                "name": "V-Pad Helper"
+              },
+              "vendor": {
+                "id": 3551,
+                "name": "V-Pad"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "V-Pad Helper",
               "methods": {}
             }
           }
@@ -304904,6 +319918,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 2543,
               "version": "280.4.5053"
+            },
+            {
+              "signature": 2543,
+              "version": "281.4.5455"
+            },
+            {
+              "signature": 2543,
+              "version": "282.4.9012"
             }
           ],
           "labels": [],
@@ -328005,6 +343027,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 842,
               "version": "26.212.1029.0006"
+            },
+            {
+              "signature": 842,
+              "version": "26.218.1108.0006"
+            },
+            {
+              "signature": 842,
+              "version": "26.213.1101.0009"
             }
           ],
           "labels": [],
@@ -330541,6 +345571,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 4099,
               "version": "157.0.8103.51"
+            },
+            {
+              "signature": 4099,
+              "version": "158.0.8127.37"
             }
           ],
           "labels": [],
@@ -336806,7 +351840,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "AI as Workspace",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             }
           }
         },
@@ -337112,7 +352203,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "SkillHub Desktop",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             }
           }
         },
@@ -341318,6 +356466,108 @@ SUPPORT_CHARTS = {
               "methods": {}
             }
           }
+        },
+        "5563": {
+          "id": 5563,
+          "tested_points": [
+            {
+              "signature": 6097,
+              "version": "1.32.2.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Translator",
+          "signatures": {
+            "6097": {
+              "signature": 6097,
+              "product": {
+                "id": 5563,
+                "name": "Translator"
+              },
+              "vendor": {
+                "id": 3478,
+                "name": "Stage5 Tools LLC"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Translator",
+              "methods": {}
+            }
+          }
+        },
+        "5564": {
+          "id": 5564,
+          "tested_points": [
+            {
+              "signature": 6098,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Playlist Forge",
+          "signatures": {
+            "6098": {
+              "signature": 6098,
+              "product": {
+                "id": 5564,
+                "name": "Playlist Forge"
+              },
+              "vendor": {
+                "id": 3479,
+                "name": "Platten"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Playlist Forge",
+              "methods": {}
+            }
+          }
+        },
+        "5646": {
+          "id": 5646,
+          "tested_points": [
+            {
+              "signature": 6217,
+              "version": "0.1.1+1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "GOATLY Meeting Summarizer",
+          "signatures": {
+            "6217": {
+              "signature": 6217,
+              "product": {
+                "id": 5646,
+                "name": "GOATLY Meeting Summarizer"
+              },
+              "vendor": {
+                "id": 3544,
+                "name": "DataFortressCloud"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "GOATLY Meeting Summarizer",
+              "methods": {}
+            }
+          }
         }
       },
       "name": "ARTIFICIAL_INTELLIGENCE"
@@ -344890,6 +360140,273 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "yyzTools",
+              "methods": {}
+            }
+          }
+        },
+        "5438": {
+          "id": 5438,
+          "tested_points": [
+            {
+              "signature": 5918,
+              "version": "1.54.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "RIGStats",
+          "signatures": {
+            "5918": {
+              "signature": 5918,
+              "product": {
+                "id": 5438,
+                "name": "RIGStats"
+              },
+              "vendor": {
+                "id": 3379,
+                "name": "codeby.se"
+              },
+              "categories": {
+                "22": {
+                  "id": 22,
+                  "name": "SYSTEM_DIAGNOSTIC_AND_CLEANUP"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "RIGStats",
+              "methods": {}
+            }
+          }
+        },
+        "5524": {
+          "id": 5524,
+          "tested_points": [
+            {
+              "signature": 6055,
+              "version": "1.1.2+5f35142236b51ffc142c8d798b9a29a4e38c40ab"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "DriverGeek",
+          "signatures": {
+            "6055": {
+              "signature": 6055,
+              "product": {
+                "id": 5524,
+                "name": "DriverGeek"
+              },
+              "vendor": {
+                "id": 3448,
+                "name": "TechyGeeksHome"
+              },
+              "categories": {
+                "22": {
+                  "id": 22,
+                  "name": "SYSTEM_DIAGNOSTIC_AND_CLEANUP"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "DriverGeek",
+              "methods": {}
+            }
+          }
+        },
+        "5545": {
+          "id": 5545,
+          "tested_points": [
+            {
+              "signature": 6078,
+              "version": "0.9.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Pulsar",
+          "signatures": {
+            "6078": {
+              "signature": 6078,
+              "product": {
+                "id": 5545,
+                "name": "Pulsar"
+              },
+              "vendor": {
+                "id": 3463,
+                "name": "oMaN-Rod"
+              },
+              "categories": {
+                "22": {
+                  "id": 22,
+                  "name": "SYSTEM_DIAGNOSTIC_AND_CLEANUP"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Pulsar",
+              "methods": {}
+            }
+          }
+        },
+        "5551": {
+          "id": 5551,
+          "tested_points": [],
+          "labels": [],
+          "languages": [],
+          "name": "DeepCleaner",
+          "signatures": {
+            "6084": {
+              "signature": 6084,
+              "product": {
+                "id": 5551,
+                "name": "DeepCleaner"
+              },
+              "vendor": {
+                "id": 3468,
+                "name": "Subroto Saha"
+              },
+              "categories": {
+                "22": {
+                  "id": 22,
+                  "name": "SYSTEM_DIAGNOSTIC_AND_CLEANUP"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "DeepCleaner",
+              "methods": {}
+            }
+          }
+        },
+        "5571": {
+          "id": 5571,
+          "tested_points": [
+            {
+              "signature": 6107,
+              "version": "18.7.2"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "HardwareMon",
+          "signatures": {
+            "6107": {
+              "signature": 6107,
+              "product": {
+                "id": 5571,
+                "name": "HardwareMon"
+              },
+              "vendor": {
+                "id": 3485,
+                "name": "Louis Hinchliffe"
+              },
+              "categories": {
+                "22": {
+                  "id": 22,
+                  "name": "SYSTEM_DIAGNOSTIC_AND_CLEANUP"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "HardwareMon",
+              "methods": {}
+            }
+          }
+        },
+        "5607": {
+          "id": 5607,
+          "tested_points": [
+            {
+              "signature": 6149,
+              "version": "2.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "sortify",
+          "signatures": {
+            "6149": {
+              "signature": 6149,
+              "product": {
+                "id": 5607,
+                "name": "sortify"
+              },
+              "vendor": {
+                "id": 3516,
+                "name": "AhmedSamy"
+              },
+              "categories": {
+                "22": {
+                  "id": 22,
+                  "name": "SYSTEM_DIAGNOSTIC_AND_CLEANUP"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "sortify",
+              "methods": {}
+            }
+          }
+        },
+        "5648": {
+          "id": 5648,
+          "tested_points": [
+            {
+              "signature": 6219,
+              "version": "3.3.1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "NVTOP",
+          "signatures": {
+            "6219": {
+              "signature": 6219,
+              "product": {
+                "id": 5648,
+                "name": "NVTOP"
+              },
+              "vendor": {
+                "id": 3546,
+                "name": "Nervosys"
+              },
+              "categories": {
+                "22": {
+                  "id": 22,
+                  "name": "SYSTEM_DIAGNOSTIC_AND_CLEANUP"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "NVTOP",
+              "methods": {}
+            }
+          }
+        },
+        "5665": {
+          "id": 5665,
+          "tested_points": [
+            {
+              "signature": 6244,
+              "version": "3.3.3"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "NeonPrime",
+          "signatures": {
+            "6244": {
+              "signature": 6244,
+              "product": {
+                "id": 5665,
+                "name": "NeonPrime"
+              },
+              "vendor": {
+                "id": 3558,
+                "name": "NeonPrime contributors"
+              },
+              "categories": {
+                "22": {
+                  "id": 22,
+                  "name": "SYSTEM_DIAGNOSTIC_AND_CLEANUP"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "NeonPrime",
               "methods": {}
             }
           }
@@ -356682,7 +372199,12 @@ SUPPORT_CHARTS = {
                     "id": 101,
                     "meta_data": {
                       "param_support": {
-                        "input": [],
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
                         "output": {
                           "running": {
                             "_supported": true,
@@ -370176,6 +385698,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 3260,
               "version": "2026.3.0.2090.0"
+            },
+            {
+              "signature": 3260,
+              "version": "2026.3.0.2103.0"
             }
           ],
           "labels": [],
@@ -370486,12 +386012,12 @@ SUPPORT_CHARTS = {
                       "param_support": {
                         "input": {
                           "scan_type": {
-                            "_supported": false,
+                            "_supported": true,
                             "_optional": true,
                             "_values": {
-                              "full": false,
-                              "default": false,
-                              "path": false
+                              "full": true,
+                              "default": true,
+                              "path": true
                             }
                           },
                           "api_url": {
@@ -370512,9 +386038,9 @@ SUPPORT_CHARTS = {
                             "_supported": true,
                             "_optional": false,
                             "_values": {
-                              "full": false,
-                              "default": false,
-                              "path": false,
+                              "full": true,
+                              "default": true,
+                              "path": true,
                               "unspecified": false
                             }
                           }
@@ -372839,6 +388365,12 @@ SUPPORT_CHARTS = {
                       "notes": ""
                     },
                     "name": "IsAuthentic"
+                  }
+                },
+                "removal": {
+                  "40000": {
+                    "id": 40000,
+                    "name": "Uninstall"
                   }
                 }
               }
@@ -376962,6 +392494,40 @@ SUPPORT_CHARTS = {
             }
           }
         },
+        "5463": {
+          "id": 5463,
+          "tested_points": [
+            {
+              "signature": 5948,
+              "version": "3.2.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "gfgLock",
+          "signatures": {
+            "5948": {
+              "signature": 5948,
+              "product": {
+                "id": 5463,
+                "name": "gfgLock"
+              },
+              "vendor": {
+                "id": 3398,
+                "name": "gfgRoyal"
+              },
+              "categories": {
+                "3": {
+                  "id": 3,
+                  "name": "ENCRYPTION"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "gfgLock",
+              "methods": {}
+            }
+          }
+        },
         "548": {
           "id": 548,
           "tested_points": [
@@ -377973,6 +393539,40 @@ SUPPORT_CHARTS = {
                   }
                 }
               }
+            }
+          }
+        },
+        "5627": {
+          "id": 5627,
+          "tested_points": [
+            {
+              "signature": 6183,
+              "version": "1.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "PassPort",
+          "signatures": {
+            "6183": {
+              "signature": 6183,
+              "product": {
+                "id": 5627,
+                "name": "PassPort"
+              },
+              "vendor": {
+                "id": 1987,
+                "name": "Buct0r"
+              },
+              "categories": {
+                "3": {
+                  "id": 3,
+                  "name": "ENCRYPTION"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "PassPort",
+              "methods": {}
             }
           }
         },
@@ -405288,12 +420888,12 @@ SUPPORT_CHARTS = {
                       "param_support": {
                         "input": {
                           "scan_type": {
-                            "_supported": false,
+                            "_supported": true,
                             "_optional": true,
                             "_values": {
-                              "full": false,
-                              "default": false,
-                              "path": false
+                              "full": true,
+                              "default": true,
+                              "path": true
                             }
                           },
                           "api_url": {
@@ -405314,9 +420914,9 @@ SUPPORT_CHARTS = {
                             "_supported": true,
                             "_optional": false,
                             "_values": {
-                              "full": false,
-                              "default": false,
-                              "path": false,
+                              "full": true,
+                              "default": true,
+                              "path": true,
                               "unspecified": false
                             }
                           }
@@ -411693,6 +427293,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 3047,
               "version": "153.8.0"
+            },
+            {
+              "signature": 3047,
+              "version": "153.9.0"
             },
             {
               "signature": 3048,
@@ -432159,6 +447763,12 @@ SUPPORT_CHARTS = {
                     },
                     "name": "IsAuthentic"
                   }
+                },
+                "removal": {
+                  "40000": {
+                    "id": 40000,
+                    "name": "Uninstall"
+                  }
                 }
               }
             }
@@ -446976,6 +462586,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 3967,
               "version": "2.0.3"
+            },
+            {
+              "signature": 3967,
+              "version": "3.1.4"
             }
           ],
           "labels": [],
@@ -451388,6 +467002,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 4099,
               "version": "157.0.8103.51"
+            },
+            {
+              "signature": 4099,
+              "version": "158.0.8127.37"
             }
           ],
           "labels": [],
@@ -454623,12 +470241,20 @@ SUPPORT_CHARTS = {
               "version": "158.0.8127.89"
             },
             {
+              "signature": 41,
+              "version": "158.0.8127.108"
+            },
+            {
               "signature": 5379,
               "version": "157.0.8103.39"
             },
             {
               "signature": 5379,
               "version": "158.0.8127.37"
+            },
+            {
+              "signature": 5379,
+              "version": "158.0.8127.89"
             }
           ],
           "labels": [],
@@ -457190,6 +472816,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 4471,
               "version": "19.2.10.0"
+            },
+            {
+              "signature": 4471,
+              "version": "20.0.7.0"
             }
           ],
           "labels": [],
@@ -458024,6 +473654,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 43,
               "version": "141.0.6089.28"
+            },
+            {
+              "signature": 43,
+              "version": "141.0.6089.33"
+            },
+            {
+              "signature": 43,
+              "version": "142.0.6098.9"
             }
           ],
           "labels": [],
@@ -459131,6 +474769,10 @@ SUPPORT_CHARTS = {
               "version": "161.0"
             },
             {
+              "signature": 3039,
+              "version": "162.0"
+            },
+            {
               "signature": 3872,
               "version": "130.0"
             },
@@ -459313,6 +474955,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 3872,
               "version": "161.0"
+            },
+            {
+              "signature": 3872,
+              "version": "162.0"
             },
             {
               "signature": 3995,
@@ -459819,6 +475465,10 @@ SUPPORT_CHARTS = {
               "version": "161.0"
             },
             {
+              "signature": 46,
+              "version": "162.0"
+            },
+            {
               "signature": 5145,
               "version": "158.0.1"
             },
@@ -459843,6 +475493,10 @@ SUPPORT_CHARTS = {
               "version": "161.0"
             },
             {
+              "signature": 5145,
+              "version": "162.0"
+            },
+            {
               "signature": 5146,
               "version": "158.0.1"
             },
@@ -459865,6 +475519,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 5146,
               "version": "161.0"
+            },
+            {
+              "signature": 5146,
+              "version": "162.0"
             },
             {
               "signature": 5147,
@@ -459889,6 +475547,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 5147,
               "version": "161.0"
+            },
+            {
+              "signature": 5147,
+              "version": "162.0"
             }
           ],
           "labels": [],
@@ -472257,6 +487919,66 @@ SUPPORT_CHARTS = {
             }
           }
         },
+        "5412": {
+          "id": 5412,
+          "tested_points": [
+            {
+              "signature": 5892,
+              "version": "14.0.21127"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "TrendAI Apex One Security Agent",
+          "signatures": {
+            "5892": {
+              "signature": 5892,
+              "product": {
+                "id": 5412,
+                "name": "TrendAI Apex One Security Agent"
+              },
+              "vendor": {
+                "id": 148,
+                "name": "Trend Micro, Inc."
+              },
+              "categories": {
+                "11": {
+                  "id": 11,
+                  "name": "DATA_LOSS_PREVENTION"
+                },
+                "4": {
+                  "id": 4,
+                  "name": "ANTIPHISHING"
+                },
+                "5": {
+                  "id": 5,
+                  "name": "ANTIMALWARE"
+                },
+                "7": {
+                  "id": 7,
+                  "name": "FIREWALL"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "TrendAI Apex One Security Agent",
+              "methods": {
+                "constant": {
+                  "103": {
+                    "id": 103,
+                    "code": -11,
+                    "name": "TerminateProcesses"
+                  }
+                },
+                "local": {
+                  "1000": {
+                    "id": 1000,
+                    "name": "GetRealTimeProtectionState"
+                  }
+                }
+              }
+            }
+          }
+        },
         "547": {
           "id": 547,
           "tested_points": [
@@ -474247,6 +489969,48 @@ SUPPORT_CHARTS = {
                   }
                 }
               }
+            }
+          }
+        },
+        "5633": {
+          "id": 5633,
+          "tested_points": [
+            {
+              "signature": 6190,
+              "version": "20.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "TrendAI Vision One agent",
+          "signatures": {
+            "6190": {
+              "signature": 6190,
+              "product": {
+                "id": 5633,
+                "name": "TrendAI Vision One agent"
+              },
+              "vendor": {
+                "id": 148,
+                "name": "Trend Micro, Inc."
+              },
+              "categories": {
+                "4": {
+                  "id": 4,
+                  "name": "ANTIPHISHING"
+                },
+                "5": {
+                  "id": 5,
+                  "name": "ANTIMALWARE"
+                },
+                "7": {
+                  "id": 7,
+                  "name": "FIREWALL"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "TrendAI Vision One agent",
+              "methods": {}
             }
           }
         },
@@ -527626,12 +543390,12 @@ SUPPORT_CHARTS = {
                       "param_support": {
                         "input": {
                           "scan_type": {
-                            "_supported": false,
+                            "_supported": true,
                             "_optional": true,
                             "_values": {
-                              "full": false,
-                              "default": false,
-                              "path": false
+                              "full": true,
+                              "default": true,
+                              "path": true
                             }
                           },
                           "api_url": {
@@ -527652,9 +543416,9 @@ SUPPORT_CHARTS = {
                             "_supported": true,
                             "_optional": false,
                             "_values": {
-                              "full": false,
-                              "default": false,
-                              "path": false,
+                              "full": true,
+                              "default": true,
+                              "path": true,
                               "unspecified": false
                             }
                           }
@@ -558209,12 +573973,19 @@ SUPPORT_CHARTS = {
               "version": "2025.2.2.4.0"
             },
             {
+              "certification": "gold",
               "signature": 3260,
               "version": "2026.2.1.3.0"
             },
             {
+              "certification": "gold",
               "signature": 3260,
               "version": "2026.3.0.2090.0"
+            },
+            {
+              "certification": "gold",
+              "signature": 3260,
+              "version": "2026.3.0.2103.0"
             }
           ],
           "labels": [],
@@ -558525,12 +574296,12 @@ SUPPORT_CHARTS = {
                       "param_support": {
                         "input": {
                           "scan_type": {
-                            "_supported": false,
+                            "_supported": true,
                             "_optional": true,
                             "_values": {
-                              "full": false,
-                              "default": false,
-                              "path": false
+                              "full": true,
+                              "default": true,
+                              "path": true
                             }
                           },
                           "api_url": {
@@ -558551,9 +574322,9 @@ SUPPORT_CHARTS = {
                             "_supported": true,
                             "_optional": false,
                             "_values": {
-                              "full": false,
-                              "default": false,
-                              "path": false,
+                              "full": true,
+                              "default": true,
+                              "path": true,
                               "unspecified": false
                             }
                           }
@@ -576926,7 +592697,12 @@ SUPPORT_CHARTS = {
                     "id": 101,
                     "meta_data": {
                       "param_support": {
-                        "input": [],
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
                         "output": {
                           "running": {
                             "_supported": true,
@@ -577498,6 +593274,12 @@ SUPPORT_CHARTS = {
                       "notes": ""
                     },
                     "name": "IsAuthentic"
+                  }
+                },
+                "removal": {
+                  "40000": {
+                    "id": 40000,
+                    "name": "Uninstall"
                   }
                 }
               }
@@ -598938,6 +614720,10 @@ SUPPORT_CHARTS = {
               "certification": "gold",
               "signature": 3967,
               "version": "2.0.3"
+            },
+            {
+              "signature": 3967,
+              "version": "3.1.4"
             }
           ],
           "labels": [],
@@ -611083,6 +626869,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 4471,
               "version": "19.2.10.0"
+            },
+            {
+              "signature": 4471,
+              "version": "20.0.7.0"
             }
           ],
           "labels": [],
@@ -624463,6 +640253,66 @@ SUPPORT_CHARTS = {
             }
           }
         },
+        "5412": {
+          "id": 5412,
+          "tested_points": [
+            {
+              "signature": 5892,
+              "version": "14.0.21127"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "TrendAI Apex One Security Agent",
+          "signatures": {
+            "5892": {
+              "signature": 5892,
+              "product": {
+                "id": 5412,
+                "name": "TrendAI Apex One Security Agent"
+              },
+              "vendor": {
+                "id": 148,
+                "name": "Trend Micro, Inc."
+              },
+              "categories": {
+                "11": {
+                  "id": 11,
+                  "name": "DATA_LOSS_PREVENTION"
+                },
+                "4": {
+                  "id": 4,
+                  "name": "ANTIPHISHING"
+                },
+                "5": {
+                  "id": 5,
+                  "name": "ANTIMALWARE"
+                },
+                "7": {
+                  "id": 7,
+                  "name": "FIREWALL"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "TrendAI Apex One Security Agent",
+              "methods": {
+                "constant": {
+                  "103": {
+                    "id": 103,
+                    "code": -11,
+                    "name": "TerminateProcesses"
+                  }
+                },
+                "local": {
+                  "1000": {
+                    "id": 1000,
+                    "name": "GetRealTimeProtectionState"
+                  }
+                }
+              }
+            }
+          }
+        },
         "546": {
           "id": 546,
           "tested_points": [
@@ -628095,6 +643945,48 @@ SUPPORT_CHARTS = {
             "McAfee VirusScan",
             "McAfee SecurityCenter"
           ]
+        },
+        "5633": {
+          "id": 5633,
+          "tested_points": [
+            {
+              "signature": 6190,
+              "version": "20.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "TrendAI Vision One agent",
+          "signatures": {
+            "6190": {
+              "signature": 6190,
+              "product": {
+                "id": 5633,
+                "name": "TrendAI Vision One agent"
+              },
+              "vendor": {
+                "id": 148,
+                "name": "Trend Micro, Inc."
+              },
+              "categories": {
+                "4": {
+                  "id": 4,
+                  "name": "ANTIPHISHING"
+                },
+                "5": {
+                  "id": 5,
+                  "name": "ANTIMALWARE"
+                },
+                "7": {
+                  "id": 7,
+                  "name": "FIREWALL"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "TrendAI Vision One agent",
+              "methods": {}
+            }
+          }
         },
         "564": {
           "id": 564,
@@ -637460,12 +653352,12 @@ SUPPORT_CHARTS = {
                       "param_support": {
                         "input": {
                           "scan_type": {
-                            "_supported": false,
+                            "_supported": true,
                             "_optional": true,
                             "_values": {
-                              "full": false,
-                              "default": false,
-                              "path": false
+                              "full": true,
+                              "default": true,
+                              "path": true
                             }
                           },
                           "api_url": {
@@ -637486,9 +653378,9 @@ SUPPORT_CHARTS = {
                             "_supported": true,
                             "_optional": false,
                             "_values": {
-                              "full": false,
-                              "default": false,
-                              "path": false,
+                              "full": true,
+                              "default": true,
+                              "path": true,
                               "unspecified": false
                             }
                           }
@@ -652192,11 +668084,11 @@ SUPPORT_CHARTS = {
                             "_optional": false,
                             "name": {
                               "_supported": false,
-                              "_optional": true
+                              "_optional": false
                             },
                             "bitness": {
                               "_supported": false,
-                              "_optional": true
+                              "_optional": false
                             }
                           },
                           "language": {
@@ -652212,6 +668104,10 @@ SUPPORT_CHARTS = {
                             }
                           },
                           "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
                             "_supported": false,
                             "_optional": true
                           }
@@ -652501,6 +668397,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 3047,
               "version": "153.8.0"
+            },
+            {
+              "signature": 3047,
+              "version": "153.9.0"
             },
             {
               "signature": 3048,
@@ -654412,6 +670312,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 4099,
               "version": "157.0.8103.51"
+            },
+            {
+              "signature": 4099,
+              "version": "158.0.8127.37"
             }
           ],
           "labels": [],
@@ -656207,12 +672111,20 @@ SUPPORT_CHARTS = {
               "version": "158.0.8127.89"
             },
             {
+              "signature": 41,
+              "version": "158.0.8127.108"
+            },
+            {
               "signature": 5379,
               "version": "157.0.8103.39"
             },
             {
               "signature": 5379,
               "version": "158.0.8127.37"
+            },
+            {
+              "signature": 5379,
+              "version": "158.0.8127.89"
             }
           ],
           "labels": [],
@@ -657445,6 +673357,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 43,
               "version": "141.0.6089.28"
+            },
+            {
+              "signature": 43,
+              "version": "141.0.6089.33"
+            },
+            {
+              "signature": 43,
+              "version": "142.0.6098.9"
             }
           ],
           "labels": [],
@@ -658620,6 +674540,10 @@ SUPPORT_CHARTS = {
               "version": "161.0"
             },
             {
+              "signature": 3039,
+              "version": "162.0"
+            },
+            {
               "signature": 3872,
               "version": "130.0"
             },
@@ -658802,6 +674726,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 3872,
               "version": "161.0"
+            },
+            {
+              "signature": 3872,
+              "version": "162.0"
             },
             {
               "signature": 3995,
@@ -659308,6 +675236,10 @@ SUPPORT_CHARTS = {
               "version": "161.0"
             },
             {
+              "signature": 46,
+              "version": "162.0"
+            },
+            {
               "signature": 5145,
               "version": "158.0.1"
             },
@@ -659332,6 +675264,10 @@ SUPPORT_CHARTS = {
               "version": "161.0"
             },
             {
+              "signature": 5145,
+              "version": "162.0"
+            },
+            {
               "signature": 5146,
               "version": "158.0.1"
             },
@@ -659354,6 +675290,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 5146,
               "version": "161.0"
+            },
+            {
+              "signature": 5146,
+              "version": "162.0"
             },
             {
               "signature": 5147,
@@ -659378,6 +675318,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 5147,
               "version": "161.0"
+            },
+            {
+              "signature": 5147,
+              "version": "162.0"
             }
           ],
           "labels": [],
@@ -662584,7 +678528,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "Lagrange",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             }
           }
         },
@@ -662792,6 +678793,40 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "Slide Browser",
+              "methods": {}
+            }
+          }
+        },
+        "5620": {
+          "id": 5620,
+          "tested_points": [
+            {
+              "signature": 6162,
+              "version": "2026.1129.25+e5c50e191226e71795b264364cf76c63d1fc3a08"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Browser Wrangler",
+          "signatures": {
+            "6162": {
+              "signature": 6162,
+              "product": {
+                "id": 5620,
+                "name": "Browser Wrangler"
+              },
+              "vendor": {
+                "id": 3526,
+                "name": "Damian Hickey"
+              },
+              "categories": {
+                "6": {
+                  "id": 6,
+                  "name": "BROWSER"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Browser Wrangler",
               "methods": {}
             }
           }
@@ -703451,6 +719486,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 3260,
               "version": "2026.3.0.2090.0"
+            },
+            {
+              "signature": 3260,
+              "version": "2026.3.0.2103.0"
             }
           ],
           "labels": [],
@@ -703761,12 +719800,12 @@ SUPPORT_CHARTS = {
                       "param_support": {
                         "input": {
                           "scan_type": {
-                            "_supported": false,
+                            "_supported": true,
                             "_optional": true,
                             "_values": {
-                              "full": false,
-                              "default": false,
-                              "path": false
+                              "full": true,
+                              "default": true,
+                              "path": true
                             }
                           },
                           "api_url": {
@@ -703787,9 +719826,9 @@ SUPPORT_CHARTS = {
                             "_supported": true,
                             "_optional": false,
                             "_values": {
-                              "full": false,
-                              "default": false,
-                              "path": false,
+                              "full": true,
+                              "default": true,
+                              "path": true,
                               "unspecified": false
                             }
                           }
@@ -712539,6 +728578,12 @@ SUPPORT_CHARTS = {
                       "notes": ""
                     },
                     "name": "IsAuthentic"
+                  }
+                },
+                "removal": {
+                  "40000": {
+                    "id": 40000,
+                    "name": "Uninstall"
                   }
                 }
               }
@@ -727579,6 +743624,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 3967,
               "version": "2.0.3"
+            },
+            {
+              "signature": 3967,
+              "version": "3.1.4"
             }
           ],
           "labels": [],
@@ -733322,6 +749371,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 4471,
               "version": "19.2.10.0"
+            },
+            {
+              "signature": 4471,
+              "version": "20.0.7.0"
             }
           ],
           "labels": [],
@@ -742786,6 +758839,66 @@ SUPPORT_CHARTS = {
             }
           }
         },
+        "5412": {
+          "id": 5412,
+          "tested_points": [
+            {
+              "signature": 5892,
+              "version": "14.0.21127"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "TrendAI Apex One Security Agent",
+          "signatures": {
+            "5892": {
+              "signature": 5892,
+              "product": {
+                "id": 5412,
+                "name": "TrendAI Apex One Security Agent"
+              },
+              "vendor": {
+                "id": 148,
+                "name": "Trend Micro, Inc."
+              },
+              "categories": {
+                "11": {
+                  "id": 11,
+                  "name": "DATA_LOSS_PREVENTION"
+                },
+                "4": {
+                  "id": 4,
+                  "name": "ANTIPHISHING"
+                },
+                "5": {
+                  "id": 5,
+                  "name": "ANTIMALWARE"
+                },
+                "7": {
+                  "id": 7,
+                  "name": "FIREWALL"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "TrendAI Apex One Security Agent",
+              "methods": {
+                "constant": {
+                  "103": {
+                    "id": 103,
+                    "code": -11,
+                    "name": "TerminateProcesses"
+                  }
+                },
+                "local": {
+                  "1000": {
+                    "id": 1000,
+                    "name": "GetRealTimeProtectionState"
+                  }
+                }
+              }
+            }
+          }
+        },
         "548": {
           "id": 548,
           "tested_points": [
@@ -745366,6 +761479,48 @@ SUPPORT_CHARTS = {
             "McAfee VirusScan",
             "McAfee SecurityCenter"
           ]
+        },
+        "5633": {
+          "id": 5633,
+          "tested_points": [
+            {
+              "signature": 6190,
+              "version": "20.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "TrendAI Vision One agent",
+          "signatures": {
+            "6190": {
+              "signature": 6190,
+              "product": {
+                "id": 5633,
+                "name": "TrendAI Vision One agent"
+              },
+              "vendor": {
+                "id": 148,
+                "name": "Trend Micro, Inc."
+              },
+              "categories": {
+                "4": {
+                  "id": 4,
+                  "name": "ANTIPHISHING"
+                },
+                "5": {
+                  "id": 5,
+                  "name": "ANTIMALWARE"
+                },
+                "7": {
+                  "id": 7,
+                  "name": "FIREWALL"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "TrendAI Vision One agent",
+              "methods": {}
+            }
+          }
         },
         "565": {
           "id": 565,
@@ -751993,12 +768148,12 @@ SUPPORT_CHARTS = {
                       "param_support": {
                         "input": {
                           "scan_type": {
-                            "_supported": false,
+                            "_supported": true,
                             "_optional": true,
                             "_values": {
-                              "full": false,
-                              "default": false,
-                              "path": false
+                              "full": true,
+                              "default": true,
+                              "path": true
                             }
                           },
                           "api_url": {
@@ -752019,9 +768174,9 @@ SUPPORT_CHARTS = {
                             "_supported": true,
                             "_optional": false,
                             "_values": {
-                              "full": false,
-                              "default": false,
-                              "path": false,
+                              "full": true,
+                              "default": true,
+                              "path": true,
                               "unspecified": false
                             }
                           }
@@ -762632,6 +778787,10 @@ SUPPORT_CHARTS = {
               "version": "26304.1207.5384.858"
             },
             {
+              "signature": 3797,
+              "version": "26304.1215.5447.8183"
+            },
+            {
               "signature": 3799,
               "version": "24060.3102.2733.5911"
             },
@@ -766005,6 +782164,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 3268,
               "version": "46.11.0.36194"
+            },
+            {
+              "signature": 3268,
+              "version": "46.12.0.36362"
             },
             {
               "signature": 3817,
@@ -769970,6 +786133,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 5611,
               "version": "26.08.1"
+            },
+            {
+              "signature": 6112,
+              "version": "26.04.3"
             }
           ],
           "labels": [],
@@ -769994,6 +786161,26 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "NeoChat",
+              "methods": {}
+            },
+            "6112": {
+              "signature": 6112,
+              "product": {
+                "id": 5130,
+                "name": "NeoChat"
+              },
+              "vendor": {
+                "id": 2583,
+                "name": "KDE e.V."
+              },
+              "categories": {
+                "8": {
+                  "id": 8,
+                  "name": "MESSENGER"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "NeoChat (Machine-Wide)",
               "methods": {}
             }
           }
@@ -770062,7 +786249,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "Messenger Next",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             }
           }
         },
@@ -770198,6 +786442,112 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "Kaidan",
+              "methods": {}
+            }
+          }
+        },
+        "5502": {
+          "id": 5502,
+          "tested_points": [
+            {
+              "signature": 6033,
+              "version": "1.7.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "I2PChat TUI",
+          "signatures": {
+            "6033": {
+              "signature": 6033,
+              "product": {
+                "id": 5502,
+                "name": "I2PChat TUI"
+              },
+              "vendor": {
+                "id": 3429,
+                "name": "MetanoicArmor"
+              },
+              "categories": {
+                "17": {
+                  "id": 17,
+                  "name": "P2PA"
+                },
+                "8": {
+                  "id": 8,
+                  "name": "MESSENGER"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "I2PChat TUI",
+              "methods": {}
+            }
+          }
+        },
+        "5503": {
+          "id": 5503,
+          "tested_points": [
+            {
+              "signature": 6034,
+              "version": "1.7.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "I2PChat",
+          "signatures": {
+            "6034": {
+              "signature": 6034,
+              "product": {
+                "id": 5503,
+                "name": "I2PChat"
+              },
+              "vendor": {
+                "id": 3429,
+                "name": "MetanoicArmor"
+              },
+              "categories": {
+                "8": {
+                  "id": 8,
+                  "name": "MESSENGER"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "I2PChat",
+              "methods": {}
+            }
+          }
+        },
+        "5510": {
+          "id": 5510,
+          "tested_points": [
+            {
+              "signature": 6041,
+              "version": "1.0.5.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Messages for Web",
+          "signatures": {
+            "6041": {
+              "signature": 6041,
+              "product": {
+                "id": 5510,
+                "name": "Messages for Web"
+              },
+              "vendor": {
+                "id": 3436,
+                "name": "asheroto"
+              },
+              "categories": {
+                "8": {
+                  "id": 8,
+                  "name": "MESSENGER"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Messages for Web",
               "methods": {}
             }
           }
@@ -770340,7 +786690,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "Exodus",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             }
           }
         },
@@ -771733,6 +788140,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 2543,
               "version": "280.4.5053"
+            },
+            {
+              "signature": 2543,
+              "version": "281.4.5455"
+            },
+            {
+              "signature": 2543,
+              "version": "282.4.9012"
             }
           ],
           "labels": [],
@@ -778219,6 +794634,74 @@ SUPPORT_CHARTS = {
             }
           }
         },
+        "5597": {
+          "id": 5597,
+          "tested_points": [
+            {
+              "signature": 6138,
+              "version": "1.4.0+e348154e26c219cc0d173070f0744e7cf0da705c"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "OneDriveAsADrive",
+          "signatures": {
+            "6138": {
+              "signature": 6138,
+              "product": {
+                "id": 5597,
+                "name": "OneDriveAsADrive"
+              },
+              "vendor": {
+                "id": 3507,
+                "name": "Avatorsinc"
+              },
+              "categories": {
+                "9": {
+                  "id": 9,
+                  "name": "CLOUD_STORAGE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "OneDriveAsADrive",
+              "methods": {}
+            }
+          }
+        },
+        "5638": {
+          "id": 5638,
+          "tested_points": [
+            {
+              "signature": 6199,
+              "version": "0.1.1+08c34bf8f724244b3265953d9f928532cf00d818"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Slogs Obsidian Drive",
+          "signatures": {
+            "6199": {
+              "signature": 6199,
+              "product": {
+                "id": 5638,
+                "name": "Slogs Obsidian Drive"
+              },
+              "vendor": {
+                "id": 3537,
+                "name": "dimohy"
+              },
+              "categories": {
+                "9": {
+                  "id": 9,
+                  "name": "CLOUD_STORAGE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Slogs Obsidian Drive",
+              "methods": {}
+            }
+          }
+        },
         "565": {
           "id": 565,
           "tested_points": [
@@ -780887,6 +797370,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 842,
               "version": "26.212.1029.0006"
+            },
+            {
+              "signature": 842,
+              "version": "26.218.1108.0006"
+            },
+            {
+              "signature": 842,
+              "version": "26.213.1101.0009"
             }
           ],
           "labels": [],
@@ -781852,6 +798343,6 @@ SUPPORT_CHARTS = {
       "name": "CLOUD_STORAGE"
     }
   },
-  "timestamp": "1795769822",
+  "timestamp": "1796898010",
   "support_chart_type": "CATEGORY"
 }
