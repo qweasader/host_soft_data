@@ -8479,6 +8479,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 200167,
               "version": "4.6.10"
+            },
+            {
+              "signature": 200167,
+              "version": "5.0.0"
             }
           ],
           "labels": [
@@ -22429,6 +22433,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 200219,
               "version": "7.19.1.15"
+            },
+            {
+              "signature": 200219,
+              "version": "7.20.0.14"
             }
           ],
           "labels": [],
@@ -37822,6 +37830,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 200199,
               "version": "1.5.4"
+            },
+            {
+              "signature": 200199,
+              "version": "1.5.5"
             }
           ],
           "labels": [],
@@ -38028,6 +38040,129 @@ SUPPORT_CHARTS = {
                       "notes": ""
                     },
                     "name": "UpdateDefinitions"
+                  },
+                  "1004": {
+                    "id": 1004,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "scan_type": {
+                            "_supported": false,
+                            "_optional": true,
+                            "_values": {
+                              "full": false,
+                              "default": false,
+                              "path": false
+                            }
+                          },
+                          "api_url": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "token": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        },
+                        "output": {
+                          "scan_time": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "scan_type": {
+                            "_supported": true,
+                            "_optional": false,
+                            "_values": {
+                              "full": false,
+                              "default": false,
+                              "path": false,
+                              "unspecified": false
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": true,
+                      "notes": "ClamAV keeps no scan history; reads completed clamscan logs under /var/log/clamav/scan/<type>/ (SDK 1006 convention, sig 200010). Logs are 0640 root, so non-root callers get ACCESS_DENIED."
+                    },
+                    "name": "GetLastScanTime"
+                  },
+                  "1006": {
+                    "id": 1006,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "scan_type": {
+                            "_supported": true,
+                            "_optional": false,
+                            "_values": {
+                              "full": false,
+                              "default": false,
+                              "path": false
+                            }
+                          },
+                          "path": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "clean": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "malware_found": {
+                            "_supported": true,
+                            "_optional": true
+                          },
+                          "clean": {
+                            "_supported": true,
+                            "_optional": true
+                          },
+                          "threats": {
+                            "_supported": true,
+                            "_optional": true,
+                            "threat_name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "path": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "scan_time": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "remediation": {
+                              "_supported": true,
+                              "_optional": false,
+                              "_values": {
+                                "none": false,
+                                "cleaned": false,
+                                "deleted": false,
+                                "quarantined": false,
+                                "partial": false
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": true,
+                      "notes": "clamscan CLI. full/default start asynchronously in a transient systemd unit (systemd-run, fallback setsid nohup) and return 5000; path runs synchronously and returns threats (remediation none/deleted). Every scan writes /var/log/clamav/scan/<type>/OPWSAT_<epoch>.txt, the log GetLastScanTime (1004) reads."
+                    },
+                    "name": "Scan"
                   },
                   "101": {
                     "id": 101,
@@ -47244,6 +47379,6 @@ SUPPORT_CHARTS = {
       "name": "CLOUD_STORAGE"
     }
   },
-  "timestamp": "1796897998",
+  "timestamp": "1797247344",
   "support_chart_type": "CATEGORY"
 }

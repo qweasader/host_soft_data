@@ -5227,6 +5227,44 @@ SUPPORT_CHARTS = {
             }
           }
         },
+        "5705": {
+          "id": 5705,
+          "tested_points": [
+            {
+              "signature": 6307,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Bytifi CLI",
+          "signatures": {
+            "6307": {
+              "signature": 6307,
+              "product": {
+                "id": 5705,
+                "name": "Bytifi CLI"
+              },
+              "vendor": {
+                "id": 3589,
+                "name": "Bytifi"
+              },
+              "categories": {
+                "1": {
+                  "id": 1,
+                  "name": "PUBLIC_FILE_SHARING"
+                },
+                "3": {
+                  "id": 3,
+                  "name": "ENCRYPTION"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Bytifi CLI",
+              "methods": {}
+            }
+          }
+        },
         "58": {
           "id": 58,
           "tested_points": [
@@ -56513,6 +56551,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 4115,
               "version": "8.12.1"
+            },
+            {
+              "signature": 6376,
+              "version": "8.12.32"
             }
           ],
           "labels": [],
@@ -56824,6 +56866,26 @@ SUPPORT_CHARTS = {
                   }
                 }
               }
+            },
+            "6376": {
+              "signature": 6376,
+              "product": {
+                "id": 2200,
+                "name": "1Password"
+              },
+              "vendor": {
+                "id": 1263,
+                "name": "AgileBits"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "1Password msi",
+              "methods": {}
             }
           }
         },
@@ -79153,7 +79215,12 @@ SUPPORT_CHARTS = {
                     "id": 100,
                     "meta_data": {
                       "param_support": {
-                        "input": [],
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
                         "output": {
                           "version": {
                             "_supported": true,
@@ -79164,11 +79231,11 @@ SUPPORT_CHARTS = {
                             "_optional": false,
                             "name": {
                               "_supported": false,
-                              "_optional": true
+                              "_optional": false
                             },
                             "bitness": {
                               "_supported": false,
-                              "_optional": true
+                              "_optional": false
                             }
                           },
                           "language": {
@@ -79182,6 +79249,14 @@ SUPPORT_CHARTS = {
                               "_supported": true,
                               "_optional": false
                             }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
                           }
                         }
                       },
@@ -129309,6 +129384,38 @@ SUPPORT_CHARTS = {
             {
               "signature": 6019,
               "version": "2026.3.1"
+            },
+            {
+              "signature": 6259,
+              "version": "2026.2.5.1"
+            },
+            {
+              "signature": 6260,
+              "version": "2026.1.5.2"
+            },
+            {
+              "signature": 6261,
+              "version": "2026.2.5.1"
+            },
+            {
+              "signature": 6262,
+              "version": "2026.1.5.2"
+            },
+            {
+              "signature": 6263,
+              "version": "2025.3.6.3"
+            },
+            {
+              "signature": 6264,
+              "version": "2025.2.6.4"
+            },
+            {
+              "signature": 6265,
+              "version": "2025.2.6.4"
+            },
+            {
+              "signature": 6266,
+              "version": "2025.3.6.3"
             }
           ],
           "labels": [],
@@ -129410,6 +129517,622 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "JetBrains PyCharm 2026.3 (User)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "6259": {
+              "signature": 6259,
+              "product": {
+                "id": 3308,
+                "name": "JetBrains PyCharm"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains PyCharm 2026.2",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "6260": {
+              "signature": 6260,
+              "product": {
+                "id": 3308,
+                "name": "JetBrains PyCharm"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains PyCharm 2026.1",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "6261": {
+              "signature": 6261,
+              "product": {
+                "id": 3308,
+                "name": "JetBrains PyCharm"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains PyCharm 2026.2 (User)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "6262": {
+              "signature": 6262,
+              "product": {
+                "id": 3308,
+                "name": "JetBrains PyCharm"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains PyCharm 2026.1 (User)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "6263": {
+              "signature": 6263,
+              "product": {
+                "id": 3308,
+                "name": "JetBrains PyCharm"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains PyCharm 2025.3",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "6264": {
+              "signature": 6264,
+              "product": {
+                "id": 3308,
+                "name": "JetBrains PyCharm"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains PyCharm 2025.2",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "6265": {
+              "signature": 6265,
+              "product": {
+                "id": 3308,
+                "name": "JetBrains PyCharm"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains PyCharm 2025.2 (User)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "6266": {
+              "signature": 6266,
+              "product": {
+                "id": 3308,
+                "name": "JetBrains PyCharm"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains PyCharm 2025.3 (User)",
               "methods": {
                 "manageability": {
                   "100": {
@@ -137330,6 +138053,14 @@ SUPPORT_CHARTS = {
             {
               "signature": 3666,
               "version": "3.11.4"
+            },
+            {
+              "signature": 6380,
+              "version": "3.11.9"
+            },
+            {
+              "signature": 6381,
+              "version": "3.11.9"
             }
           ],
           "labels": [],
@@ -137725,6 +138456,46 @@ SUPPORT_CHARTS = {
                   }
                 }
               }
+            },
+            "6380": {
+              "signature": 6380,
+              "product": {
+                "id": 3387,
+                "name": "Python 3.11"
+              },
+              "vendor": {
+                "id": 555,
+                "name": "Python Software Foundation"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "Python 3.11 32-bit (User)",
+              "methods": {}
+            },
+            "6381": {
+              "signature": 6381,
+              "product": {
+                "id": 3387,
+                "name": "Python 3.11"
+              },
+              "vendor": {
+                "id": 555,
+                "name": "Python Software Foundation"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "Python 3.11 64-bit (User)",
+              "methods": {}
             }
           }
         },
@@ -141975,6 +142746,10 @@ SUPPORT_CHARTS = {
                           "channel": {
                             "_supported": false,
                             "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
                           }
                         }
                       },
@@ -142080,6 +142855,10 @@ SUPPORT_CHARTS = {
                             }
                           },
                           "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
                             "_supported": false,
                             "_optional": true
                           }
@@ -144925,6 +145704,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 3791,
               "version": "14.37.2.0"
+            },
+            {
+              "signature": 6291,
+              "version": "26.4.3.0"
             }
           ],
           "labels": [],
@@ -145073,6 +145856,26 @@ SUPPORT_CHARTS = {
                   }
                 }
               }
+            },
+            "6291": {
+              "signature": 6291,
+              "product": {
+                "id": 3484,
+                "name": "Nitro PDF Pro"
+              },
+              "vendor": {
+                "id": 1709,
+                "name": "Nitro Software, Inc."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "Nitro PDF Pro",
+              "methods": {}
             }
           }
         },
@@ -168075,6 +168878,60 @@ SUPPORT_CHARTS = {
                   }
                 },
                 "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  },
                   "104": {
                     "id": 104,
                     "meta_data": {
@@ -168151,6 +169008,60 @@ SUPPORT_CHARTS = {
                   }
                 },
                 "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  },
                   "104": {
                     "id": 104,
                     "meta_data": {
@@ -183876,6 +184787,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 4312,
               "version": "2026.1.2"
+            },
+            {
+              "signature": 6377,
+              "version": "2026.2"
             }
           ],
           "labels": [],
@@ -183900,6 +184815,26 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "JetBrains MPS",
+              "methods": {}
+            },
+            "6377": {
+              "signature": 6377,
+              "product": {
+                "id": 3860,
+                "name": "JetBrains MPS"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains MPS 2026.2",
               "methods": {}
             }
           }
@@ -183944,6 +184879,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 4314,
               "version": "18.24.5"
+            },
+            {
+              "signature": 6373,
+              "version": "18.27.0"
             }
           ],
           "labels": [],
@@ -183967,6 +184906,26 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "winget",
+              "sig_name": "Atuin",
+              "methods": {}
+            },
+            "6373": {
+              "signature": 6373,
+              "product": {
+                "id": 3862,
+                "name": "Atuin"
+              },
+              "vendor": {
+                "id": 2020,
+                "name": "Atuin"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
               "sig_name": "Atuin",
               "methods": {}
             }
@@ -184182,6 +185141,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 4326,
               "version": "12.18.0"
+            },
+            {
+              "signature": 6295,
+              "version": "12.29.0"
             }
           ],
           "labels": [],
@@ -184205,6 +185168,34 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "winget",
+              "sig_name": "pnpm (winget)",
+              "methods": {
+                "constant": {
+                  "102": {
+                    "id": 102,
+                    "code": -11,
+                    "name": "Run"
+                  }
+                }
+              }
+            },
+            "6295": {
+              "signature": 6295,
+              "product": {
+                "id": 3874,
+                "name": "pnpm"
+              },
+              "vendor": {
+                "id": 2032,
+                "name": "pnpm"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
               "sig_name": "pnpm",
               "methods": {
                 "constant": {
@@ -184212,6 +185203,72 @@ SUPPORT_CHARTS = {
                     "id": 102,
                     "code": -11,
                     "name": "Run"
+                  },
+                  "106": {
+                    "id": 106,
+                    "code": -11,
+                    "name": "GetUninstallString"
+                  },
+                  "110": {
+                    "id": 110,
+                    "code": -11,
+                    "name": "GetUninstallHive"
+                  }
+                },
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
                   }
                 }
               }
@@ -198570,6 +199627,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 4877,
               "version": "4.0.1"
+            },
+            {
+              "signature": 6296,
+              "version": "4.1.0"
             }
           ],
           "labels": [],
@@ -198594,6 +199655,26 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "YTDownloader",
+              "methods": {}
+            },
+            "6296": {
+              "signature": 6296,
+              "product": {
+                "id": 4418,
+                "name": "YTDownloader"
+              },
+              "vendor": {
+                "id": 2499,
+                "name": "Andrew"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "YTDownloader (User)",
               "methods": {}
             }
           }
@@ -200703,6 +201784,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 4961,
               "version": "2.6.1"
+            },
+            {
+              "signature": 6277,
+              "version": "2.6.0"
             }
           ],
           "labels": [],
@@ -200726,6 +201811,26 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "winget",
+              "sig_name": "gsudo",
+              "methods": {}
+            },
+            "6277": {
+              "signature": 6277,
+              "product": {
+                "id": 4500,
+                "name": "gsudo"
+              },
+              "vendor": {
+                "id": 2577,
+                "name": "Gerardo Grignoli"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
               "sig_name": "gsudo",
               "methods": {}
             }
@@ -228525,43 +229630,43 @@ SUPPORT_CHARTS = {
           "tested_points": [
             {
               "signature": 6163,
-              "version": "252.28539.162.0-DB"
+              "version": "2025.2.6.2"
             },
             {
               "signature": 6164,
-              "version": "252.28539.162.0-DB"
+              "version": "2025.2.6.2"
             },
             {
               "signature": 6165,
-              "version": "253.33813.116.0-DB"
+              "version": "2025.3.6.2"
             },
             {
               "signature": 6166,
-              "version": "253.33813.116.0-DB"
+              "version": "2025.3.6.2"
             },
             {
               "signature": 6167,
-              "version": "261.27258.165.0-DB"
+              "version": "2026.1.4.2"
             },
             {
               "signature": 6168,
-              "version": "261.27258.165.0-DB"
+              "version": "2026.1.4.2"
             },
             {
               "signature": 6169,
-              "version": "262.13037.17.0-DB"
+              "version": "2026.2.8"
             },
             {
               "signature": 6170,
-              "version": "262.13037.17.0-DB"
+              "version": "2026.2.8"
             },
             {
               "signature": 6171,
-              "version": "263.8311.197.0-DB"
+              "version": "2026.3.1"
             },
             {
               "signature": 6172,
-              "version": "263.8311.197.0-DB"
+              "version": "2026.3.1"
             }
           ],
           "labels": [],
@@ -228586,7 +229691,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "DataGrip 2025.2 (User)",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6164": {
               "signature": 6164,
@@ -228606,7 +229768,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "DataGrip 2025.2",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6165": {
               "signature": 6165,
@@ -228626,7 +229845,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "DataGrip 2025.3 (User)",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6166": {
               "signature": 6166,
@@ -228646,7 +229922,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "DataGrip 2025.3",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6167": {
               "signature": 6167,
@@ -228666,7 +229999,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "DataGrip 2026.1 (User)",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6168": {
               "signature": 6168,
@@ -228686,7 +230076,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "DataGrip 2026.1",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6169": {
               "signature": 6169,
@@ -228706,7 +230153,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "DataGrip 2026.2 (User)",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6170": {
               "signature": 6170,
@@ -228726,7 +230230,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "DataGrip 2026.2",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6171": {
               "signature": 6171,
@@ -228746,7 +230307,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "DataGrip 2026.3 (User)",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6172": {
               "signature": 6172,
@@ -228766,7 +230384,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "DataGrip 2026.3",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             }
           }
         },
@@ -228809,27 +230484,27 @@ SUPPORT_CHARTS = {
           "tested_points": [
             {
               "signature": 6174,
-              "version": "252.28539.163.0-DS"
+              "version": "2025.2.4.2"
             },
             {
               "signature": 6175,
-              "version": "252.28539.163.0-DS"
+              "version": "2025.2.4.2"
             },
             {
               "signature": 6176,
-              "version": "253.33813.117.0-DS"
+              "version": "2025.3.3.2"
             },
             {
               "signature": 6177,
-              "version": "253.33813.117.0-DS"
+              "version": "2025.3.3.2"
             },
             {
               "signature": 6178,
-              "version": "261.27258.166.0-DS"
+              "version": "2026.1.3.2"
             },
             {
               "signature": 6179,
-              "version": "261.27258.166.0-DS"
+              "version": "2026.1.3.2"
             }
           ],
           "labels": [],
@@ -228854,7 +230529,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "DataSpell 2025.2 (User)",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6175": {
               "signature": 6175,
@@ -228874,7 +230606,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "DataSpell 2025.2",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6176": {
               "signature": 6176,
@@ -228894,7 +230683,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "DataSpell 2025.3 (User)",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6177": {
               "signature": 6177,
@@ -228914,7 +230760,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "DataSpell 2025.3",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6178": {
               "signature": 6178,
@@ -228934,7 +230837,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "DataSpell 2026.1 (User)",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6179": {
               "signature": 6179,
@@ -228954,7 +230914,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "DataSpell 2026.1",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             }
           }
         },
@@ -229439,43 +231456,43 @@ SUPPORT_CHARTS = {
           "tested_points": [
             {
               "signature": 6204,
-              "version": "252.28238.6.0-GW"
+              "version": "2025.2.5"
             },
             {
               "signature": 6205,
-              "version": "252.28238.6.0-GW"
+              "version": "2025.2.5"
             },
             {
               "signature": 6206,
-              "version": "253.30387.104.0-GW"
+              "version": "2025.3.2"
             },
             {
               "signature": 6207,
-              "version": "253.30387.104.0-GW"
+              "version": "2025.3.2"
             },
             {
               "signature": 6208,
-              "version": "262.11879.99.0-GW"
+              "version": "2026.1.3"
             },
             {
               "signature": 6209,
-              "version": "261.25134.98.0-GW"
+              "version": "2026.1.3"
             },
             {
               "signature": 6210,
-              "version": "262.11879.99.0-GW"
+              "version": "2026.2.4"
             },
             {
               "signature": 6211,
-              "version": "262.11879.99.0-GW"
+              "version": "2026.2.4"
             },
             {
               "signature": 6212,
-              "version": "263.8311.151.0-GW"
+              "version": "2026.3.1"
             },
             {
               "signature": 6213,
-              "version": "263.8311.151.0-GW"
+              "version": "2026.3.1"
             }
           ],
           "labels": [],
@@ -229500,7 +231517,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "JetBrains Gateway 2025.2 (User)",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6205": {
               "signature": 6205,
@@ -229520,7 +231594,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "JetBrains Gateway 2025.2",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6206": {
               "signature": 6206,
@@ -229540,7 +231671,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "JetBrains Gateway 2025.3 (User)",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6207": {
               "signature": 6207,
@@ -229560,7 +231748,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "JetBrains Gateway 2025.3",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6208": {
               "signature": 6208,
@@ -229580,7 +231825,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "JetBrains Gateway 2026.1 (User)",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6209": {
               "signature": 6209,
@@ -229600,7 +231902,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "JetBrains Gateway 2026.1",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6210": {
               "signature": 6210,
@@ -229620,7 +231979,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "JetBrains Gateway 2026.2 (User)",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6211": {
               "signature": 6211,
@@ -229640,7 +232056,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "JetBrains Gateway 2026.2",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6212": {
               "signature": 6212,
@@ -229660,7 +232133,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "JetBrains Gateway 2026.3 (User)",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6213": {
               "signature": 6213,
@@ -229680,7 +232210,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "JetBrains Gateway 2026.3",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             }
           }
         },
@@ -230301,43 +232888,43 @@ SUPPORT_CHARTS = {
           "tested_points": [
             {
               "signature": 6234,
-              "version": "252.28539.165.0-GO"
+              "version": "2025.2.6.4"
             },
             {
               "signature": 6235,
-              "version": "252.28539.165.0-GO"
+              "version": "2025.2.6.4"
             },
             {
               "signature": 6236,
-              "version": "253.33813.119.0-GO"
+              "version": "2025.3.5.3"
             },
             {
               "signature": 6237,
-              "version": "253.33813.119.0-GO"
+              "version": "2025.3.5.3"
             },
             {
               "signature": 6238,
-              "version": "261.27258.168.0-GO"
+              "version": "2026.1.5.2"
             },
             {
               "signature": 6239,
-              "version": "261.27258.168.0-GO"
+              "version": "2026.1.5.2"
             },
             {
               "signature": 6240,
-              "version": "262.13037.27.0-GO"
+              "version": "2026.2.6"
             },
             {
               "signature": 6241,
-              "version": "262.13037.27.0-GO"
+              "version": "2026.2.6"
             },
             {
               "signature": 6242,
-              "version": "263.8311.214.0-GO"
+              "version": "2026.3.1"
             },
             {
               "signature": 6243,
-              "version": "263.8311.214.0-GO"
+              "version": "2026.3.1"
             }
           ],
           "labels": [],
@@ -230362,7 +232949,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "GoLand 2025.2 (User)",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6235": {
               "signature": 6235,
@@ -230382,7 +233026,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "GoLand 2025.2",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6236": {
               "signature": 6236,
@@ -230402,7 +233103,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "GoLand 2025.3 (User)",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6237": {
               "signature": 6237,
@@ -230422,7 +233180,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "GoLand 2025.3",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6238": {
               "signature": 6238,
@@ -230442,7 +233257,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "GoLand 2026.1 (User)",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6239": {
               "signature": 6239,
@@ -230462,7 +233334,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "GoLand 2026.1",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6240": {
               "signature": 6240,
@@ -230482,7 +233411,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "GoLand 2026.2 (User)",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6241": {
               "signature": 6241,
@@ -230502,7 +233488,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "GoLand 2026.2",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6242": {
               "signature": 6242,
@@ -230522,7 +233565,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "GoLand 2026.3 (User)",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6243": {
               "signature": 6243,
@@ -230542,7 +233642,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "GoLand 2026.3",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             }
           }
         },
@@ -230619,43 +233776,43 @@ SUPPORT_CHARTS = {
           "tested_points": [
             {
               "signature": 6247,
-              "version": "263.8311.205.0-RD"
+              "version": "2026.3.1"
             },
             {
               "signature": 6248,
-              "version": "263.8311.205.0-RD"
+              "version": "2026.3.1"
             },
             {
               "signature": 6249,
-              "version": "262.12573.64.0-RD"
+              "version": "2026.2.5.1"
             },
             {
               "signature": 6250,
-              "version": "262.12573.64.0-RD"
+              "version": "2026.2.5.1"
             },
             {
               "signature": 6251,
-              "version": "261.27258.175.0-RD"
+              "version": "2026.1.5.4"
             },
             {
               "signature": 6252,
-              "version": "261.27258.175.0-RD"
+              "version": "2026.1.5.4"
             },
             {
               "signature": 6254,
-              "version": "253.33813.126.0-RD"
+              "version": "2025.3.5.4"
             },
             {
               "signature": 6255,
-              "version": "253.33813.126.0-RD"
+              "version": "2025.3.5.4"
             },
             {
               "signature": 6256,
-              "version": "252.28539.172.0-RD"
+              "version": "2025.2.6.3"
             },
             {
               "signature": 6257,
-              "version": "252.28539.172.0-RD"
+              "version": "2025.2.6.3"
             }
           ],
           "labels": [],
@@ -230680,7 +233837,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "JetBrains Rider 2026.3",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6248": {
               "signature": 6248,
@@ -230700,7 +233914,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "JetBrains Rider 2026.3 (User)",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6249": {
               "signature": 6249,
@@ -230720,7 +233991,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "JetBrains Rider 2026.2",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6250": {
               "signature": 6250,
@@ -230740,7 +234068,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "JetBrains Rider 2026.2 (User)",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6251": {
               "signature": 6251,
@@ -230760,7 +234145,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "JetBrains Rider 2026.1",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6252": {
               "signature": 6252,
@@ -230780,7 +234222,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "JetBrains Rider 2026.1 (User)",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6254": {
               "signature": 6254,
@@ -230800,7 +234299,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "JetBrains Rider 2025.3",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6255": {
               "signature": 6255,
@@ -230820,7 +234376,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "JetBrains Rider 2025.3 (User)",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6256": {
               "signature": 6256,
@@ -230840,7 +234453,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "JetBrains Rider 2025.2",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             },
             "6257": {
               "signature": 6257,
@@ -230860,7 +234530,64 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "JetBrains Rider 2025.2 (User)",
-              "methods": {}
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
             }
           }
         },
@@ -230894,6 +234621,3434 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "Keyboard Cleaner",
+              "methods": {}
+            }
+          }
+        },
+        "5671": {
+          "id": 5671,
+          "tested_points": [
+            {
+              "signature": 6267,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Columnar",
+          "signatures": {
+            "6267": {
+              "signature": 6267,
+              "product": {
+                "id": 5671,
+                "name": "Columnar"
+              },
+              "vendor": {
+                "id": 3562,
+                "name": "AmitkroutTheDev"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Columnar",
+              "methods": {}
+            }
+          }
+        },
+        "5672": {
+          "id": 5672,
+          "tested_points": [
+            {
+              "signature": 6268,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "JOR",
+          "signatures": {
+            "6268": {
+              "signature": 6268,
+              "product": {
+                "id": 5672,
+                "name": "JOR"
+              },
+              "vendor": {
+                "id": 3563,
+                "name": "zypherison"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "JOR",
+              "methods": {}
+            }
+          }
+        },
+        "5673": {
+          "id": 5673,
+          "tested_points": [
+            {
+              "signature": 6269,
+              "version": "7.5.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Flnet",
+          "signatures": {
+            "6269": {
+              "signature": 6269,
+              "product": {
+                "id": 5673,
+                "name": "Flnet"
+              },
+              "vendor": {
+                "id": 3564,
+                "name": "W1HKJ Software"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Flnet",
+              "methods": {}
+            }
+          }
+        },
+        "5674": {
+          "id": 5674,
+          "tested_points": [
+            {
+              "signature": 6271,
+              "version": "11.30.0.632"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "GerbView",
+          "signatures": {
+            "6271": {
+              "signature": 6271,
+              "product": {
+                "id": 5674,
+                "name": "GerbView"
+              },
+              "vendor": {
+                "id": 3565,
+                "name": "Software Companions"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "GerbView",
+              "methods": {}
+            }
+          }
+        },
+        "5675": {
+          "id": 5675,
+          "tested_points": [
+            {
+              "signature": 6272,
+              "version": "5.0.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "PresenceJam",
+          "signatures": {
+            "6272": {
+              "signature": 6272,
+              "product": {
+                "id": 5675,
+                "name": "PresenceJam"
+              },
+              "vendor": {
+                "id": 3566,
+                "name": "PresenceJam"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "PresenceJam",
+              "methods": {}
+            }
+          }
+        },
+        "5676": {
+          "id": 5676,
+          "tested_points": [
+            {
+              "signature": 6273,
+              "version": "0.117.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Motion Desktop App",
+          "signatures": {
+            "6273": {
+              "signature": 6273,
+              "product": {
+                "id": 5676,
+                "name": "Motion Desktop App"
+              },
+              "vendor": {
+                "id": 3567,
+                "name": "MotionTeam"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Motion Desktop App",
+              "methods": {}
+            }
+          }
+        },
+        "5677": {
+          "id": 5677,
+          "tested_points": [],
+          "labels": [],
+          "languages": [],
+          "name": "Zenit",
+          "signatures": {
+            "6274": {
+              "signature": 6274,
+              "product": {
+                "id": 5677,
+                "name": "Zenit"
+              },
+              "vendor": {
+                "id": 3568,
+                "name": "Rouchant"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Zenit",
+              "methods": {}
+            }
+          }
+        },
+        "5678": {
+          "id": 5678,
+          "tested_points": [
+            {
+              "signature": 6275,
+              "version": "2026.12.3.51+cd2efcb0384423d30004caa3831b81d06a7697b3"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Straumr",
+          "signatures": {
+            "6275": {
+              "signature": 6275,
+              "product": {
+                "id": 5678,
+                "name": "Straumr"
+              },
+              "vendor": {
+                "id": 3569,
+                "name": "Albin Alm"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Straumr",
+              "methods": {}
+            }
+          }
+        },
+        "5679": {
+          "id": 5679,
+          "tested_points": [
+            {
+              "signature": 6276,
+              "version": "2.3.2.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "SimpliPlay",
+          "signatures": {
+            "6276": {
+              "signature": 6276,
+              "product": {
+                "id": 5679,
+                "name": "SimpliPlay"
+              },
+              "vendor": {
+                "id": 3570,
+                "name": "Anirudh Sevugan"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "SimpliPlay",
+              "methods": {}
+            }
+          }
+        },
+        "5680": {
+          "id": 5680,
+          "tested_points": [
+            {
+              "signature": 6278,
+              "version": "2026.11.12+1bf3f898dd054d0e7a38af82fd63b7343c0746cf"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "ScreenshotAnnotator",
+          "signatures": {
+            "6278": {
+              "signature": 6278,
+              "product": {
+                "id": 5680,
+                "name": "ScreenshotAnnotator"
+              },
+              "vendor": {
+                "id": 3345,
+                "name": "Siarhei Kuchuk"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "ScreenshotAnnotator",
+              "methods": {}
+            }
+          }
+        },
+        "5682": {
+          "id": 5682,
+          "tested_points": [
+            {
+              "signature": 6280,
+              "version": "0.117.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Motion",
+          "signatures": {
+            "6280": {
+              "signature": 6280,
+              "product": {
+                "id": 5682,
+                "name": "Motion"
+              },
+              "vendor": {
+                "id": 3572,
+                "name": "Nexusbird, Inc."
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Motion",
+              "methods": {}
+            }
+          }
+        },
+        "5683": {
+          "id": 5683,
+          "tested_points": [
+            {
+              "signature": 6281,
+              "version": "0.10.2"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "ExaTerm",
+          "signatures": {
+            "6281": {
+              "signature": 6281,
+              "product": {
+                "id": 5683,
+                "name": "ExaTerm"
+              },
+              "vendor": {
+                "id": 3573,
+                "name": "caribouhy"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "ExaTerm",
+              "methods": {}
+            }
+          }
+        },
+        "5684": {
+          "id": 5684,
+          "tested_points": [
+            {
+              "signature": 6282,
+              "version": "1.9.1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "EXIFmod",
+          "signatures": {
+            "6282": {
+              "signature": 6282,
+              "product": {
+                "id": 5684,
+                "name": "EXIFmod"
+              },
+              "vendor": {
+                "id": 3574,
+                "name": "prettyoaktree"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "EXIFmod",
+              "methods": {}
+            }
+          }
+        },
+        "5685": {
+          "id": 5685,
+          "tested_points": [
+            {
+              "signature": 6283,
+              "version": "1.0.9"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "UniCreate",
+          "signatures": {
+            "6283": {
+              "signature": 6283,
+              "product": {
+                "id": 5685,
+                "name": "UniCreate"
+              },
+              "vendor": {
+                "id": 3543,
+                "name": "Drrakendu78"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "UniCreate",
+              "methods": {}
+            }
+          }
+        },
+        "5686": {
+          "id": 5686,
+          "tested_points": [
+            {
+              "signature": 6284,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Koncierge UI",
+          "signatures": {
+            "6284": {
+              "signature": 6284,
+              "product": {
+                "id": 5686,
+                "name": "Koncierge UI"
+              },
+              "vendor": {
+                "id": 3575,
+                "name": "Davide Maggi"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Koncierge UI",
+              "methods": {}
+            }
+          }
+        },
+        "5691": {
+          "id": 5691,
+          "tested_points": [
+            {
+              "signature": 6289,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Pin Action",
+          "signatures": {
+            "6289": {
+              "signature": 6289,
+              "product": {
+                "id": 5691,
+                "name": "Pin Action"
+              },
+              "vendor": {
+                "id": 3386,
+                "name": "DuckStudio"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Pin Action",
+              "methods": {}
+            }
+          }
+        },
+        "5692": {
+          "id": 5692,
+          "tested_points": [
+            {
+              "signature": 6290,
+              "version": "2.0.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "InputBar",
+          "signatures": {
+            "6290": {
+              "signature": 6290,
+              "product": {
+                "id": 5692,
+                "name": "InputBar"
+              },
+              "vendor": {
+                "id": 3409,
+                "name": "Ephraem"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "InputBar",
+              "methods": {}
+            }
+          }
+        },
+        "5693": {
+          "id": 5693,
+          "tested_points": [
+            {
+              "signature": 6292,
+              "version": "8.4.6.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "CK PDF Unlocker",
+          "signatures": {
+            "6292": {
+              "signature": 6292,
+              "product": {
+                "id": 5693,
+                "name": "CK PDF Unlocker"
+              },
+              "vendor": {
+                "id": 3579,
+                "name": "epatels"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "CK PDF Unlocker",
+              "methods": {}
+            }
+          }
+        },
+        "5694": {
+          "id": 5694,
+          "tested_points": [
+            {
+              "signature": 6293,
+              "version": "0.9.5.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "RestApia",
+          "signatures": {
+            "6293": {
+              "signature": 6293,
+              "product": {
+                "id": 5694,
+                "name": "RestApia"
+              },
+              "vendor": {
+                "id": 3580,
+                "name": "RestApia"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "RestApia",
+              "methods": {}
+            }
+          }
+        },
+        "5695": {
+          "id": 5695,
+          "tested_points": [
+            {
+              "signature": 6297,
+              "version": "0.1.8.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Eh's clipboard",
+          "signatures": {
+            "6297": {
+              "signature": 6297,
+              "product": {
+                "id": 5695,
+                "name": "Eh's clipboard"
+              },
+              "vendor": {
+                "id": 3581,
+                "name": "Eh"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Eh's clipboard",
+              "methods": {}
+            }
+          }
+        },
+        "5696": {
+          "id": 5696,
+          "tested_points": [
+            {
+              "signature": 6298,
+              "version": "7.12.3.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "esignatur by scrive",
+          "signatures": {
+            "6298": {
+              "signature": 6298,
+              "product": {
+                "id": 5696,
+                "name": "esignatur by scrive"
+              },
+              "vendor": {
+                "id": 3582,
+                "name": "esignatur DK ApS"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "esignatur by scrive",
+              "methods": {}
+            }
+          }
+        },
+        "5697": {
+          "id": 5697,
+          "tested_points": [
+            {
+              "signature": 6299,
+              "version": "0.28.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Tabularis",
+          "signatures": {
+            "6299": {
+              "signature": 6299,
+              "product": {
+                "id": 5697,
+                "name": "Tabularis"
+              },
+              "vendor": {
+                "id": 3583,
+                "name": "Debba"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "Tabularis",
+              "methods": {}
+            }
+          }
+        },
+        "5698": {
+          "id": 5698,
+          "tested_points": [
+            {
+              "signature": 6300,
+              "version": "1.0.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "WinRemap",
+          "signatures": {
+            "6300": {
+              "signature": 6300,
+              "product": {
+                "id": 5698,
+                "name": "WinRemap"
+              },
+              "vendor": {
+                "id": 3584,
+                "name": "Daiki Suganuma"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "WinRemap",
+              "methods": {}
+            }
+          }
+        },
+        "5699": {
+          "id": 5699,
+          "tested_points": [
+            {
+              "signature": 6301,
+              "version": "1.5.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "SafeShot",
+          "signatures": {
+            "6301": {
+              "signature": 6301,
+              "product": {
+                "id": 5699,
+                "name": "SafeShot"
+              },
+              "vendor": {
+                "id": 3585,
+                "name": "Matheus Chiappina"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "SafeShot",
+              "methods": {}
+            }
+          }
+        },
+        "5700": {
+          "id": 5700,
+          "tested_points": [
+            {
+              "signature": 6302,
+              "version": "1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "BereneApp",
+          "signatures": {
+            "6302": {
+              "signature": 6302,
+              "product": {
+                "id": 5700,
+                "name": "BereneApp"
+              },
+              "vendor": {
+                "id": 3586,
+                "name": "Berene Foundation"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "BereneApp",
+              "methods": {}
+            }
+          }
+        },
+        "5701": {
+          "id": 5701,
+          "tested_points": [
+            {
+              "signature": 6303,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "IBM Semeru Runtime Open Edition (JDK) 26",
+          "signatures": {
+            "6303": {
+              "signature": 6303,
+              "product": {
+                "id": 5701,
+                "name": "IBM Semeru Runtime Open Edition (JDK) 26"
+              },
+              "vendor": {
+                "id": 1837,
+                "name": "Semeru"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "IBM Semeru Runtime Open Edition (JDK) 26",
+              "methods": {}
+            }
+          }
+        },
+        "5702": {
+          "id": 5702,
+          "tested_points": [
+            {
+              "signature": 6304,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "IBM Semeru Runtime Open Edition (JRE) 26",
+          "signatures": {
+            "6304": {
+              "signature": 6304,
+              "product": {
+                "id": 5702,
+                "name": "IBM Semeru Runtime Open Edition (JRE) 26"
+              },
+              "vendor": {
+                "id": 1837,
+                "name": "Semeru"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "IBM Semeru Runtime Open Edition (JRE) 26",
+              "methods": {}
+            }
+          }
+        },
+        "5703": {
+          "id": 5703,
+          "tested_points": [
+            {
+              "signature": 6305,
+              "version": "3.0.0+054321452055ff2140396afc1d5719986617f92b"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "TestPackage",
+          "signatures": {
+            "6305": {
+              "signature": 6305,
+              "product": {
+                "id": 5703,
+                "name": "TestPackage"
+              },
+              "vendor": {
+                "id": 3587,
+                "name": "RWK Systems"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "TestPackage",
+              "methods": {}
+            }
+          }
+        },
+        "5704": {
+          "id": 5704,
+          "tested_points": [
+            {
+              "signature": 6306,
+              "version": "1.1.1+c10969abe8f2b57f9adac9224c8d466ac148505c"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "WinEnvEdit",
+          "signatures": {
+            "6306": {
+              "signature": 6306,
+              "product": {
+                "id": 5704,
+                "name": "WinEnvEdit"
+              },
+              "vendor": {
+                "id": 3588,
+                "name": "meop"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "WinEnvEdit",
+              "methods": {}
+            }
+          }
+        },
+        "5706": {
+          "id": 5706,
+          "tested_points": [
+            {
+              "signature": 6308,
+              "version": "1.4.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "HopsMD",
+          "signatures": {
+            "6308": {
+              "signature": 6308,
+              "product": {
+                "id": 5706,
+                "name": "HopsMD"
+              },
+              "vendor": {
+                "id": 3590,
+                "name": "CloudBrew"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "HopsMD",
+              "methods": {}
+            }
+          }
+        },
+        "5707": {
+          "id": 5707,
+          "tested_points": [
+            {
+              "signature": 6309,
+              "version": "1.2.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Trayffeine",
+          "signatures": {
+            "6309": {
+              "signature": 6309,
+              "product": {
+                "id": 5707,
+                "name": "Trayffeine"
+              },
+              "vendor": {
+                "id": 3591,
+                "name": "Rodrigo Antonioli"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Trayffeine",
+              "methods": {}
+            }
+          }
+        },
+        "5708": {
+          "id": 5708,
+          "tested_points": [
+            {
+              "signature": 6310,
+              "version": "v1.6.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Arc Agent",
+          "signatures": {
+            "6310": {
+              "signature": 6310,
+              "product": {
+                "id": 5708,
+                "name": "Arc Agent"
+              },
+              "vendor": {
+                "id": 3592,
+                "name": "Jul13n1"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Arc Agent",
+              "methods": {}
+            }
+          }
+        },
+        "5709": {
+          "id": 5709,
+          "tested_points": [
+            {
+              "signature": 6311,
+              "version": "1.4.1+445780f3db5c3412ae650121373d854cac486f8c"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "MyExpenses",
+          "signatures": {
+            "6311": {
+              "signature": 6311,
+              "product": {
+                "id": 5709,
+                "name": "MyExpenses"
+              },
+              "vendor": {
+                "id": 3593,
+                "name": "TheR7angelo"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "MyExpenses",
+              "methods": {}
+            }
+          }
+        },
+        "5710": {
+          "id": 5710,
+          "tested_points": [
+            {
+              "signature": 6312,
+              "version": "0.4.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "HSEmulate",
+          "signatures": {
+            "6312": {
+              "signature": 6312,
+              "product": {
+                "id": 5710,
+                "name": "HSEmulate"
+              },
+              "vendor": {
+                "id": 3594,
+                "name": "Morgan Z West"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "HSEmulate",
+              "methods": {}
+            }
+          }
+        },
+        "5711": {
+          "id": 5711,
+          "tested_points": [
+            {
+              "signature": 6313,
+              "version": "0.18.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "LocalPDF Studio",
+          "signatures": {
+            "6313": {
+              "signature": 6313,
+              "product": {
+                "id": 5711,
+                "name": "LocalPDF Studio"
+              },
+              "vendor": {
+                "id": 3595,
+                "name": "Aiden Park"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "LocalPDF Studio",
+              "methods": {}
+            }
+          }
+        },
+        "5713": {
+          "id": 5713,
+          "tested_points": [
+            {
+              "signature": 6315,
+              "version": "1.0.6"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "dbxignore",
+          "signatures": {
+            "6315": {
+              "signature": 6315,
+              "product": {
+                "id": 5713,
+                "name": "dbxignore"
+              },
+              "vendor": {
+                "id": 3597,
+                "name": "Kilo Scheffer"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "dbxignore",
+              "methods": {}
+            }
+          }
+        },
+        "5714": {
+          "id": 5714,
+          "tested_points": [
+            {
+              "signature": 6316,
+              "version": "26.5.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Ariane",
+          "signatures": {
+            "6316": {
+              "signature": 6316,
+              "product": {
+                "id": 5714,
+                "name": "Ariane"
+              },
+              "vendor": {
+                "id": 3598,
+                "name": "Ariane's Line"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Ariane",
+              "methods": {}
+            }
+          }
+        },
+        "5715": {
+          "id": 5715,
+          "tested_points": [
+            {
+              "signature": 6317,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Koyubi SKK",
+          "signatures": {
+            "6317": {
+              "signature": 6317,
+              "product": {
+                "id": 5715,
+                "name": "Koyubi SKK"
+              },
+              "vendor": {
+                "id": 3599,
+                "name": "Koyubi Project"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Koyubi SKK",
+              "methods": {}
+            }
+          }
+        },
+        "5716": {
+          "id": 5716,
+          "tested_points": [],
+          "labels": [],
+          "languages": [],
+          "name": "Donkey for Oracle",
+          "signatures": {
+            "6318": {
+              "signature": 6318,
+              "product": {
+                "id": 5716,
+                "name": "Donkey for Oracle"
+              },
+              "vendor": {
+                "id": 3600,
+                "name": "COAS software systems"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Donkey for Oracle",
+              "methods": {}
+            }
+          }
+        },
+        "5717": {
+          "id": 5717,
+          "tested_points": [
+            {
+              "signature": 6319,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Registry",
+          "signatures": {
+            "6319": {
+              "signature": 6319,
+              "product": {
+                "id": 5717,
+                "name": "Registry"
+              },
+              "vendor": {
+                "id": 3399,
+                "name": "Chromatic"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Registry",
+              "methods": {}
+            }
+          }
+        },
+        "5718": {
+          "id": 5718,
+          "tested_points": [
+            {
+              "signature": 6320,
+              "version": "1.1.3.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Semvery",
+          "signatures": {
+            "6320": {
+              "signature": 6320,
+              "product": {
+                "id": 5718,
+                "name": "Semvery"
+              },
+              "vendor": {
+                "id": 3601,
+                "name": "Siak Hooi"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Semvery",
+              "methods": {}
+            }
+          }
+        },
+        "5719": {
+          "id": 5719,
+          "tested_points": [
+            {
+              "signature": 6321,
+              "version": "1.6.4.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "JexlExecutor",
+          "signatures": {
+            "6321": {
+              "signature": 6321,
+              "product": {
+                "id": 5719,
+                "name": "JexlExecutor"
+              },
+              "vendor": {
+                "id": 3601,
+                "name": "Siak Hooi"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "JexlExecutor",
+              "methods": {}
+            }
+          }
+        },
+        "5720": {
+          "id": 5720,
+          "tested_points": [
+            {
+              "signature": 6322,
+              "version": "1.2.8"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "OpenReader",
+          "signatures": {
+            "6322": {
+              "signature": 6322,
+              "product": {
+                "id": 5720,
+                "name": "OpenReader"
+              },
+              "vendor": {
+                "id": 3602,
+                "name": "Sparsh Sam"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "OpenReader",
+              "methods": {}
+            }
+          }
+        },
+        "5721": {
+          "id": 5721,
+          "tested_points": [
+            {
+              "signature": 6323,
+              "version": "2.1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Celestial",
+          "signatures": {
+            "6323": {
+              "signature": 6323,
+              "product": {
+                "id": 5721,
+                "name": "Celestial"
+              },
+              "vendor": {
+                "id": 3603,
+                "name": "Celestial"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Celestial",
+              "methods": {}
+            }
+          }
+        },
+        "5722": {
+          "id": 5722,
+          "tested_points": [
+            {
+              "signature": 6324,
+              "version": "26.2.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "BeagleEditor",
+          "signatures": {
+            "6324": {
+              "signature": 6324,
+              "product": {
+                "id": 5722,
+                "name": "BeagleEditor"
+              },
+              "vendor": {
+                "id": 3604,
+                "name": "BeagleEditor Team"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "BeagleEditor",
+              "methods": {}
+            }
+          }
+        },
+        "5724": {
+          "id": 5724,
+          "tested_points": [
+            {
+              "signature": 6326,
+              "version": "1.1.4+b5023862a25275c73af022d3e387e8a54bb0ee32"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "ClickPOS Proxy",
+          "signatures": {
+            "6326": {
+              "signature": 6326,
+              "product": {
+                "id": 5724,
+                "name": "ClickPOS Proxy"
+              },
+              "vendor": {
+                "id": 3606,
+                "name": "ClickPOS Pty Ltd"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "ClickPOS Proxy",
+              "methods": {}
+            }
+          }
+        },
+        "5725": {
+          "id": 5725,
+          "tested_points": [
+            {
+              "signature": 6327,
+              "version": "0.4.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "zoio",
+          "signatures": {
+            "6327": {
+              "signature": 6327,
+              "product": {
+                "id": 5725,
+                "name": "zoio"
+              },
+              "vendor": {
+                "id": 3607,
+                "name": "Marcelo Duarte Trevisani"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "zoio",
+              "methods": {}
+            }
+          }
+        },
+        "5726": {
+          "id": 5726,
+          "tested_points": [
+            {
+              "signature": 6328,
+              "version": "0.3.18"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "SearchBox",
+          "signatures": {
+            "6328": {
+              "signature": 6328,
+              "product": {
+                "id": 5726,
+                "name": "SearchBox"
+              },
+              "vendor": {
+                "id": 3608,
+                "name": "SourceBox LLC"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "SearchBox",
+              "methods": {}
+            }
+          }
+        },
+        "5728": {
+          "id": 5728,
+          "tested_points": [
+            {
+              "signature": 6330,
+              "version": "1.4.7+6639668253ae202b277c3b71918c372d8ed237b7"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Provix",
+          "signatures": {
+            "6330": {
+              "signature": 6330,
+              "product": {
+                "id": 5728,
+                "name": "Provix"
+              },
+              "vendor": {
+                "id": 3610,
+                "name": "Provix"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Provix",
+              "methods": {}
+            }
+          }
+        },
+        "5729": {
+          "id": 5729,
+          "tested_points": [
+            {
+              "signature": 6331,
+              "version": "1.0.2"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "MFA-Forge",
+          "signatures": {
+            "6331": {
+              "signature": 6331,
+              "product": {
+                "id": 5729,
+                "name": "MFA-Forge"
+              },
+              "vendor": {
+                "id": 3611,
+                "name": "wnunezc"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "MFA-Forge",
+              "methods": {}
+            }
+          }
+        },
+        "5730": {
+          "id": 5730,
+          "tested_points": [
+            {
+              "signature": 6332,
+              "version": "6.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "AutoGR Toolkit",
+          "signatures": {
+            "6332": {
+              "signature": 6332,
+              "product": {
+                "id": 5730,
+                "name": "AutoGR Toolkit"
+              },
+              "vendor": {
+                "id": 3612,
+                "name": "Giancan"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "AutoGR Toolkit",
+              "methods": {}
+            }
+          }
+        },
+        "5731": {
+          "id": 5731,
+          "tested_points": [
+            {
+              "signature": 6333,
+              "version": "1.4.6"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Vibes",
+          "signatures": {
+            "6333": {
+              "signature": 6333,
+              "product": {
+                "id": 5731,
+                "name": "Vibes"
+              },
+              "vendor": {
+                "id": 3613,
+                "name": "Ben Modigell"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Vibes",
+              "methods": {}
+            }
+          }
+        },
+        "5733": {
+          "id": 5733,
+          "tested_points": [
+            {
+              "signature": 6335,
+              "version": "4.4.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "DQViewer",
+          "signatures": {
+            "6335": {
+              "signature": 6335,
+              "product": {
+                "id": 5733,
+                "name": "DQViewer"
+              },
+              "vendor": {
+                "id": 3615,
+                "name": "Digiteq Automotive"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "DQViewer",
+              "methods": {}
+            }
+          }
+        },
+        "5735": {
+          "id": 5735,
+          "tested_points": [
+            {
+              "signature": 6337,
+              "version": "1.1.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "WinKit",
+          "signatures": {
+            "6337": {
+              "signature": 6337,
+              "product": {
+                "id": 5735,
+                "name": "WinKit"
+              },
+              "vendor": {
+                "id": 3617,
+                "name": "kayapater"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "WinKit",
+              "methods": {}
+            }
+          }
+        },
+        "5737": {
+          "id": 5737,
+          "tested_points": [
+            {
+              "signature": 6339,
+              "version": "1.1.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "doc-exec",
+          "signatures": {
+            "6339": {
+              "signature": 6339,
+              "product": {
+                "id": 5737,
+                "name": "doc-exec"
+              },
+              "vendor": {
+                "id": 3619,
+                "name": "combostrap"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "doc-exec",
+              "methods": {}
+            }
+          }
+        },
+        "5738": {
+          "id": 5738,
+          "tested_points": [
+            {
+              "signature": 6340,
+              "version": "0.1.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "ReControl",
+          "signatures": {
+            "6340": {
+              "signature": 6340,
+              "product": {
+                "id": 5738,
+                "name": "ReControl"
+              },
+              "vendor": {
+                "id": 3620,
+                "name": "Takuya Tsuchida"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "ReControl",
+              "methods": {}
+            }
+          }
+        },
+        "5739": {
+          "id": 5739,
+          "tested_points": [
+            {
+              "signature": 6341,
+              "version": "1.3.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "RayoAI",
+          "signatures": {
+            "6341": {
+              "signature": 6341,
+              "product": {
+                "id": 5739,
+                "name": "RayoAI"
+              },
+              "vendor": {
+                "id": 3621,
+                "name": "rayoscompany"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "RayoAI",
+              "methods": {}
+            }
+          }
+        },
+        "5742": {
+          "id": 5742,
+          "tested_points": [
+            {
+              "signature": 6344,
+              "version": "2026.3.2"
+            },
+            {
+              "signature": 6345,
+              "version": "2026.3.2"
+            },
+            {
+              "signature": 6346,
+              "version": "2026.2.7"
+            },
+            {
+              "signature": 6347,
+              "version": "2026.2.7"
+            },
+            {
+              "signature": 6348,
+              "version": "2026.1.4.2"
+            },
+            {
+              "signature": 6349,
+              "version": "2026.1.4.2"
+            },
+            {
+              "signature": 6350,
+              "version": "2025.3.7.2"
+            },
+            {
+              "signature": 6351,
+              "version": "2025.3.7.2"
+            },
+            {
+              "signature": 6352,
+              "version": "2025.2.6.2"
+            },
+            {
+              "signature": 6353,
+              "version": "2025.2.6.2"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "RustRover",
+          "signatures": {
+            "6344": {
+              "signature": 6344,
+              "product": {
+                "id": 5742,
+                "name": "RustRover"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "RustRover 2026.3",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "6345": {
+              "signature": 6345,
+              "product": {
+                "id": 5742,
+                "name": "RustRover"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "RustRover 2026.3 (User)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "6346": {
+              "signature": 6346,
+              "product": {
+                "id": 5742,
+                "name": "RustRover"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "RustRover 2026.2",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "6347": {
+              "signature": 6347,
+              "product": {
+                "id": 5742,
+                "name": "RustRover"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "RustRover 2026.2 (User)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "6348": {
+              "signature": 6348,
+              "product": {
+                "id": 5742,
+                "name": "RustRover"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "RustRover 2026.1",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "6349": {
+              "signature": 6349,
+              "product": {
+                "id": 5742,
+                "name": "RustRover"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "RustRover 2026.1 (User)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "6350": {
+              "signature": 6350,
+              "product": {
+                "id": 5742,
+                "name": "RustRover"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "RustRover 2025.3",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "6351": {
+              "signature": 6351,
+              "product": {
+                "id": 5742,
+                "name": "RustRover"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "RustRover 2025.3 (User)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "6352": {
+              "signature": 6352,
+              "product": {
+                "id": 5742,
+                "name": "RustRover"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "RustRover 2025.2",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            },
+            "6353": {
+              "signature": 6353,
+              "product": {
+                "id": 5742,
+                "name": "RustRover"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "RustRover 2025.2 (User)",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "5743": {
+          "id": 5743,
+          "tested_points": [
+            {
+              "signature": 6354,
+              "version": "1.0.0+0ead7b09758653f06b95f7a3996942c22be8fc89"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "AuthGeek",
+          "signatures": {
+            "6354": {
+              "signature": 6354,
+              "product": {
+                "id": 5743,
+                "name": "AuthGeek"
+              },
+              "vendor": {
+                "id": 3448,
+                "name": "TechyGeeksHome"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "AuthGeek",
+              "methods": {}
+            }
+          }
+        },
+        "5744": {
+          "id": 5744,
+          "tested_points": [
+            {
+              "signature": 6355,
+              "version": "1.8.2.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Tekinote",
+          "signatures": {
+            "6355": {
+              "signature": 6355,
+              "product": {
+                "id": 5744,
+                "name": "Tekinote"
+              },
+              "vendor": {
+                "id": 3624,
+                "name": "Tekinsv"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Tekinote",
+              "methods": {}
+            }
+          }
+        },
+        "5745": {
+          "id": 5745,
+          "tested_points": [
+            {
+              "signature": 6356,
+              "version": "1.8.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Loqin",
+          "signatures": {
+            "6356": {
+              "signature": 6356,
+              "product": {
+                "id": 5745,
+                "name": "Loqin"
+              },
+              "vendor": {
+                "id": 3625,
+                "name": "Aayush Srivastava"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Loqin",
+              "methods": {}
+            }
+          }
+        },
+        "5746": {
+          "id": 5746,
+          "tested_points": [
+            {
+              "signature": 6357,
+              "version": "4.9.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Vyuha",
+          "signatures": {
+            "6357": {
+              "signature": 6357,
+              "product": {
+                "id": 5746,
+                "name": "Vyuha"
+              },
+              "vendor": {
+                "id": 3626,
+                "name": "Thejesh K"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Vyuha",
+              "methods": {}
+            }
+          }
+        },
+        "5747": {
+          "id": 5747,
+          "tested_points": [
+            {
+              "signature": 6358,
+              "version": "1.6.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "每日计划",
+          "signatures": {
+            "6358": {
+              "signature": 6358,
+              "product": {
+                "id": 5747,
+                "name": "每日计划"
+              },
+              "vendor": {
+                "id": 3627,
+                "name": "cyhzsznb"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "每日计划",
+              "methods": {}
+            }
+          }
+        },
+        "5748": {
+          "id": 5748,
+          "tested_points": [
+            {
+              "signature": 6359,
+              "version": "1.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Capto",
+          "signatures": {
+            "6359": {
+              "signature": 6359,
+              "product": {
+                "id": 5748,
+                "name": "Capto"
+              },
+              "vendor": {
+                "id": 3628,
+                "name": "Elwina Vardal"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Capto",
+              "methods": {}
+            }
+          }
+        },
+        "5749": {
+          "id": 5749,
+          "tested_points": [
+            {
+              "signature": 6360,
+              "version": "0.1.7"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Dockl",
+          "signatures": {
+            "6360": {
+              "signature": 6360,
+              "product": {
+                "id": 5749,
+                "name": "Dockl"
+              },
+              "vendor": {
+                "id": 3629,
+                "name": "Dockl"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Dockl",
+              "methods": {}
+            }
+          }
+        },
+        "5750": {
+          "id": 5750,
+          "tested_points": [
+            {
+              "signature": 6361,
+              "version": "0.1.5"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "filer",
+          "signatures": {
+            "6361": {
+              "signature": 6361,
+              "product": {
+                "id": 5750,
+                "name": "filer"
+              },
+              "vendor": {
+                "id": 3630,
+                "name": "filer"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "filer",
+              "methods": {}
+            }
+          }
+        },
+        "5751": {
+          "id": 5751,
+          "tested_points": [
+            {
+              "signature": 6362,
+              "version": "1.1.4.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Bitig",
+          "signatures": {
+            "6362": {
+              "signature": 6362,
+              "product": {
+                "id": 5751,
+                "name": "Bitig"
+              },
+              "vendor": {
+                "id": 3631,
+                "name": "Samet Gurtuna"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Bitig",
+              "methods": {}
+            }
+          }
+        },
+        "5752": {
+          "id": 5752,
+          "tested_points": [
+            {
+              "signature": 6363,
+              "version": "1.21.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Jellyfin VLC Bridge",
+          "signatures": {
+            "6363": {
+              "signature": 6363,
+              "product": {
+                "id": 5752,
+                "name": "Jellyfin VLC Bridge"
+              },
+              "vendor": {
+                "id": 3632,
+                "name": "Jellyfin VLC Bridge Project"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Jellyfin VLC Bridge",
+              "methods": {}
+            }
+          }
+        },
+        "5753": {
+          "id": 5753,
+          "tested_points": [
+            {
+              "signature": 6364,
+              "version": "1.0.0.0+ee61ecdb13a471782f7811e329bafb82286e17b7"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Visualizer for Command Palette",
+          "signatures": {
+            "6364": {
+              "signature": 6364,
+              "product": {
+                "id": 5753,
+                "name": "Visualizer for Command Palette"
+              },
+              "vendor": {
+                "id": 3443,
+                "name": "Costa Fotiadis"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Visualizer for Command Palette",
+              "methods": {}
+            }
+          }
+        },
+        "5754": {
+          "id": 5754,
+          "tested_points": [
+            {
+              "signature": 6365,
+              "version": "2.4.0+8b51f2e71e20e39a4565e33b46cbad5b741a9093"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "BookStitch",
+          "signatures": {
+            "6365": {
+              "signature": 6365,
+              "product": {
+                "id": 5754,
+                "name": "BookStitch"
+              },
+              "vendor": {
+                "id": 3633,
+                "name": "irwitzer"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "BookStitch",
+              "methods": {}
+            }
+          }
+        },
+        "5755": {
+          "id": 5755,
+          "tested_points": [
+            {
+              "signature": 6366,
+              "version": "0.3.2.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "jdbgen",
+          "signatures": {
+            "6366": {
+              "signature": 6366,
+              "product": {
+                "id": 5755,
+                "name": "jdbgen"
+              },
+              "vendor": {
+                "id": 3634,
+                "name": "Dennis Park"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "jdbgen",
+              "methods": {}
+            }
+          }
+        },
+        "5756": {
+          "id": 5756,
+          "tested_points": [
+            {
+              "signature": 6367,
+              "version": "2026.8.16.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Trace",
+          "signatures": {
+            "6367": {
+              "signature": 6367,
+              "product": {
+                "id": 5756,
+                "name": "Trace"
+              },
+              "vendor": {
+                "id": 3635,
+                "name": "PaRr0tBoY"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Trace",
+              "methods": {}
+            }
+          }
+        },
+        "5757": {
+          "id": 5757,
+          "tested_points": [
+            {
+              "signature": 6368,
+              "version": "0.6.8"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "rulogman",
+          "signatures": {
+            "6368": {
+              "signature": 6368,
+              "product": {
+                "id": 5757,
+                "name": "rulogman"
+              },
+              "vendor": {
+                "id": 3636,
+                "name": "Xcomart"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "rulogman",
+              "methods": {}
+            }
+          }
+        },
+        "5758": {
+          "id": 5758,
+          "tested_points": [
+            {
+              "signature": 6369,
+              "version": "1.0.1"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "RealtimeClipboard",
+          "signatures": {
+            "6369": {
+              "signature": 6369,
+              "product": {
+                "id": 5758,
+                "name": "RealtimeClipboard"
+              },
+              "vendor": {
+                "id": 3637,
+                "name": "Akshay Nikhare"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "RealtimeClipboard",
+              "methods": {}
+            }
+          }
+        },
+        "5759": {
+          "id": 5759,
+          "tested_points": [
+            {
+              "signature": 6370,
+              "version": "1.1.60"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Twitch Ultralight",
+          "signatures": {
+            "6370": {
+              "signature": 6370,
+              "product": {
+                "id": 5759,
+                "name": "Twitch Ultralight"
+              },
+              "vendor": {
+                "id": 3638,
+                "name": "biondi53"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Twitch Ultralight",
+              "methods": {}
+            }
+          }
+        },
+        "5761": {
+          "id": 5761,
+          "tested_points": [
+            {
+              "signature": 6372,
+              "version": "0.1.10"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Kaizoku Service Manager",
+          "signatures": {
+            "6372": {
+              "signature": 6372,
+              "product": {
+                "id": 5761,
+                "name": "Kaizoku Service Manager"
+              },
+              "vendor": {
+                "id": 3640,
+                "name": "AnimeKaizoku"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Kaizoku Service Manager",
+              "methods": {}
+            }
+          }
+        },
+        "5763": {
+          "id": 5763,
+          "tested_points": [
+            {
+              "signature": 6375,
+              "version": "1.2.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "udaa",
+          "signatures": {
+            "6375": {
+              "signature": 6375,
+              "product": {
+                "id": 5763,
+                "name": "udaa"
+              },
+              "vendor": {
+                "id": 3642,
+                "name": "Mealman1551"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "udaa",
+              "methods": {}
+            }
+          }
+        },
+        "5764": {
+          "id": 5764,
+          "tested_points": [
+            {
+              "signature": 6378,
+              "version": "3.10.0.90010"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "JetBrains Toolbox",
+          "signatures": {
+            "6378": {
+              "signature": 6378,
+              "product": {
+                "id": 5764,
+                "name": "JetBrains Toolbox"
+              },
+              "vendor": {
+                "id": 253,
+                "name": "JetBrains"
+              },
+              "categories": {
+                "10": {
+                  "id": 10,
+                  "name": "UNCLASSIFIED"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "JetBrains Toolbox",
               "methods": {}
             }
           }
@@ -251061,6 +258216,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 5892,
               "version": "14.0.21127"
+            },
+            {
+              "signature": 5892,
+              "version": "14.0.21143"
             }
           ],
           "labels": [],
@@ -251108,7 +258267,629 @@ SUPPORT_CHARTS = {
                 "local": {
                   "1000": {
                     "id": 1000,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "skip_connection_check": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "enabled": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "state": {
+                            "_supported": false,
+                            "_optional": true,
+                            "_values": {
+                              "enabled": false,
+                              "disabled": false,
+                              "initializing": false,
+                              "unknown": false
+                            }
+                          },
+                          "has_internet_connectivity": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "details": {
+                            "_supported": true,
+                            "_optional": false,
+                            "antivirus": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "antispyware": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "other": {
+                              "_supported": false,
+                              "_optional": true,
+                              "name": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "state": {
+                                "_supported": false,
+                                "_optional": true
+                              }
+                            }
+                          },
+                          "managed_by_3rd_party_products": {
+                            "_supported": false,
+                            "_optional": true,
+                            "product_name": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "remediation_path": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "signature": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
                     "name": "GetRealTimeProtectionState"
+                  }
+                },
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  },
+                  "1000": {
+                    "id": 1000,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "skip_connection_check": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "enabled": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "state": {
+                            "_supported": false,
+                            "_optional": true,
+                            "_values": {
+                              "enabled": false,
+                              "disabled": false,
+                              "initializing": false,
+                              "unknown": false
+                            }
+                          },
+                          "has_internet_connectivity": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "details": {
+                            "_supported": true,
+                            "_optional": false,
+                            "antivirus": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "antispyware": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "other": {
+                              "_supported": false,
+                              "_optional": true,
+                              "name": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "state": {
+                                "_supported": false,
+                                "_optional": true
+                              }
+                            }
+                          },
+                          "managed_by_3rd_party_products": {
+                            "_supported": false,
+                            "_optional": true,
+                            "product_name": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "remediation_path": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "signature": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetRealTimeProtectionState"
+                  },
+                  "1001": {
+                    "id": 1001,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "timeframe": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "skip_connection_check": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "is_recent": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "has_internet_connectivity": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "definitions": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "type": {
+                              "_supported": true,
+                              "_optional": false,
+                              "_values": {
+                                "antimalware": false,
+                                "antivirus": false,
+                                "antispyware": false
+                              }
+                            },
+                            "version": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "engine_version": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "last_update": {
+                              "_optional": false,
+                              "_supported": true,
+                              "_optional_override": true
+                            },
+                            "source_time": {
+                              "_optional": false,
+                              "_supported": true,
+                              "_optional_override": true
+                            },
+                            "count": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetDefinitionState"
+                  },
+                  "1002": {
+                    "id": 1002,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "api_url": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "token": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "last_threat_time": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "no_threats": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "threats": {
+                            "_supported": true,
+                            "_optional": false,
+                            "threat_name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "path": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "scan_time": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "remediation": {
+                              "_supported": true,
+                              "_optional": false,
+                              "_values": {
+                                "none": false,
+                                "unknown": false,
+                                "cleaned": false,
+                                "deleted": false,
+                                "quarantined": false,
+                                "partial": false
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetThreats"
+                  },
+                  "1003": {
+                    "id": 1003,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "skip_connection_check": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": []
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "UpdateDefinitions"
+                  },
+                  "1004": {
+                    "id": 1004,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "scan_type": {
+                            "_supported": false,
+                            "_optional": true,
+                            "_values": {
+                              "full": false,
+                              "default": false,
+                              "path": false
+                            }
+                          },
+                          "api_url": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "token": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        },
+                        "output": {
+                          "scan_time": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "scan_type": {
+                            "_supported": true,
+                            "_optional": false,
+                            "_values": {
+                              "full": false,
+                              "default": false,
+                              "path": false,
+                              "unspecified": false
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetLastScanTime"
+                  },
+                  "1006": {
+                    "id": 1006,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "scan_type": {
+                            "_supported": true,
+                            "_optional": false,
+                            "_values": {
+                              "full": false,
+                              "default": false,
+                              "path": false
+                            }
+                          },
+                          "path": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "clean": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "malware_found": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "clean": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "threats": {
+                            "_supported": false,
+                            "_optional": true,
+                            "threat_name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "path": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "scan_time": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "remediation": {
+                              "_supported": true,
+                              "_optional": false,
+                              "_values": {
+                                "none": false,
+                                "cleaned": false,
+                                "deleted": false,
+                                "quarantined": false,
+                                "partial": false
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": true,
+                      "notes": ""
+                    },
+                    "name": "Scan"
+                  },
+                  "1007": {
+                    "id": 1007,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "show_profile_details": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "enabled": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "profile_details": {
+                            "_supported": false,
+                            "_optional": true,
+                            "(public or private or domain)": {
+                              "_supported": false,
+                              "_optional": true,
+                              "enabled": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "block_inbound_connections": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "has_allow_all_outbound_rule": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "block_all_inbound_connections": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "block_outbound_connections": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "has_allow_all_inbound_rule": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "has_block_inbound_rule": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "has_block_outbound_rule": {
+                                "_supported": false,
+                                "_optional": true
+                              }
+                            }
+                          },
+                          "managed_by_3rd_party_products": {
+                            "_supported": false,
+                            "_optional": true,
+                            "displayName": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "pathToSignedProductExe": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "signature": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetFirewallState"
+                  },
+                  "101": {
+                    "id": 101,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "running": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetRunningState"
+                  },
+                  "1010": {
+                    "id": 1010,
+                    "meta_data": {
+                      "param_support": {
+                        "input": [],
+                        "output": {
+                          "enabled": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetAntiphishingState"
+                  },
+                  "102": {
+                    "id": 102,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": []
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "Run"
+                  },
+                  "1022": {
+                    "id": 1022,
+                    "meta_data": {
+                      "param_support": {
+                        "input": [],
+                        "output": {
+                          "state": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetScanState"
                   }
                 }
               }
@@ -276297,6 +284078,170 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "CyberGhost VPN 8",
+              "methods": {
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  },
+                  "101": {
+                    "id": 101,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "running": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetRunningState"
+                  },
+                  "103": {
+                    "id": 103,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": []
+                      },
+                      "admin_required": true,
+                      "notes": "Stops service CyberGhost8Service (needs elevation) then terminates every process under the install folder."
+                    },
+                    "name": "TerminateProcesses"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "5741": {
+          "id": 5741,
+          "tested_points": [
+            {
+              "signature": 6343,
+              "version": "0.8.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Vantablack",
+          "signatures": {
+            "6343": {
+              "signature": 6343,
+              "product": {
+                "id": 5741,
+                "name": "Vantablack"
+              },
+              "vendor": {
+                "id": 3623,
+                "name": "Keller Systems"
+              },
+              "categories": {
+                "13": {
+                  "id": 13,
+                  "name": "VPN_CLIENT"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Vantablack",
+              "methods": {}
+            }
+          }
+        },
+        "5765": {
+          "id": 5765,
+          "tested_points": [
+            {
+              "signature": 6379,
+              "version": "3.7.6.321"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "UniFi Endpoint",
+          "signatures": {
+            "6379": {
+              "signature": 6379,
+              "product": {
+                "id": 5765,
+                "name": "UniFi Endpoint"
+              },
+              "vendor": {
+                "id": 3643,
+                "name": "Ubiquiti Inc"
+              },
+              "categories": {
+                "13": {
+                  "id": 13,
+                  "name": "VPN_CLIENT"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "UniFi Endpoint",
               "methods": {}
             }
           }
@@ -278992,6 +286937,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 5033,
               "version": "2026.10.01"
+            },
+            {
+              "signature": 6270,
+              "version": "2026.10.01"
             }
           ],
           "labels": [],
@@ -279015,6 +286964,30 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "winget",
+              "sig_name": "DOSBox-X",
+              "methods": {}
+            },
+            "6270": {
+              "signature": 6270,
+              "product": {
+                "id": 4572,
+                "name": "DOSBox-X"
+              },
+              "vendor": {
+                "id": 2643,
+                "name": "joncampbell123 [DOSBox-X Team]"
+              },
+              "categories": {
+                "14": {
+                  "id": 14,
+                  "name": "VIRTUAL_MACHINE"
+                },
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "Opswat",
               "sig_name": "DOSBox-X",
               "methods": {}
             }
@@ -286183,6 +294156,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 5446,
               "version": "0.72.0.0"
+            },
+            {
+              "signature": 6294,
+              "version": "0.69.3.0"
             }
           ],
           "labels": [],
@@ -286206,6 +294183,26 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "winget",
+              "sig_name": "step-agent",
+              "methods": {}
+            },
+            "6294": {
+              "signature": 6294,
+              "product": {
+                "id": 4970,
+                "name": "step-agent"
+              },
+              "vendor": {
+                "id": 3006,
+                "name": "Smallstep Labs, LLC"
+              },
+              "categories": {
+                "15": {
+                  "id": 15,
+                  "name": "HEALTH_AGENT"
+                }
+              },
+              "data_source": "Opswat",
               "sig_name": "step-agent",
               "methods": {}
             }
@@ -286275,6 +294272,40 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "EyeRest",
+              "methods": {}
+            }
+          }
+        },
+        "5736": {
+          "id": 5736,
+          "tested_points": [
+            {
+              "signature": 6338,
+              "version": "0.6.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "AVD Health Monitor",
+          "signatures": {
+            "6338": {
+              "signature": 6338,
+              "product": {
+                "id": 5736,
+                "name": "AVD Health Monitor"
+              },
+              "vendor": {
+                "id": 3618,
+                "name": "seb07-cloud"
+              },
+              "categories": {
+                "15": {
+                  "id": 15,
+                  "name": "HEALTH_AGENT"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "AVD Health Monitor",
               "methods": {}
             }
           }
@@ -298537,6 +306568,40 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "Rustty",
+              "methods": {}
+            }
+          }
+        },
+        "5732": {
+          "id": 5732,
+          "tested_points": [
+            {
+              "signature": 6334,
+              "version": "1.1.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "RDPea",
+          "signatures": {
+            "6334": {
+              "signature": 6334,
+              "product": {
+                "id": 5732,
+                "name": "RDPea"
+              },
+              "vendor": {
+                "id": 3614,
+                "name": "bluewhackadoo"
+              },
+              "categories": {
+                "16": {
+                  "id": 16,
+                  "name": "REMOTE_CONTROL"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "RDPea",
               "methods": {}
             }
           }
@@ -315667,6 +323732,68 @@ SUPPORT_CHARTS = {
             }
           }
         },
+        "4572": {
+          "id": 4572,
+          "tested_points": [
+            {
+              "signature": 5033,
+              "version": "2026.10.01"
+            },
+            {
+              "signature": 6270,
+              "version": "2026.10.01"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "DOSBox-X",
+          "signatures": {
+            "5033": {
+              "signature": 5033,
+              "product": {
+                "id": 4572,
+                "name": "DOSBox-X"
+              },
+              "vendor": {
+                "id": 2643,
+                "name": "joncampbell123 [DOSBox-X Team]"
+              },
+              "categories": {
+                "14": {
+                  "id": 14,
+                  "name": "VIRTUAL_MACHINE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "DOSBox-X",
+              "methods": {}
+            },
+            "6270": {
+              "signature": 6270,
+              "product": {
+                "id": 4572,
+                "name": "DOSBox-X"
+              },
+              "vendor": {
+                "id": 2643,
+                "name": "joncampbell123 [DOSBox-X Team]"
+              },
+              "categories": {
+                "14": {
+                  "id": 14,
+                  "name": "VIRTUAL_MACHINE"
+                },
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "Opswat",
+              "sig_name": "DOSBox-X",
+              "methods": {}
+            }
+          }
+        },
         "4587": {
           "id": 4587,
           "tested_points": [
@@ -318796,6 +326923,142 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "V-Pad Helper",
+              "methods": {}
+            }
+          }
+        },
+        "5670": {
+          "id": 5670,
+          "tested_points": [
+            {
+              "signature": 6258,
+              "version": "2.2.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "ShiftPad",
+          "signatures": {
+            "6258": {
+              "signature": 6258,
+              "product": {
+                "id": 5670,
+                "name": "ShiftPad"
+              },
+              "vendor": {
+                "id": 3561,
+                "name": "ShiftPad"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "ShiftPad",
+              "methods": {}
+            }
+          }
+        },
+        "5688": {
+          "id": 5688,
+          "tested_points": [
+            {
+              "signature": 6286,
+              "version": "1.0.1+116773d05f18fb1496a0cd54343e45b1aee98c76"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "SmapIt Manager",
+          "signatures": {
+            "6286": {
+              "signature": 6286,
+              "product": {
+                "id": 5688,
+                "name": "SmapIt Manager"
+              },
+              "vendor": {
+                "id": 3577,
+                "name": "SmapIt Project"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "SmapIt Manager",
+              "methods": {}
+            }
+          }
+        },
+        "5727": {
+          "id": 5727,
+          "tested_points": [
+            {
+              "signature": 6329,
+              "version": "1.3.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Retro-asteroid-war",
+          "signatures": {
+            "6329": {
+              "signature": 6329,
+              "product": {
+                "id": 5727,
+                "name": "Retro-asteroid-war"
+              },
+              "vendor": {
+                "id": 3609,
+                "name": "Gaëtan Sencie"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Retro-asteroid-war",
+              "methods": {}
+            }
+          }
+        },
+        "5734": {
+          "id": 5734,
+          "tested_points": [
+            {
+              "signature": 6336,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Railway Operation Simulator",
+          "signatures": {
+            "6336": {
+              "signature": 6336,
+              "product": {
+                "id": 5734,
+                "name": "Railway Operation Simulator"
+              },
+              "vendor": {
+                "id": 3616,
+                "name": "Railway Operation Simulator"
+              },
+              "categories": {
+                "19": {
+                  "id": 19,
+                  "name": "GAMING"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Railway Operation Simulator",
               "methods": {}
             }
           }
@@ -345262,6 +353525,40 @@ SUPPORT_CHARTS = {
               "methods": {}
             }
           }
+        },
+        "5687": {
+          "id": 5687,
+          "tested_points": [
+            {
+              "signature": 6285,
+              "version": "0.5.3.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "ojo",
+          "signatures": {
+            "6285": {
+              "signature": 6285,
+              "product": {
+                "id": 5687,
+                "name": "ojo"
+              },
+              "vendor": {
+                "id": 3576,
+                "name": "colibrisec"
+              },
+              "categories": {
+                "20": {
+                  "id": 20,
+                  "name": "VULNERABILITY_MANAGEMENT"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "ojo",
+              "methods": {}
+            }
+          }
         }
       },
       "name": "VULNERABILITY_MANAGEMENT"
@@ -356568,6 +364865,74 @@ SUPPORT_CHARTS = {
               "methods": {}
             }
           }
+        },
+        "5689": {
+          "id": 5689,
+          "tested_points": [
+            {
+              "signature": 6287,
+              "version": "6.1.3+f235e131cb6f450db4705ff27907fb53e70c53c3"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "PrimeDictate",
+          "signatures": {
+            "6287": {
+              "signature": 6287,
+              "product": {
+                "id": 5689,
+                "name": "PrimeDictate"
+              },
+              "vendor": {
+                "id": 3578,
+                "name": "FlowDevs"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "PrimeDictate",
+              "methods": {}
+            }
+          }
+        },
+        "5740": {
+          "id": 5740,
+          "tested_points": [
+            {
+              "signature": 6342,
+              "version": "1.0.8"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Voxify",
+          "signatures": {
+            "6342": {
+              "signature": 6342,
+              "product": {
+                "id": 5740,
+                "name": "Voxify"
+              },
+              "vendor": {
+                "id": 3622,
+                "name": "Sayan Pramanick"
+              },
+              "categories": {
+                "21": {
+                  "id": 21,
+                  "name": "ARTIFICIAL_INTELLIGENCE"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Voxify",
+              "methods": {}
+            }
+          }
         }
       },
       "name": "ARTIFICIAL_INTELLIGENCE"
@@ -360407,6 +368772,142 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "NeonPrime",
+              "methods": {}
+            }
+          }
+        },
+        "5690": {
+          "id": 5690,
+          "tested_points": [
+            {
+              "signature": 6288,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "ClutterCutter",
+          "signatures": {
+            "6288": {
+              "signature": 6288,
+              "product": {
+                "id": 5690,
+                "name": "ClutterCutter"
+              },
+              "vendor": {
+                "id": 3523,
+                "name": "Struis ICT"
+              },
+              "categories": {
+                "22": {
+                  "id": 22,
+                  "name": "SYSTEM_DIAGNOSTIC_AND_CLEANUP"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "ClutterCutter",
+              "methods": {}
+            }
+          }
+        },
+        "5723": {
+          "id": 5723,
+          "tested_points": [
+            {
+              "signature": 6325,
+              "version": "1.0.5"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "CoolWSL",
+          "signatures": {
+            "6325": {
+              "signature": 6325,
+              "product": {
+                "id": 5723,
+                "name": "CoolWSL"
+              },
+              "vendor": {
+                "id": 3605,
+                "name": "CoolWSL"
+              },
+              "categories": {
+                "22": {
+                  "id": 22,
+                  "name": "SYSTEM_DIAGNOSTIC_AND_CLEANUP"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "CoolWSL",
+              "methods": {}
+            }
+          }
+        },
+        "5760": {
+          "id": 5760,
+          "tested_points": [
+            {
+              "signature": 6371,
+              "version": "2.1.7"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Win-Optimizer-Pro",
+          "signatures": {
+            "6371": {
+              "signature": 6371,
+              "product": {
+                "id": 5760,
+                "name": "Win-Optimizer-Pro"
+              },
+              "vendor": {
+                "id": 3639,
+                "name": "karan5028ji"
+              },
+              "categories": {
+                "22": {
+                  "id": 22,
+                  "name": "SYSTEM_DIAGNOSTIC_AND_CLEANUP"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Win-Optimizer-Pro",
+              "methods": {}
+            }
+          }
+        },
+        "5762": {
+          "id": 5762,
+          "tested_points": [
+            {
+              "signature": 6374,
+              "version": "1.0.0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "DriveLens",
+          "signatures": {
+            "6374": {
+              "signature": 6374,
+              "product": {
+                "id": 5762,
+                "name": "DriveLens"
+              },
+              "vendor": {
+                "id": 3641,
+                "name": "kulkamKakarot"
+              },
+              "categories": {
+                "22": {
+                  "id": 22,
+                  "name": "SYSTEM_DIAGNOSTIC_AND_CLEANUP"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "DriveLens",
               "methods": {}
             }
           }
@@ -372052,6 +380553,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 3626,
               "version": "1.7.0.0"
+            },
+            {
+              "signature": 3626,
+              "version": "1.8.1"
             }
           ],
           "labels": [
@@ -394042,6 +402547,44 @@ SUPPORT_CHARTS = {
             }
           }
         },
+        "5705": {
+          "id": 5705,
+          "tested_points": [
+            {
+              "signature": 6307,
+              "version": "0.0"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Bytifi CLI",
+          "signatures": {
+            "6307": {
+              "signature": 6307,
+              "product": {
+                "id": 5705,
+                "name": "Bytifi CLI"
+              },
+              "vendor": {
+                "id": 3589,
+                "name": "Bytifi"
+              },
+              "categories": {
+                "1": {
+                  "id": 1,
+                  "name": "PUBLIC_FILE_SHARING"
+                },
+                "3": {
+                  "id": 3,
+                  "name": "ENCRYPTION"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Bytifi CLI",
+              "methods": {}
+            }
+          }
+        },
         "634": {
           "id": 634,
           "tested_points": [
@@ -416012,6 +424555,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 3103,
               "version": "158.0.4370.45"
+            },
+            {
+              "signature": 3103,
+              "version": "159.0.4402.55"
             }
           ],
           "labels": [],
@@ -421740,6 +430287,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 2843,
               "version": "26.11.11250.3919"
+            },
+            {
+              "signature": 2843,
+              "version": "26.12.11299.3960"
             }
           ],
           "labels": [],
@@ -487925,6 +496476,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 5892,
               "version": "14.0.21127"
+            },
+            {
+              "signature": 5892,
+              "version": "14.0.21143"
             }
           ],
           "labels": [],
@@ -487972,7 +496527,629 @@ SUPPORT_CHARTS = {
                 "local": {
                   "1000": {
                     "id": 1000,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "skip_connection_check": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "enabled": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "state": {
+                            "_supported": false,
+                            "_optional": true,
+                            "_values": {
+                              "enabled": false,
+                              "disabled": false,
+                              "initializing": false,
+                              "unknown": false
+                            }
+                          },
+                          "has_internet_connectivity": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "details": {
+                            "_supported": true,
+                            "_optional": false,
+                            "antivirus": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "antispyware": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "other": {
+                              "_supported": false,
+                              "_optional": true,
+                              "name": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "state": {
+                                "_supported": false,
+                                "_optional": true
+                              }
+                            }
+                          },
+                          "managed_by_3rd_party_products": {
+                            "_supported": false,
+                            "_optional": true,
+                            "product_name": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "remediation_path": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "signature": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
                     "name": "GetRealTimeProtectionState"
+                  }
+                },
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  },
+                  "1000": {
+                    "id": 1000,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "skip_connection_check": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "enabled": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "state": {
+                            "_supported": false,
+                            "_optional": true,
+                            "_values": {
+                              "enabled": false,
+                              "disabled": false,
+                              "initializing": false,
+                              "unknown": false
+                            }
+                          },
+                          "has_internet_connectivity": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "details": {
+                            "_supported": true,
+                            "_optional": false,
+                            "antivirus": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "antispyware": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "other": {
+                              "_supported": false,
+                              "_optional": true,
+                              "name": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "state": {
+                                "_supported": false,
+                                "_optional": true
+                              }
+                            }
+                          },
+                          "managed_by_3rd_party_products": {
+                            "_supported": false,
+                            "_optional": true,
+                            "product_name": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "remediation_path": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "signature": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetRealTimeProtectionState"
+                  },
+                  "1001": {
+                    "id": 1001,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "timeframe": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "skip_connection_check": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "is_recent": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "has_internet_connectivity": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "definitions": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "type": {
+                              "_supported": true,
+                              "_optional": false,
+                              "_values": {
+                                "antimalware": false,
+                                "antivirus": false,
+                                "antispyware": false
+                              }
+                            },
+                            "version": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "engine_version": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "last_update": {
+                              "_optional": false,
+                              "_supported": true,
+                              "_optional_override": true
+                            },
+                            "source_time": {
+                              "_optional": false,
+                              "_supported": true,
+                              "_optional_override": true
+                            },
+                            "count": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetDefinitionState"
+                  },
+                  "1002": {
+                    "id": 1002,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "api_url": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "token": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "last_threat_time": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "no_threats": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "threats": {
+                            "_supported": true,
+                            "_optional": false,
+                            "threat_name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "path": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "scan_time": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "remediation": {
+                              "_supported": true,
+                              "_optional": false,
+                              "_values": {
+                                "none": false,
+                                "unknown": false,
+                                "cleaned": false,
+                                "deleted": false,
+                                "quarantined": false,
+                                "partial": false
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetThreats"
+                  },
+                  "1003": {
+                    "id": 1003,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "skip_connection_check": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": []
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "UpdateDefinitions"
+                  },
+                  "1004": {
+                    "id": 1004,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "scan_type": {
+                            "_supported": false,
+                            "_optional": true,
+                            "_values": {
+                              "full": false,
+                              "default": false,
+                              "path": false
+                            }
+                          },
+                          "api_url": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "token": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        },
+                        "output": {
+                          "scan_time": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "scan_type": {
+                            "_supported": true,
+                            "_optional": false,
+                            "_values": {
+                              "full": false,
+                              "default": false,
+                              "path": false,
+                              "unspecified": false
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetLastScanTime"
+                  },
+                  "1006": {
+                    "id": 1006,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "scan_type": {
+                            "_supported": true,
+                            "_optional": false,
+                            "_values": {
+                              "full": false,
+                              "default": false,
+                              "path": false
+                            }
+                          },
+                          "path": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "clean": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "malware_found": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "clean": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "threats": {
+                            "_supported": false,
+                            "_optional": true,
+                            "threat_name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "path": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "scan_time": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "remediation": {
+                              "_supported": true,
+                              "_optional": false,
+                              "_values": {
+                                "none": false,
+                                "cleaned": false,
+                                "deleted": false,
+                                "quarantined": false,
+                                "partial": false
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": true,
+                      "notes": ""
+                    },
+                    "name": "Scan"
+                  },
+                  "1007": {
+                    "id": 1007,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "show_profile_details": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "enabled": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "profile_details": {
+                            "_supported": false,
+                            "_optional": true,
+                            "(public or private or domain)": {
+                              "_supported": false,
+                              "_optional": true,
+                              "enabled": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "block_inbound_connections": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "has_allow_all_outbound_rule": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "block_all_inbound_connections": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "block_outbound_connections": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "has_allow_all_inbound_rule": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "has_block_inbound_rule": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "has_block_outbound_rule": {
+                                "_supported": false,
+                                "_optional": true
+                              }
+                            }
+                          },
+                          "managed_by_3rd_party_products": {
+                            "_supported": false,
+                            "_optional": true,
+                            "displayName": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "pathToSignedProductExe": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "signature": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetFirewallState"
+                  },
+                  "101": {
+                    "id": 101,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "running": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetRunningState"
+                  },
+                  "1010": {
+                    "id": 1010,
+                    "meta_data": {
+                      "param_support": {
+                        "input": [],
+                        "output": {
+                          "enabled": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetAntiphishingState"
+                  },
+                  "102": {
+                    "id": 102,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": []
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "Run"
+                  },
+                  "1022": {
+                    "id": 1022,
+                    "meta_data": {
+                      "param_support": {
+                        "input": [],
+                        "output": {
+                          "state": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetScanState"
                   }
                 }
               }
@@ -490010,7 +499187,15 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "TrendAI Vision One agent",
-              "methods": {}
+              "methods": {
+                "constant": {
+                  "103": {
+                    "id": 103,
+                    "code": -11,
+                    "name": "TerminateProcesses"
+                  }
+                }
+              }
             }
           }
         },
@@ -546827,6 +556012,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 2843,
               "version": "26.11.11250.3919"
+            },
+            {
+              "signature": 2843,
+              "version": "26.12.11299.3960"
             }
           ],
           "labels": [],
@@ -592550,6 +601739,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 3626,
               "version": "1.7.0.0"
+            },
+            {
+              "signature": 3626,
+              "version": "1.8.1"
             }
           ],
           "labels": [
@@ -614722,6 +623915,7 @@ SUPPORT_CHARTS = {
               "version": "2.0.3"
             },
             {
+              "certification": "gold",
               "signature": 3967,
               "version": "3.1.4"
             }
@@ -638693,6 +647887,12 @@ SUPPORT_CHARTS = {
               "signature": 543,
               "version": "14.4.115.0000",
               "release": "14.4"
+            },
+            {
+              "certification": "platinum",
+              "signature": 543,
+              "version": "14.5.172.0000",
+              "release": "14.5"
             }
           ],
           "labels": [],
@@ -640259,6 +649459,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 5892,
               "version": "14.0.21127"
+            },
+            {
+              "signature": 5892,
+              "version": "14.0.21143"
             }
           ],
           "labels": [],
@@ -640306,7 +649510,629 @@ SUPPORT_CHARTS = {
                 "local": {
                   "1000": {
                     "id": 1000,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "skip_connection_check": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "enabled": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "state": {
+                            "_supported": false,
+                            "_optional": true,
+                            "_values": {
+                              "enabled": false,
+                              "disabled": false,
+                              "initializing": false,
+                              "unknown": false
+                            }
+                          },
+                          "has_internet_connectivity": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "details": {
+                            "_supported": true,
+                            "_optional": false,
+                            "antivirus": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "antispyware": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "other": {
+                              "_supported": false,
+                              "_optional": true,
+                              "name": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "state": {
+                                "_supported": false,
+                                "_optional": true
+                              }
+                            }
+                          },
+                          "managed_by_3rd_party_products": {
+                            "_supported": false,
+                            "_optional": true,
+                            "product_name": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "remediation_path": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "signature": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
                     "name": "GetRealTimeProtectionState"
+                  }
+                },
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  },
+                  "1000": {
+                    "id": 1000,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "skip_connection_check": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "enabled": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "state": {
+                            "_supported": false,
+                            "_optional": true,
+                            "_values": {
+                              "enabled": false,
+                              "disabled": false,
+                              "initializing": false,
+                              "unknown": false
+                            }
+                          },
+                          "has_internet_connectivity": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "details": {
+                            "_supported": true,
+                            "_optional": false,
+                            "antivirus": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "antispyware": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "other": {
+                              "_supported": false,
+                              "_optional": true,
+                              "name": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "state": {
+                                "_supported": false,
+                                "_optional": true
+                              }
+                            }
+                          },
+                          "managed_by_3rd_party_products": {
+                            "_supported": false,
+                            "_optional": true,
+                            "product_name": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "remediation_path": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "signature": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetRealTimeProtectionState"
+                  },
+                  "1001": {
+                    "id": 1001,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "timeframe": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "skip_connection_check": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "is_recent": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "has_internet_connectivity": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "definitions": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "type": {
+                              "_supported": true,
+                              "_optional": false,
+                              "_values": {
+                                "antimalware": false,
+                                "antivirus": false,
+                                "antispyware": false
+                              }
+                            },
+                            "version": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "engine_version": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "last_update": {
+                              "_optional": false,
+                              "_supported": true,
+                              "_optional_override": true
+                            },
+                            "source_time": {
+                              "_optional": false,
+                              "_supported": true,
+                              "_optional_override": true
+                            },
+                            "count": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetDefinitionState"
+                  },
+                  "1002": {
+                    "id": 1002,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "api_url": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "token": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "last_threat_time": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "no_threats": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "threats": {
+                            "_supported": true,
+                            "_optional": false,
+                            "threat_name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "path": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "scan_time": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "remediation": {
+                              "_supported": true,
+                              "_optional": false,
+                              "_values": {
+                                "none": false,
+                                "unknown": false,
+                                "cleaned": false,
+                                "deleted": false,
+                                "quarantined": false,
+                                "partial": false
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetThreats"
+                  },
+                  "1003": {
+                    "id": 1003,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "skip_connection_check": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": []
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "UpdateDefinitions"
+                  },
+                  "1004": {
+                    "id": 1004,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "scan_type": {
+                            "_supported": false,
+                            "_optional": true,
+                            "_values": {
+                              "full": false,
+                              "default": false,
+                              "path": false
+                            }
+                          },
+                          "api_url": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "token": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        },
+                        "output": {
+                          "scan_time": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "scan_type": {
+                            "_supported": true,
+                            "_optional": false,
+                            "_values": {
+                              "full": false,
+                              "default": false,
+                              "path": false,
+                              "unspecified": false
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetLastScanTime"
+                  },
+                  "1006": {
+                    "id": 1006,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "scan_type": {
+                            "_supported": true,
+                            "_optional": false,
+                            "_values": {
+                              "full": false,
+                              "default": false,
+                              "path": false
+                            }
+                          },
+                          "path": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "clean": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "malware_found": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "clean": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "threats": {
+                            "_supported": false,
+                            "_optional": true,
+                            "threat_name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "path": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "scan_time": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "remediation": {
+                              "_supported": true,
+                              "_optional": false,
+                              "_values": {
+                                "none": false,
+                                "cleaned": false,
+                                "deleted": false,
+                                "quarantined": false,
+                                "partial": false
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": true,
+                      "notes": ""
+                    },
+                    "name": "Scan"
+                  },
+                  "1007": {
+                    "id": 1007,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "show_profile_details": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "enabled": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "profile_details": {
+                            "_supported": false,
+                            "_optional": true,
+                            "(public or private or domain)": {
+                              "_supported": false,
+                              "_optional": true,
+                              "enabled": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "block_inbound_connections": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "has_allow_all_outbound_rule": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "block_all_inbound_connections": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "block_outbound_connections": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "has_allow_all_inbound_rule": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "has_block_inbound_rule": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "has_block_outbound_rule": {
+                                "_supported": false,
+                                "_optional": true
+                              }
+                            }
+                          },
+                          "managed_by_3rd_party_products": {
+                            "_supported": false,
+                            "_optional": true,
+                            "displayName": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "pathToSignedProductExe": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "signature": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetFirewallState"
+                  },
+                  "101": {
+                    "id": 101,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "running": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetRunningState"
+                  },
+                  "1010": {
+                    "id": 1010,
+                    "meta_data": {
+                      "param_support": {
+                        "input": [],
+                        "output": {
+                          "enabled": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetAntiphishingState"
+                  },
+                  "102": {
+                    "id": 102,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": []
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "Run"
+                  },
+                  "1022": {
+                    "id": 1022,
+                    "meta_data": {
+                      "param_support": {
+                        "input": [],
+                        "output": {
+                          "state": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetScanState"
                   }
                 }
               }
@@ -643984,7 +653810,15 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "TrendAI Vision One agent",
-              "methods": {}
+              "methods": {
+                "constant": {
+                  "103": {
+                    "id": 103,
+                    "code": -11,
+                    "name": "TerminateProcesses"
+                  }
+                }
+              }
             }
           }
         },
@@ -666981,6 +676815,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 3103,
               "version": "158.0.4370.45"
+            },
+            {
+              "signature": 3103,
+              "version": "159.0.4402.55"
             }
           ],
           "labels": [],
@@ -668022,6 +677860,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 2897,
               "version": "1.100.58"
+            },
+            {
+              "signature": 2897,
+              "version": "1.101.63"
             },
             {
               "signature": 3704,
@@ -678827,6 +688669,40 @@ SUPPORT_CHARTS = {
               },
               "data_source": "winget",
               "sig_name": "Browser Wrangler",
+              "methods": {}
+            }
+          }
+        },
+        "5681": {
+          "id": 5681,
+          "tested_points": [
+            {
+              "signature": 6279,
+              "version": "9.6.8.1270"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Shift",
+          "signatures": {
+            "6279": {
+              "signature": 6279,
+              "product": {
+                "id": 5681,
+                "name": "Shift"
+              },
+              "vendor": {
+                "id": 3571,
+                "name": "Shift Technologies, Inc."
+              },
+              "categories": {
+                "6": {
+                  "id": 6,
+                  "name": "BROWSER"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Shift",
               "methods": {}
             }
           }
@@ -757284,6 +767160,11 @@ SUPPORT_CHARTS = {
               "signature": 543,
               "version": "14.4.115.0000",
               "release": "14.4"
+            },
+            {
+              "signature": 543,
+              "version": "14.5.172.0000",
+              "release": "14.5"
             }
           ],
           "labels": [],
@@ -758845,6 +768726,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 5892,
               "version": "14.0.21127"
+            },
+            {
+              "signature": 5892,
+              "version": "14.0.21143"
             }
           ],
           "labels": [],
@@ -758892,7 +768777,629 @@ SUPPORT_CHARTS = {
                 "local": {
                   "1000": {
                     "id": 1000,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "skip_connection_check": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "enabled": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "state": {
+                            "_supported": false,
+                            "_optional": true,
+                            "_values": {
+                              "enabled": false,
+                              "disabled": false,
+                              "initializing": false,
+                              "unknown": false
+                            }
+                          },
+                          "has_internet_connectivity": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "details": {
+                            "_supported": true,
+                            "_optional": false,
+                            "antivirus": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "antispyware": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "other": {
+                              "_supported": false,
+                              "_optional": true,
+                              "name": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "state": {
+                                "_supported": false,
+                                "_optional": true
+                              }
+                            }
+                          },
+                          "managed_by_3rd_party_products": {
+                            "_supported": false,
+                            "_optional": true,
+                            "product_name": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "remediation_path": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "signature": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
                     "name": "GetRealTimeProtectionState"
+                  }
+                },
+                "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  },
+                  "1000": {
+                    "id": 1000,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "skip_connection_check": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "enabled": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "state": {
+                            "_supported": false,
+                            "_optional": true,
+                            "_values": {
+                              "enabled": false,
+                              "disabled": false,
+                              "initializing": false,
+                              "unknown": false
+                            }
+                          },
+                          "has_internet_connectivity": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "details": {
+                            "_supported": true,
+                            "_optional": false,
+                            "antivirus": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "antispyware": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "other": {
+                              "_supported": false,
+                              "_optional": true,
+                              "name": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "state": {
+                                "_supported": false,
+                                "_optional": true
+                              }
+                            }
+                          },
+                          "managed_by_3rd_party_products": {
+                            "_supported": false,
+                            "_optional": true,
+                            "product_name": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "remediation_path": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "signature": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetRealTimeProtectionState"
+                  },
+                  "1001": {
+                    "id": 1001,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "timeframe": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "skip_connection_check": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "is_recent": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "has_internet_connectivity": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "definitions": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "type": {
+                              "_supported": true,
+                              "_optional": false,
+                              "_values": {
+                                "antimalware": false,
+                                "antivirus": false,
+                                "antispyware": false
+                              }
+                            },
+                            "version": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "engine_version": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "last_update": {
+                              "_optional": false,
+                              "_supported": true,
+                              "_optional_override": true
+                            },
+                            "source_time": {
+                              "_optional": false,
+                              "_supported": true,
+                              "_optional_override": true
+                            },
+                            "count": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetDefinitionState"
+                  },
+                  "1002": {
+                    "id": 1002,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "api_url": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "token": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "last_threat_time": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "no_threats": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "threats": {
+                            "_supported": true,
+                            "_optional": false,
+                            "threat_name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "path": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "scan_time": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "remediation": {
+                              "_supported": true,
+                              "_optional": false,
+                              "_values": {
+                                "none": false,
+                                "unknown": false,
+                                "cleaned": false,
+                                "deleted": false,
+                                "quarantined": false,
+                                "partial": false
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetThreats"
+                  },
+                  "1003": {
+                    "id": 1003,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "skip_connection_check": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": []
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "UpdateDefinitions"
+                  },
+                  "1004": {
+                    "id": 1004,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "scan_type": {
+                            "_supported": false,
+                            "_optional": true,
+                            "_values": {
+                              "full": false,
+                              "default": false,
+                              "path": false
+                            }
+                          },
+                          "api_url": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "token": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "credentials": {
+                            "_supported": false,
+                            "_optional": true,
+                            "client_id": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "client_secret": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        },
+                        "output": {
+                          "scan_time": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "scan_type": {
+                            "_supported": true,
+                            "_optional": false,
+                            "_values": {
+                              "full": false,
+                              "default": false,
+                              "path": false,
+                              "unspecified": false
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetLastScanTime"
+                  },
+                  "1006": {
+                    "id": 1006,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "scan_type": {
+                            "_supported": true,
+                            "_optional": false,
+                            "_values": {
+                              "full": false,
+                              "default": false,
+                              "path": false
+                            }
+                          },
+                          "path": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "clean": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "malware_found": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "clean": {
+                            "_supported": false,
+                            "_optional": true
+                          },
+                          "threats": {
+                            "_supported": false,
+                            "_optional": true,
+                            "threat_name": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "path": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "scan_time": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "remediation": {
+                              "_supported": true,
+                              "_optional": false,
+                              "_values": {
+                                "none": false,
+                                "cleaned": false,
+                                "deleted": false,
+                                "quarantined": false,
+                                "partial": false
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": true,
+                      "notes": ""
+                    },
+                    "name": "Scan"
+                  },
+                  "1007": {
+                    "id": 1007,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "show_profile_details": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "enabled": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "profile_details": {
+                            "_supported": false,
+                            "_optional": true,
+                            "(public or private or domain)": {
+                              "_supported": false,
+                              "_optional": true,
+                              "enabled": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "block_inbound_connections": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "has_allow_all_outbound_rule": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "block_all_inbound_connections": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "block_outbound_connections": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "has_allow_all_inbound_rule": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "has_block_inbound_rule": {
+                                "_supported": false,
+                                "_optional": true
+                              },
+                              "has_block_outbound_rule": {
+                                "_supported": false,
+                                "_optional": true
+                              }
+                            }
+                          },
+                          "managed_by_3rd_party_products": {
+                            "_supported": false,
+                            "_optional": true,
+                            "displayName": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "pathToSignedProductExe": {
+                              "_supported": false,
+                              "_optional": true
+                            },
+                            "signature": {
+                              "_supported": false,
+                              "_optional": true
+                            }
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetFirewallState"
+                  },
+                  "101": {
+                    "id": 101,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "running": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetRunningState"
+                  },
+                  "1010": {
+                    "id": 1010,
+                    "meta_data": {
+                      "param_support": {
+                        "input": [],
+                        "output": {
+                          "enabled": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetAntiphishingState"
+                  },
+                  "102": {
+                    "id": 102,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": []
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "Run"
+                  },
+                  "1022": {
+                    "id": 1022,
+                    "meta_data": {
+                      "param_support": {
+                        "input": [],
+                        "output": {
+                          "state": {
+                            "_supported": true,
+                            "_optional": false
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetScanState"
                   }
                 }
               }
@@ -761518,7 +772025,15 @@ SUPPORT_CHARTS = {
               },
               "data_source": "Opswat",
               "sig_name": "TrendAI Vision One agent",
-              "methods": {}
+              "methods": {
+                "constant": {
+                  "103": {
+                    "id": 103,
+                    "code": -11,
+                    "name": "TerminateProcesses"
+                  }
+                }
+              }
             }
           }
         },
@@ -786552,6 +797067,40 @@ SUPPORT_CHARTS = {
             }
           }
         },
+        "5712": {
+          "id": 5712,
+          "tested_points": [
+            {
+              "signature": 6314,
+              "version": "1.5.7"
+            }
+          ],
+          "labels": [],
+          "languages": [],
+          "name": "Messenger X",
+          "signatures": {
+            "6314": {
+              "signature": 6314,
+              "product": {
+                "id": 5712,
+                "name": "Messenger X"
+              },
+              "vendor": {
+                "id": 3596,
+                "name": "Ondrej Lasak"
+              },
+              "categories": {
+                "8": {
+                  "id": 8,
+                  "name": "MESSENGER"
+                }
+              },
+              "data_source": "winget",
+              "sig_name": "Messenger X",
+              "methods": {}
+            }
+          }
+        },
         "703": {
           "id": 703,
           "tested_points": [
@@ -798343,6 +808892,6 @@ SUPPORT_CHARTS = {
       "name": "CLOUD_STORAGE"
     }
   },
-  "timestamp": "1796898010",
+  "timestamp": "1797247261",
   "support_chart_type": "CATEGORY"
 }

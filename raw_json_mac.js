@@ -31380,6 +31380,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100449,
               "version": "7.19.1"
+            },
+            {
+              "signature": 100449,
+              "version": "7.20.0"
             }
           ],
           "labels": [],
@@ -62486,6 +62490,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100474,
               "version": "158.0.4370.45"
+            },
+            {
+              "signature": 100474,
+              "version": "159.0.4402.55"
             }
           ],
           "labels": [],
@@ -111076,6 +111084,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100474,
               "version": "158.0.4370.45"
+            },
+            {
+              "signature": 100474,
+              "version": "159.0.4402.55"
             }
           ],
           "labels": [],
@@ -133064,6 +133076,6 @@ SUPPORT_CHARTS = {
       "name": "CLOUD_STORAGE"
     }
   },
-  "timestamp": "1796898031",
+  "timestamp": "1797247397",
   "support_chart_type": "CATEGORY"
 }
