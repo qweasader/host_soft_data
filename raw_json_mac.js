@@ -4979,6 +4979,60 @@ SUPPORT_CHARTS = {
               "sig_name": "Adobe Acrobat DC Continuous",
               "methods": {
                 "manageability": {
+                  "100": {
+                    "id": 100,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": {
+                          "version": {
+                            "_supported": true,
+                            "_optional": false
+                          },
+                          "architecture": {
+                            "_supported": true,
+                            "_optional": false,
+                            "name": {
+                              "_supported": false,
+                              "_optional": false
+                            },
+                            "bitness": {
+                              "_supported": false,
+                              "_optional": false
+                            }
+                          },
+                          "language": {
+                            "_supported": true,
+                            "_optional": false,
+                            "code": {
+                              "_supported": true,
+                              "_optional": false
+                            },
+                            "name": {
+                              "_supported": true,
+                              "_optional": false
+                            }
+                          },
+                          "channel": {
+                            "_supported": true,
+                            "_optional": true
+                          },
+                          "release": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        }
+                      },
+                      "admin_required": false,
+                      "notes": ""
+                    },
+                    "name": "GetVersion"
+                  },
                   "101": {
                     "id": 101,
                     "meta_data": {
@@ -11380,6 +11434,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100483,
               "version": "1.150.0"
+            },
+            {
+              "signature": 100483,
+              "version": "1.151.0"
             }
           ],
           "labels": [],
@@ -37178,6 +37236,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100148,
               "version": "282.4.9012"
+            },
+            {
+              "signature": 100148,
+              "version": "283.4.6223"
             }
           ],
           "labels": [],
@@ -38460,6 +38522,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100159,
               "version": "26.213.1101.0009"
+            },
+            {
+              "signature": 100159,
+              "version": "26.218.1108.0006"
             }
           ],
           "labels": [],
@@ -97426,6 +97492,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100428,
               "version": "5377"
+            },
+            {
+              "signature": 100428,
+              "version": "5380"
             }
           ],
           "labels": [],
@@ -130374,6 +130444,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100148,
               "version": "282.4.9012"
+            },
+            {
+              "signature": 100148,
+              "version": "283.4.6223"
             }
           ],
           "labels": [],
@@ -132056,6 +132130,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100159,
               "version": "26.213.1101.0009"
+            },
+            {
+              "signature": 100159,
+              "version": "26.218.1108.0006"
             }
           ],
           "labels": [],
@@ -133076,6 +133154,6 @@ SUPPORT_CHARTS = {
       "name": "CLOUD_STORAGE"
     }
   },
-  "timestamp": "1797247397",
+  "timestamp": "1797583078",
   "support_chart_type": "CATEGORY"
 }
