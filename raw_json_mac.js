@@ -45,7 +45,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "BitTorrent",
               "methods": {
                 "manageability": {
                   "101": {
@@ -79,7 +78,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "BitTorrent"
             }
           }
         },
@@ -118,7 +118,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "µTorrent",
               "methods": {
                 "manageability": {
                   "101": {
@@ -140,7 +139,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "µTorrent"
             }
           }
         },
@@ -177,8 +177,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Acqlite",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Acqlite"
             }
           }
         },
@@ -219,7 +219,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "LimeWire",
               "methods": {
                 "manageability": {
                   "100": {
@@ -227,7 +226,8 @@ SUPPORT_CHARTS = {
                     "name": "GetVersion"
                   }
                 }
-              }
+              },
+              "sig_name": "LimeWire"
             }
           }
         },
@@ -260,7 +260,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Xtorrent",
               "methods": {
                 "manageability": {
                   "101": {
@@ -276,7 +275,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "Xtorrent"
             }
           }
         },
@@ -313,8 +313,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Transmission",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Transmission"
             }
           }
         },
@@ -347,8 +347,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Tomato",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Tomato"
             }
           }
         },
@@ -385,7 +385,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ShakesPeer",
               "methods": {
                 "manageability": {
                   "101": {
@@ -401,7 +400,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "ShakesPeer"
             }
           }
         },
@@ -440,8 +440,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "FrostWire",
-              "methods": {}
+              "methods": {},
+              "sig_name": "FrostWire"
             }
           }
         },
@@ -486,7 +486,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "FileZilla",
               "methods": {
                 "manageability": {
                   "100": {
@@ -507,7 +506,8 @@ SUPPORT_CHARTS = {
                     "name": "GetVersion"
                   }
                 }
-              }
+              },
+              "sig_name": "FileZilla"
             }
           }
         },
@@ -550,7 +550,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Popcorn Time",
               "methods": {
                 "manageability": {
                   "101": {
@@ -566,7 +565,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "Popcorn Time"
             }
           }
         },
@@ -603,8 +603,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Folx",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Folx"
             }
           }
         },
@@ -637,8 +637,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Cyberduck",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Cyberduck"
             }
           }
         },
@@ -681,7 +681,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Vuze Bittorrent Client",
               "methods": {
                 "manageability": {
                   "100": {
@@ -718,7 +717,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Vuze Bittorrent Client"
             }
           }
         },
@@ -751,8 +751,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Mojo",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Mojo"
             }
           }
         },
@@ -793,8 +793,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "SolarSeek",
-              "methods": {}
+              "methods": {},
+              "sig_name": "SolarSeek"
             }
           }
         },
@@ -831,8 +831,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Phex",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Phex"
             }
           }
         },
@@ -865,8 +865,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Classic FTP",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Classic FTP"
             }
           }
         },
@@ -909,8 +909,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "aMule",
-              "methods": {}
+              "methods": {},
+              "sig_name": "aMule"
             }
           }
         },
@@ -955,7 +955,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Nomadesk",
               "methods": {
                 "manageability": {
                   "1008": {
@@ -1131,7 +1130,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Nomadesk"
             }
           }
         },
@@ -1176,8 +1176,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Miro Video Player",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Miro Video Player"
             }
           }
         }
@@ -1217,8 +1217,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "TextWrangler",
-              "methods": {}
+              "methods": {},
+              "sig_name": "TextWrangler"
             }
           }
         },
@@ -1439,7 +1439,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Thunderbird",
               "methods": {
                 "manageability": {
                   "100": {
@@ -1520,7 +1519,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Thunderbird"
             }
           }
         },
@@ -1573,7 +1573,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Norton Internet Security",
               "methods": {
                 "manageability": {
                   "100": {
@@ -1808,7 +1807,8 @@ SUPPORT_CHARTS = {
                     "name": "Scan"
                   }
                 }
-              }
+              },
+              "sig_name": "Norton Internet Security"
             }
           }
         },
@@ -1841,8 +1841,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Card Data Recovery",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Card Data Recovery"
             }
           }
         },
@@ -1883,8 +1883,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Sublime Text 2",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Sublime Text 2"
             },
             "100321": {
               "signature": 100321,
@@ -1903,8 +1903,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Sublime Text",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Sublime Text"
             },
             "100664": {
               "signature": 100664,
@@ -1923,7 +1923,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Sublime Text 4",
               "methods": {
                 "manageability": {
                   "101": {
@@ -1949,7 +1948,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "Sublime Text 4"
             }
           }
         },
@@ -1982,8 +1982,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "TeamViewer Manager 10",
-              "methods": {}
+              "methods": {},
+              "sig_name": "TeamViewer Manager 10"
             }
           }
         },
@@ -2016,8 +2016,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "VSD Viewer",
-              "methods": {}
+              "methods": {},
+              "sig_name": "VSD Viewer"
             }
           }
         },
@@ -2050,8 +2050,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "MacClean",
-              "methods": {}
+              "methods": {},
+              "sig_name": "MacClean"
             }
           }
         },
@@ -2084,8 +2084,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "KeyLemon",
-              "methods": {}
+              "methods": {},
+              "sig_name": "KeyLemon"
             }
           }
         },
@@ -2118,8 +2118,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "5KPlayer",
-              "methods": {}
+              "methods": {},
+              "sig_name": "5KPlayer"
             }
           }
         },
@@ -2152,8 +2152,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Notebooks",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Notebooks"
             }
           }
         },
@@ -2194,7 +2194,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Flextivity",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -2279,7 +2278,8 @@ SUPPORT_CHARTS = {
                     "name": "GetFirewallState"
                   }
                 }
-              }
+              },
+              "sig_name": "Flextivity"
             }
           }
         },
@@ -2364,7 +2364,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Webroot SecureAnywhere",
               "methods": {
                 "constant": {
                   "1003": {
@@ -2676,7 +2675,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Webroot SecureAnywhere"
             }
           },
           "marketing_names": [
@@ -2731,7 +2731,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "QuickTime Player",
               "methods": {
                 "manageability": {
                   "101": {
@@ -2759,7 +2758,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "QuickTime Player"
             }
           }
         },
@@ -2843,7 +2843,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Adobe Flash Player (NPAPI)",
               "methods": {
                 "manageability": {
                   "100": {
@@ -2902,7 +2901,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Adobe Flash Player (NPAPI)"
             },
             "100278": {
               "signature": 100278,
@@ -2921,7 +2921,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Adobe Flash Player (PPAPI)",
               "methods": {
                 "manageability": {
                   "100": {
@@ -2976,7 +2975,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Adobe Flash Player (PPAPI)"
             }
           }
         },
@@ -3048,7 +3048,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Adobe Reader",
               "methods": {
                 "manageability": {
                   "100": {
@@ -3104,7 +3103,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Adobe Reader"
             }
           }
         },
@@ -3137,8 +3137,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Airy",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Airy"
             }
           }
         },
@@ -3191,7 +3191,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "VLC",
               "methods": {
                 "manageability": {
                   "100": {
@@ -3316,7 +3315,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "VLC"
             }
           }
         },
@@ -3349,8 +3349,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Elmedia Player",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Elmedia Player"
             }
           }
         },
@@ -3383,8 +3383,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Chrome Remote Desktop",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Chrome Remote Desktop"
             }
           }
         },
@@ -3421,7 +3421,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "iTunes",
               "methods": {
                 "manageability": {
                   "101": {
@@ -3429,7 +3428,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "iTunes"
             }
           }
         },
@@ -3462,8 +3462,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "NetSpot",
-              "methods": {}
+              "methods": {},
+              "sig_name": "NetSpot"
             }
           }
         },
@@ -3516,7 +3516,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "1Password",
               "methods": {
                 "manageability": {
                   "100": {
@@ -3788,7 +3787,8 @@ SUPPORT_CHARTS = {
                     "name": "IsAuthentic"
                   }
                 }
-              }
+              },
+              "sig_name": "1Password"
             }
           }
         },
@@ -3823,8 +3823,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ActivePerl",
-              "methods": {}
+              "methods": {},
+              "sig_name": "ActivePerl"
             }
           }
         },
@@ -3863,7 +3863,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Firebird SQL Server",
               "methods": {
                 "manageability": {
                   "100": {
@@ -3935,7 +3934,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Firebird SQL Server"
             }
           }
         },
@@ -4015,8 +4015,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "LibreOffice",
-              "methods": {}
+              "methods": {},
+              "sig_name": "LibreOffice"
             }
           }
         },
@@ -4053,8 +4053,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "OpenOffice",
-              "methods": {}
+              "methods": {},
+              "sig_name": "OpenOffice"
             }
           }
         },
@@ -4087,8 +4087,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Studio 3T",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Studio 3T"
             }
           }
         },
@@ -4129,7 +4129,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Python",
               "methods": {
                 "manageability": {
                   "100": {
@@ -4150,7 +4149,8 @@ SUPPORT_CHARTS = {
                     "name": "GetVersion"
                   }
                 }
-              }
+              },
+              "sig_name": "Python"
             }
           }
         },
@@ -4183,7 +4183,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Python",
               "methods": {
                 "manageability": {
                   "100": {
@@ -4204,7 +4203,8 @@ SUPPORT_CHARTS = {
                     "name": "GetVersion"
                   }
                 }
-              }
+              },
+              "sig_name": "Python"
             }
           }
         },
@@ -4421,7 +4421,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Adobe Acrobat Reader DC Continuous",
               "methods": {
                 "manageability": {
                   "100": {
@@ -4688,7 +4687,8 @@ SUPPORT_CHARTS = {
                     "name": "IsAuthentic"
                   }
                 }
-              }
+              },
+              "sig_name": "Adobe Acrobat Reader DC Continuous"
             }
           }
         },
@@ -4733,7 +4733,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Malwarebytes Endpoint Agent",
               "methods": {
                 "constant": {
                   "102": {
@@ -4799,7 +4798,8 @@ SUPPORT_CHARTS = {
                     "name": "GetVersion"
                   }
                 }
-              }
+              },
+              "sig_name": "Malwarebytes Endpoint Agent"
             }
           }
         },
@@ -4842,7 +4842,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Adobe Acrobat",
               "methods": {
                 "manageability": {
                   "101": {
@@ -4887,7 +4886,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Adobe Acrobat"
             }
           }
         },
@@ -4976,7 +4976,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Adobe Acrobat DC Continuous",
               "methods": {
                 "manageability": {
                   "100": {
@@ -5126,7 +5125,8 @@ SUPPORT_CHARTS = {
                     "name": "GetComponents"
                   }
                 }
-              }
+              },
+              "sig_name": "Adobe Acrobat DC Continuous"
             }
           }
         },
@@ -5175,7 +5175,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Kaspersky Security Cloud",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -5516,7 +5515,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Kaspersky Security Cloud"
             }
           }
         },
@@ -5549,7 +5549,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Adobe Acrobat Reader DC Classic 2015",
               "methods": {
                 "manageability": {
                   "101": {
@@ -5582,7 +5581,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Adobe Acrobat Reader DC Classic 2015"
             }
           }
         },
@@ -5619,7 +5619,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Adobe Acrobat Reader DC Classic 2017",
               "methods": {
                 "manageability": {
                   "100": {
@@ -5669,7 +5668,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Adobe Acrobat Reader DC Classic 2017"
             }
           }
         },
@@ -5702,8 +5702,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Adobe Acrobat DC Classic 2015",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Adobe Acrobat DC Classic 2015"
             }
           }
         },
@@ -5736,7 +5736,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Adobe Acrobat DC Classic 2017",
               "methods": {
                 "manageability": {
                   "101": {
@@ -5769,7 +5768,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Adobe Acrobat DC Classic 2017"
             }
           }
         },
@@ -5802,8 +5802,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Adobe AIR",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Adobe AIR"
             }
           }
         },
@@ -5848,7 +5848,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Foxit Reader",
               "methods": {
                 "manageability": {
                   "101": {
@@ -5881,7 +5880,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Foxit Reader"
             },
             "100383": {
               "signature": 100383,
@@ -5900,7 +5900,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Foxit Reader (App Store)",
               "methods": {
                 "manageability": {
                   "101": {
@@ -5933,7 +5932,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Foxit Reader (App Store)"
             }
           }
         },
@@ -5970,7 +5970,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "WinZip Mac",
               "methods": {
                 "manageability": {
                   "100": {
@@ -6044,7 +6043,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "WinZip Mac"
             },
             "100387": {
               "signature": 100387,
@@ -6063,7 +6063,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "WinZip",
               "methods": {
                 "manageability": {
                   "100": {
@@ -6137,7 +6136,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "WinZip"
             }
           }
         },
@@ -6286,7 +6286,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Node.js Current",
               "methods": {
                 "constant": {
                   "101": {
@@ -6378,7 +6377,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Node.js Current"
             }
           }
         },
@@ -6499,7 +6499,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Node.js LTS",
               "methods": {
                 "constant": {
                   "101": {
@@ -6595,7 +6594,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Node.js LTS"
             }
           }
         },
@@ -6628,7 +6628,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Adobe Acrobat DC Classic 2020",
               "methods": {
                 "manageability": {
                   "100": {
@@ -6715,7 +6714,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Adobe Acrobat DC Classic 2020"
             }
           }
         },
@@ -6748,7 +6748,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Adobe Acrobat Reader DC Classic 2020",
               "methods": {
                 "manageability": {
                   "100": {
@@ -6822,7 +6821,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Adobe Acrobat Reader DC Classic 2020"
             }
           }
         },
@@ -6863,7 +6863,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Audacity",
               "methods": {
                 "manageability": {
                   "100": {
@@ -6970,7 +6969,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Audacity"
             }
           }
         },
@@ -7007,7 +7007,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Mono",
               "methods": {
                 "constant": {
                   "101": {
@@ -7090,7 +7089,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Mono"
             }
           }
         },
@@ -7123,7 +7123,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": ".NET",
               "methods": {
                 "constant": {
                   "101": {
@@ -7206,7 +7205,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": ".NET"
             }
           }
         },
@@ -7247,7 +7247,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Powershell Core",
               "methods": {
                 "manageability": {
                   "102": {
@@ -7263,7 +7262,8 @@ SUPPORT_CHARTS = {
                     "name": "Run"
                   }
                 }
-              }
+              },
+              "sig_name": "Powershell Core"
             }
           }
         },
@@ -7300,7 +7300,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "AdoptOpenJDK JDK with Hotspot 16",
               "methods": {
                 "constant": {
                   "102": {
@@ -7402,7 +7401,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "AdoptOpenJDK JDK with Hotspot 16"
             },
             "100414": {
               "signature": 100414,
@@ -7421,7 +7421,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "AdoptOpenJDK JDK with Eclipse OpenJ9 16",
               "methods": {
                 "constant": {
                   "102": {
@@ -7523,7 +7522,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "AdoptOpenJDK JDK with Eclipse OpenJ9 16"
             }
           }
         },
@@ -7560,7 +7560,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "AdoptOpenJDK JRE with Hotspot 16",
               "methods": {
                 "constant": {
                   "102": {
@@ -7662,7 +7661,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "AdoptOpenJDK JRE with Hotspot 16"
             },
             "100415": {
               "signature": 100415,
@@ -7681,7 +7681,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "AdoptOpenJDK JRE with Eclipse OpenJ9 16",
               "methods": {
                 "constant": {
                   "102": {
@@ -7783,7 +7782,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "AdoptOpenJDK JRE with Eclipse OpenJ9 16"
             }
           }
         },
@@ -7820,7 +7820,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "AdoptOpenJDK JRE with Eclipse OpenJ9 8 (x64)",
               "methods": {
                 "constant": {
                   "102": {
@@ -7922,7 +7921,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "AdoptOpenJDK JRE with Eclipse OpenJ9 8 (x64)"
             },
             "100417": {
               "signature": 100417,
@@ -7941,7 +7941,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "AdoptOpenJDK JRE with Hotspot 8 (x64)",
               "methods": {
                 "constant": {
                   "102": {
@@ -8043,7 +8042,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "AdoptOpenJDK JRE with Hotspot 8 (x64)"
             }
           }
         },
@@ -8080,7 +8080,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "AdoptOpenJDK JDK with Eclipse OpenJ9 8 (x64)",
               "methods": {
                 "constant": {
                   "102": {
@@ -8182,7 +8181,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "AdoptOpenJDK JDK with Eclipse OpenJ9 8 (x64)"
             },
             "100419": {
               "signature": 100419,
@@ -8201,7 +8201,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "AdoptOpenJDK JDK with Hotspot 8 (x64)",
               "methods": {
                 "constant": {
                   "102": {
@@ -8303,7 +8302,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "AdoptOpenJDK JDK with Hotspot 8 (x64)"
             }
           }
         },
@@ -8336,7 +8336,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "XQuartz",
               "methods": {
                 "manageability": {
                   "100": {
@@ -8443,7 +8442,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "XQuartz"
             }
           }
         },
@@ -8492,7 +8492,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "GIMP",
               "methods": {
                 "manageability": {
                   "100": {
@@ -8680,7 +8679,8 @@ SUPPORT_CHARTS = {
                     "name": "GetComponents"
                   }
                 }
-              }
+              },
+              "sig_name": "GIMP"
             }
           }
         },
@@ -8773,7 +8773,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Elastic Agent",
               "methods": {
                 "manageability": {
                   "100": {
@@ -9028,7 +9027,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Elastic Agent"
             }
           }
         },
@@ -9076,7 +9076,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Microsoft Word",
               "methods": {
                 "manageability": {
                   "101": {
@@ -9126,7 +9125,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Microsoft Word"
             }
           }
         },
@@ -9174,7 +9174,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Microsoft Excel",
               "methods": {
                 "manageability": {
                   "101": {
@@ -9234,7 +9233,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Microsoft Excel"
             }
           }
         },
@@ -9281,7 +9281,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Microsoft PowerPoint",
               "methods": {
                 "manageability": {
                   "101": {
@@ -9341,7 +9340,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Microsoft PowerPoint"
             }
           }
         },
@@ -9389,7 +9389,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Microsoft OneNote",
               "methods": {
                 "manageability": {
                   "101": {
@@ -9449,7 +9448,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Microsoft OneNote"
             }
           }
         },
@@ -9497,7 +9497,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Microsoft Outlook",
               "methods": {
                 "manageability": {
                   "101": {
@@ -9557,7 +9556,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Microsoft Outlook"
             }
           }
         },
@@ -9590,7 +9590,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Xcode",
               "methods": {
                 "manageability": {
                   "101": {
@@ -9623,7 +9622,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Xcode"
             }
           }
         },
@@ -9664,7 +9664,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Framer",
               "methods": {
                 "manageability": {
                   "101": {
@@ -9702,7 +9701,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Framer"
             }
           }
         },
@@ -9739,7 +9739,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Garmin BaseCamp",
               "methods": {
                 "manageability": {
                   "101": {
@@ -9772,7 +9771,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Garmin BaseCamp"
             }
           }
         },
@@ -9813,7 +9813,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "The Unarchiver",
               "methods": {
                 "manageability": {
                   "101": {
@@ -9846,7 +9845,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "The Unarchiver"
             }
           }
         },
@@ -9879,7 +9879,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "VMware Tools",
               "methods": {
                 "constant": {
                   "102": {
@@ -9957,7 +9956,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "VMware Tools"
             }
           }
         },
@@ -10126,7 +10126,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Spotify",
               "methods": {
                 "manageability": {
                   "100": {
@@ -10196,7 +10195,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Spotify"
             }
           }
         },
@@ -10233,7 +10233,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "AutoFirma",
               "methods": {
                 "manageability": {
                   "101": {
@@ -10271,7 +10270,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "AutoFirma"
             }
           }
         },
@@ -10308,7 +10308,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Sourcetree",
               "methods": {
                 "manageability": {
                   "103": {
@@ -10324,7 +10323,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Sourcetree"
             }
           }
         },
@@ -10361,7 +10361,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Brackets",
               "methods": {
                 "manageability": {
                   "100": {
@@ -10423,7 +10422,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Brackets"
             }
           }
         },
@@ -10462,7 +10462,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Wireshark",
               "methods": {
                 "manageability": {
                   "103": {
@@ -10478,7 +10477,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Wireshark"
             }
           }
         },
@@ -10527,7 +10527,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ManyCam",
               "methods": {
                 "manageability": {
                   "100": {
@@ -10640,7 +10639,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "ManyCam"
             }
           }
         },
@@ -10673,8 +10673,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "MirrorOp",
-              "methods": {}
+              "methods": {},
+              "sig_name": "MirrorOp"
             }
           }
         },
@@ -10707,7 +10707,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "KeePassXC",
               "methods": {
                 "manageability": {
                   "100": {
@@ -10777,7 +10776,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "KeePassXC"
             }
           }
         },
@@ -10814,7 +10814,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "balenaEtcher",
               "methods": {
                 "manageability": {
                   "103": {
@@ -10830,7 +10829,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "balenaEtcher"
             }
           }
         },
@@ -10871,7 +10871,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Beyond Compare",
               "methods": {
                 "manageability": {
                   "101": {
@@ -10909,7 +10908,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Beyond Compare"
             }
           }
         },
@@ -10950,7 +10950,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "calibre",
               "methods": {
                 "manageability": {
                   "101": {
@@ -10976,7 +10975,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "calibre"
             }
           }
         },
@@ -11009,8 +11009,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Atom",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Atom"
             }
           }
         },
@@ -11043,8 +11043,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Abstract",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Abstract"
             }
           }
         },
@@ -11081,7 +11081,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Evernote",
               "methods": {
                 "manageability": {
                   "101": {
@@ -11107,7 +11106,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "Evernote"
             }
           }
         },
@@ -11461,7 +11461,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Visual Studio Code",
               "methods": {
                 "manageability": {
                   "100": {
@@ -11633,7 +11632,8 @@ SUPPORT_CHARTS = {
                     "name": "GetComponents"
                   }
                 }
-              }
+              },
+              "sig_name": "Visual Studio Code"
             }
           }
         },
@@ -11666,8 +11666,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Jamf Connect",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Jamf Connect"
             }
           }
         },
@@ -11700,8 +11700,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "CodeRunner",
-              "methods": {}
+              "methods": {},
+              "sig_name": "CodeRunner"
             }
           }
         },
@@ -11734,8 +11734,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Adobe Substance 3D Designer",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Adobe Substance 3D Designer"
             }
           }
         },
@@ -11768,8 +11768,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Adobe Animate",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Adobe Animate"
             }
           }
         },
@@ -11806,7 +11806,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Docker Desktop",
               "methods": {
                 "manageability": {
                   "101": {
@@ -11849,7 +11848,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Docker Desktop"
             }
           }
         },
@@ -11882,7 +11882,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Zabbix Agent",
               "methods": {
                 "manageability": {
                   "100": {
@@ -12022,7 +12021,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Zabbix Agent"
             }
           }
         },
@@ -12055,7 +12055,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "FileWave Admin",
               "methods": {
                 "manageability": {
                   "101": {
@@ -12093,7 +12092,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "FileWave Admin"
             }
           }
         },
@@ -12142,7 +12142,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Qualys Cloud Security Agent",
               "methods": {
                 "constant": {
                   "1013": {
@@ -12209,7 +12208,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Qualys Cloud Security Agent"
             }
           }
         },
@@ -12246,8 +12246,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Wine",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Wine"
             }
           }
         },
@@ -12280,8 +12280,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Adobe Creative Cloud",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Adobe Creative Cloud"
             }
           }
         },
@@ -12314,8 +12314,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Adobe Photoshop",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Adobe Photoshop"
             }
           }
         },
@@ -12360,7 +12360,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Qt",
               "methods": {
                 "constant": {
                   "102": {
@@ -12421,7 +12420,8 @@ SUPPORT_CHARTS = {
                     "name": "GetVersion"
                   }
                 }
-              }
+              },
+              "sig_name": "Qt"
             }
           }
         },
@@ -12474,7 +12474,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Foxit PDF Editor",
               "methods": {
                 "manageability": {
                   "100": {
@@ -12571,7 +12570,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Foxit PDF Editor"
             }
           }
         },
@@ -12604,7 +12604,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Go",
               "methods": {
                 "constant": {
                   "102": {
@@ -12704,7 +12703,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Go"
             }
           }
         },
@@ -12737,8 +12737,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Company Portal",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Company Portal"
             }
           }
         },
@@ -12775,8 +12775,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Xmind",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Xmind"
             }
           }
         },
@@ -12809,8 +12809,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Visual Studio",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Visual Studio"
             }
           }
         },
@@ -12855,7 +12855,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "AutoCAD 2023",
               "methods": {
                 "manageability": {
                   "100": {
@@ -12930,7 +12929,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "AutoCAD 2023"
             },
             "100537": {
               "signature": 100537,
@@ -12949,7 +12949,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "AutoCAD 2024",
               "methods": {
                 "manageability": {
                   "100": {
@@ -13024,7 +13023,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "AutoCAD 2024"
             },
             "100538": {
               "signature": 100538,
@@ -13043,7 +13043,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "AutoCAD 2025",
               "methods": {
                 "manageability": {
                   "100": {
@@ -13118,7 +13117,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "AutoCAD 2025"
             },
             "100539": {
               "signature": 100539,
@@ -13137,7 +13137,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "AutoCAD 2022",
               "methods": {
                 "manageability": {
                   "100": {
@@ -13212,7 +13211,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "AutoCAD 2022"
             }
           }
         },
@@ -13257,8 +13257,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "MySQL Workbench",
-              "methods": {}
+              "methods": {},
+              "sig_name": "MySQL Workbench"
             }
           }
         },
@@ -13303,7 +13303,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "MySQL Server",
               "methods": {
                 "manageability": {
                   "100": {
@@ -13404,7 +13403,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "MySQL Server"
             }
           }
         },
@@ -13441,7 +13441,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Eclipse Temurin JDK with Hotspot 22",
               "methods": {
                 "constant": {
                   "102": {
@@ -13571,7 +13570,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Eclipse Temurin JDK with Hotspot 22"
             }
           }
         },
@@ -13608,7 +13608,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Eclipse Temurin JDK with Hotspot 21",
               "methods": {
                 "constant": {
                   "102": {
@@ -13738,7 +13737,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Eclipse Temurin JDK with Hotspot 21"
             }
           }
         },
@@ -13775,7 +13775,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Eclipse Temurin JDK with Hotspot 20",
               "methods": {
                 "constant": {
                   "102": {
@@ -13905,7 +13904,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Eclipse Temurin JDK with Hotspot 20"
             }
           }
         },
@@ -13990,7 +13990,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Java Development Kit",
               "methods": {
                 "constant": {
                   "102": {
@@ -14184,7 +14183,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Java Development Kit"
             }
           }
         },
@@ -14225,7 +14225,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Java Runtime Environment",
               "methods": {
                 "constant": {
                   "102": {
@@ -14335,7 +14334,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Java Runtime Environment"
             }
           }
         },
@@ -14372,7 +14372,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Sublime Merge",
               "methods": {
                 "manageability": {
                   "100": {
@@ -14430,7 +14429,8 @@ SUPPORT_CHARTS = {
                     "name": "GetVersion"
                   }
                 }
-              }
+              },
+              "sig_name": "Sublime Merge"
             }
           }
         },
@@ -14467,8 +14467,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "draw.io",
-              "methods": {}
+              "methods": {},
+              "sig_name": "draw.io"
             }
           }
         },
@@ -14513,7 +14513,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Git",
               "methods": {
                 "constant": {
                   "102": {
@@ -14700,7 +14699,8 @@ SUPPORT_CHARTS = {
                     "name": "IsAuthentic"
                   }
                 }
-              }
+              },
+              "sig_name": "Git"
             }
           }
         },
@@ -14733,8 +14733,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Miro Workspace",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Miro Workspace"
             }
           }
         },
@@ -14779,8 +14779,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Calendar",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Calendar"
             }
           }
         },
@@ -14817,8 +14817,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Mail",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Mail"
             }
           }
         },
@@ -14863,8 +14863,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Find My",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Find My"
             }
           }
         },
@@ -14905,8 +14905,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Calculator",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Calculator"
             }
           }
         },
@@ -14951,8 +14951,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "TextEdit",
-              "methods": {}
+              "methods": {},
+              "sig_name": "TextEdit"
             }
           }
         },
@@ -15045,7 +15045,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Apple Music",
               "methods": {
                 "manageability": {
                   "100": {
@@ -15103,7 +15102,8 @@ SUPPORT_CHARTS = {
                     "name": "GetVersion"
                   }
                 }
-              }
+              },
+              "sig_name": "Apple Music"
             }
           }
         },
@@ -15136,8 +15136,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Maps",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Maps"
             }
           }
         },
@@ -15170,8 +15170,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Reminders",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Reminders"
             }
           }
         },
@@ -15204,8 +15204,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Siri",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Siri"
             }
           }
         },
@@ -15238,8 +15238,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Miro Video Converter",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Miro Video Converter"
             }
           }
         },
@@ -15272,7 +15272,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Grafana",
               "methods": {
                 "manageability": {
                   "100": {
@@ -15330,7 +15329,8 @@ SUPPORT_CHARTS = {
                     "name": "GetVersion"
                   }
                 }
-              }
+              },
+              "sig_name": "Grafana"
             }
           }
         },
@@ -15363,7 +15363,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Thunderbird ESR",
               "methods": {
                 "manageability": {
                   "100": {
@@ -15421,7 +15420,8 @@ SUPPORT_CHARTS = {
                     "name": "GetVersion"
                   }
                 }
-              }
+              },
+              "sig_name": "Thunderbird ESR"
             }
           }
         },
@@ -15454,7 +15454,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Android Studio",
               "methods": {
                 "manageability": {
                   "100": {
@@ -15512,7 +15511,8 @@ SUPPORT_CHARTS = {
                     "name": "GetVersion"
                   }
                 }
-              }
+              },
+              "sig_name": "Android Studio"
             }
           }
         },
@@ -15545,7 +15545,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Amazon WorkSpaces",
               "methods": {
                 "manageability": {
                   "108": {
@@ -15623,7 +15622,8 @@ SUPPORT_CHARTS = {
                     "name": "IsAuthentic"
                   }
                 }
-              }
+              },
+              "sig_name": "Amazon WorkSpaces"
             }
           }
         },
@@ -15664,7 +15664,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Postman",
               "methods": {
                 "manageability": {
                   "101": {
@@ -15690,7 +15689,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "Postman"
             }
           }
         },
@@ -15731,8 +15731,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Stats",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Stats"
             }
           }
         },
@@ -15769,8 +15769,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "iTerm2",
-              "methods": {}
+              "methods": {},
+              "sig_name": "iTerm2"
             }
           }
         },
@@ -15803,8 +15803,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Grammarly Desktop",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Grammarly Desktop"
             }
           }
         },
@@ -15837,8 +15837,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Rectangle",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Rectangle"
             }
           }
         },
@@ -15871,8 +15871,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Figma",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Figma"
             }
           }
         },
@@ -15905,8 +15905,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Okta Verify",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Okta Verify"
             }
           }
         },
@@ -15939,8 +15939,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Fork",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Fork"
             }
           }
         },
@@ -15973,7 +15973,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Yubico Authenticator",
               "methods": {
                 "manageability": {
                   "102": {
@@ -15994,7 +15993,8 @@ SUPPORT_CHARTS = {
                     "name": "Run"
                   }
                 }
-              }
+              },
+              "sig_name": "Yubico Authenticator"
             }
           }
         },
@@ -16027,7 +16027,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "BBEdit",
               "methods": {
                 "manageability": {
                   "102": {
@@ -16048,7 +16047,8 @@ SUPPORT_CHARTS = {
                     "name": "Run"
                   }
                 }
-              }
+              },
+              "sig_name": "BBEdit"
             }
           }
         },
@@ -16081,7 +16081,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "GitHub Desktop",
               "methods": {
                 "manageability": {
                   "102": {
@@ -16102,7 +16101,8 @@ SUPPORT_CHARTS = {
                     "name": "Run"
                   }
                 }
-              }
+              },
+              "sig_name": "GitHub Desktop"
             }
           }
         },
@@ -16135,7 +16135,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Loom",
               "methods": {
                 "manageability": {
                   "102": {
@@ -16156,7 +16155,8 @@ SUPPORT_CHARTS = {
                     "name": "Run"
                   }
                 }
-              }
+              },
+              "sig_name": "Loom"
             }
           }
         },
@@ -16197,7 +16197,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Endpoint Security Agent",
               "methods": {
                 "constant": {
                   "103": {
@@ -16570,7 +16569,8 @@ SUPPORT_CHARTS = {
                     "name": "IsAuthentic"
                   }
                 }
-              }
+              },
+              "sig_name": "Endpoint Security Agent"
             }
           }
         },
@@ -16603,7 +16603,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "npm",
               "methods": {
                 "constant": {
                   "101": {
@@ -16778,7 +16777,8 @@ SUPPORT_CHARTS = {
                     "name": "IsAuthentic"
                   }
                 }
-              }
+              },
+              "sig_name": "npm"
             }
           }
         },
@@ -16811,8 +16811,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "DBeaver Community",
-              "methods": {}
+              "methods": {},
+              "sig_name": "DBeaver Community"
             }
           }
         },
@@ -16845,8 +16845,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "MongoDB Compass",
-              "methods": {}
+              "methods": {},
+              "sig_name": "MongoDB Compass"
             }
           }
         },
@@ -16879,8 +16879,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Obsidian",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Obsidian"
             }
           }
         },
@@ -16913,8 +16913,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "TrendAI Vision One Secure Access",
-              "methods": {}
+              "methods": {},
+              "sig_name": "TrendAI Vision One Secure Access"
             }
           }
         }
@@ -16973,7 +16973,6 @@ SUPPORT_CHARTS = {
               },
               "whole_disk_encryption": false,
               "data_source": "Opswat",
-              "sig_name": "iDoctor",
               "methods": {
                 "manageability": {
                   "1008": {
@@ -16996,7 +16995,8 @@ SUPPORT_CHARTS = {
                     "name": "GetAntiphishingState"
                   }
                 }
-              }
+              },
+              "sig_name": "iDoctor"
             }
           }
         },
@@ -17029,8 +17029,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "PhoneRescue",
-              "methods": {}
+              "methods": {},
+              "sig_name": "PhoneRescue"
             }
           }
         },
@@ -17063,8 +17063,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Disk Drill",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Disk Drill"
             }
           }
         },
@@ -17105,8 +17105,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Digital Guardian Agent",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Digital Guardian Agent"
             },
             "100491": {
               "signature": 100491,
@@ -17125,8 +17125,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Digital Guardian Agent",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Digital Guardian Agent"
             }
           }
         },
@@ -17171,7 +17171,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Nomadesk",
               "methods": {
                 "manageability": {
                   "1008": {
@@ -17347,7 +17346,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Nomadesk"
             }
           }
         },
@@ -17392,7 +17392,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Endpoint Protector Client",
               "methods": {
                 "constant": {
                   "103": {
@@ -17425,7 +17424,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "Endpoint Protector Client"
             }
           }
         },
@@ -17470,7 +17470,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Forcepoint DLP Endpoint",
               "methods": {
                 "manageability": {
                   "100": {
@@ -17656,7 +17655,8 @@ SUPPORT_CHARTS = {
                     "name": "IsAuthentic"
                   }
                 }
-              }
+              },
+              "sig_name": "Forcepoint DLP Endpoint"
             }
           }
         },
@@ -17725,7 +17725,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Trellix Endpoint Security for Mac",
               "methods": {
                 "constant": {
                   "103": {
@@ -18180,7 +18179,8 @@ SUPPORT_CHARTS = {
                     "name": "IsAuthentic"
                   }
                 }
-              }
+              },
+              "sig_name": "Trellix Endpoint Security for Mac"
             }
           }
         },
@@ -18213,7 +18213,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Cisco Secure Client - Endpoint Data Loss Prevention",
               "methods": {
                 "constant": {
                   "103": {
@@ -18222,7 +18221,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Cisco Secure Client - Endpoint Data Loss Prevention"
             }
           }
         }
@@ -18315,7 +18315,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Software Update",
               "methods": {
                 "manageability": {
                   "100": {
@@ -18937,7 +18936,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Software Update"
             }
           }
         },
@@ -19001,7 +19001,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Casper Suite",
               "methods": {
                 "constant": {
                   "1013": {
@@ -19086,7 +19085,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Casper Suite"
             }
           }
         },
@@ -19144,7 +19144,6 @@ SUPPORT_CHARTS = {
               },
               "whole_disk_encryption": false,
               "data_source": "Opswat",
-              "sig_name": "MacKeeper",
               "methods": {
                 "manageability": {
                   "100": {
@@ -19223,7 +19222,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "MacKeeper"
             }
           }
         },
@@ -19260,7 +19260,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Dell KACE Agent",
               "methods": {
                 "manageability": {
                   "100": {
@@ -19282,7 +19281,8 @@ SUPPORT_CHARTS = {
                     "name": "SetAgentState"
                   }
                 }
-              }
+              },
+              "sig_name": "Dell KACE Agent"
             },
             "100307": {
               "signature": 100307,
@@ -19301,7 +19301,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Dell KACE Agent",
               "methods": {
                 "manageability": {
                   "100": {
@@ -19316,7 +19315,8 @@ SUPPORT_CHARTS = {
                     "name": "GetAgentState"
                   }
                 }
-              }
+              },
+              "sig_name": "Dell KACE Agent"
             }
           }
         },
@@ -19361,7 +19361,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "G DATA Security Client",
               "methods": {
                 "constant": {
                   "103": {
@@ -19486,7 +19485,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "G DATA Security Client"
             }
           }
         },
@@ -19527,7 +19527,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Managed Software Center",
               "methods": {
                 "constant": {
                   "103": {
@@ -19664,7 +19663,8 @@ SUPPORT_CHARTS = {
                     "name": "Run"
                   }
                 }
-              }
+              },
+              "sig_name": "Managed Software Center"
             }
           }
         },
@@ -19705,7 +19705,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "IBM Bigfix Client",
               "methods": {
                 "manageability": {
                   "1012": {
@@ -19756,7 +19755,8 @@ SUPPORT_CHARTS = {
                     "name": "SetAgentState"
                   }
                 }
-              }
+              },
+              "sig_name": "IBM Bigfix Client"
             }
           }
         },
@@ -19789,7 +19789,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Ivanti PatchLink Agent",
               "methods": {
                 "manageability": {
                   "100": {
@@ -19919,7 +19918,8 @@ SUPPORT_CHARTS = {
                     "name": "GetMissingPatches"
                   }
                 }
-              }
+              },
+              "sig_name": "Ivanti PatchLink Agent"
             }
           }
         },
@@ -20036,7 +20036,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "CleanMyMac X",
               "methods": {
                 "constant": {
                   "103": {
@@ -20285,7 +20284,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "CleanMyMac X"
             }
           }
         },
@@ -20318,7 +20318,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Tanium Client",
               "methods": {
                 "manageability": {
                   "100": {
@@ -20473,7 +20472,8 @@ SUPPORT_CHARTS = {
                     "name": "GetComponents"
                   }
                 }
-              }
+              },
+              "sig_name": "Tanium Client"
             }
           }
         },
@@ -20558,7 +20558,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Workspace ONE Intelligent Hub",
               "methods": {
                 "manageability": {
                   "101": {
@@ -20631,7 +20630,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Workspace ONE Intelligent Hub"
             }
           }
         },
@@ -20664,7 +20664,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "BMC Client Management Agent",
               "methods": {
                 "constant": {
                   "1013": {
@@ -20836,7 +20835,8 @@ SUPPORT_CHARTS = {
                     "name": "GetComponents"
                   }
                 }
-              }
+              },
+              "sig_name": "BMC Client Management Agent"
             }
           }
         },
@@ -20889,7 +20889,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Jamf Pro",
               "methods": {
                 "constant": {
                   "102": {
@@ -20953,7 +20952,8 @@ SUPPORT_CHARTS = {
                     "name": "GetAgentState"
                   }
                 }
-              }
+              },
+              "sig_name": "Jamf Pro"
             }
           }
         },
@@ -20998,7 +20998,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Trellix Agent for Mac",
               "methods": {
                 "constant": {
                   "103": {
@@ -21124,7 +21123,8 @@ SUPPORT_CHARTS = {
                     "name": "Run"
                   }
                 }
-              }
+              },
+              "sig_name": "Trellix Agent for Mac"
             }
           }
         },
@@ -21165,7 +21165,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "BigFix Client",
               "methods": {
                 "manageability": {
                   "100": {
@@ -21322,7 +21321,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "BigFix Client"
             }
           }
         },
@@ -21359,7 +21359,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Quest KACE Agent",
               "methods": {
                 "manageability": {
                   "101": {
@@ -21409,7 +21408,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Quest KACE Agent"
             }
           }
         },
@@ -21450,7 +21450,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "FileWave Client",
               "methods": {
                 "manageability": {
                   "100": {
@@ -21654,7 +21653,8 @@ SUPPORT_CHARTS = {
                     "name": "IsAuthentic"
                   }
                 }
-              }
+              },
+              "sig_name": "FileWave Client"
             }
           }
         },
@@ -21703,7 +21703,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Qualys Cloud Security Agent",
               "methods": {
                 "constant": {
                   "1013": {
@@ -21770,7 +21769,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Qualys Cloud Security Agent"
             }
           }
         },
@@ -21803,7 +21803,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Microsoft AutoUpdate",
               "methods": {
                 "manageability": {
                   "101": {
@@ -21872,7 +21871,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Microsoft AutoUpdate"
             }
           }
         },
@@ -21909,7 +21909,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ManageEngine Patch Manager Plus Agent",
               "methods": {
                 "constant": {
                   "103": {
@@ -22368,7 +22367,8 @@ SUPPORT_CHARTS = {
                     "name": "IsAuthentic"
                   }
                 }
-              }
+              },
+              "sig_name": "ManageEngine Patch Manager Plus Agent"
             }
           }
         },
@@ -22409,7 +22409,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Kandji Agent",
               "methods": {
                 "constant": {
                   "103": {
@@ -22565,7 +22564,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Kandji Agent"
             }
           }
         },
@@ -22598,7 +22598,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Action1 Agent",
               "methods": {
                 "manageability": {
                   "100": {
@@ -23112,7 +23111,8 @@ SUPPORT_CHARTS = {
                     "name": "IsAuthentic"
                   }
                 }
-              }
+              },
+              "sig_name": "Action1 Agent"
             }
           }
         },
@@ -23145,7 +23145,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Jamf Composer",
               "methods": {
                 "constant": {
                   "102": {
@@ -23154,7 +23153,8 @@ SUPPORT_CHARTS = {
                     "name": "Run"
                   }
                 }
-              }
+              },
+              "sig_name": "Jamf Composer"
             }
           }
         },
@@ -23187,7 +23187,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Microsoft Intune Agent",
               "methods": {
                 "constant": {
                   "103": {
@@ -23484,7 +23483,8 @@ SUPPORT_CHARTS = {
                     "name": "IsAuthentic"
                   }
                 }
-              }
+              },
+              "sig_name": "Microsoft Intune Agent"
             }
           }
         },
@@ -23517,7 +23517,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Ivanti Endpoint Manager Agent",
               "methods": {
                 "constant": {
                   "102": {
@@ -23555,7 +23554,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "Ivanti Endpoint Manager Agent"
             }
           }
         },
@@ -23592,7 +23592,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Workspace ONE Intelligent Hub 24.07+",
               "methods": {
                 "constant": {
                   "103": {
@@ -23722,7 +23721,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Workspace ONE Intelligent Hub 24.07+"
             }
           }
         },
@@ -23759,7 +23759,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ManageEngine Endpoint Central Agent",
               "methods": {
                 "manageability": {
                   "101": {
@@ -23893,7 +23892,8 @@ SUPPORT_CHARTS = {
                     "name": "IsAuthentic"
                   }
                 }
-              }
+              },
+              "sig_name": "ManageEngine Endpoint Central Agent"
             }
           }
         },
@@ -23934,7 +23934,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Iru Agent",
               "methods": {
                 "constant": {
                   "103": {
@@ -24284,7 +24283,8 @@ SUPPORT_CHARTS = {
                     "name": "IsAuthentic"
                   }
                 }
-              }
+              },
+              "sig_name": "Iru Agent"
             }
           }
         }
@@ -24328,7 +24328,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Network Connect",
               "methods": {
                 "manageability": {
                   "100": {
@@ -24336,7 +24335,8 @@ SUPPORT_CHARTS = {
                     "name": "GetVersion"
                   }
                 }
-              }
+              },
+              "sig_name": "Network Connect"
             }
           }
         },
@@ -24370,8 +24370,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "NCP Secure Entry Client",
-              "methods": {}
+              "methods": {},
+              "sig_name": "NCP Secure Entry Client"
             }
           }
         },
@@ -24404,8 +24404,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "PureVPN",
-              "methods": {}
+              "methods": {},
+              "sig_name": "PureVPN"
             }
           }
         },
@@ -24438,8 +24438,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ibVPN",
-              "methods": {}
+              "methods": {},
+              "sig_name": "ibVPN"
             }
           }
         },
@@ -24472,8 +24472,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "VyprVPN",
-              "methods": {}
+              "methods": {},
+              "sig_name": "VyprVPN"
             }
           }
         },
@@ -24506,8 +24506,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Vpn One Click",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Vpn One Click"
             }
           }
         },
@@ -24544,8 +24544,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Junos Pulse",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Junos Pulse"
             }
           }
         },
@@ -24578,8 +24578,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Shellfire VPN",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Shellfire VPN"
             }
           }
         },
@@ -24612,8 +24612,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Shimo",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Shimo"
             }
           }
         },
@@ -24646,8 +24646,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "VPN Server Configurator",
-              "methods": {}
+              "methods": {},
+              "sig_name": "VPN Server Configurator"
             }
           }
         },
@@ -24681,8 +24681,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "NCP Secure Enterprise Client",
-              "methods": {}
+              "methods": {},
+              "sig_name": "NCP Secure Enterprise Client"
             }
           }
         },
@@ -24782,7 +24782,6 @@ SUPPORT_CHARTS = {
               },
               "whole_disk_encryption": true,
               "data_source": "Opswat",
-              "sig_name": "Check Point Endpoint Security",
               "methods": {
                 "manageability": {
                   "100": {
@@ -25149,7 +25148,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Check Point Endpoint Security"
             }
           }
         },
@@ -25183,7 +25183,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Connect Tunnel",
               "methods": {
                 "manageability": {
                   "101": {
@@ -25191,7 +25190,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "Connect Tunnel"
             }
           }
         },
@@ -25240,7 +25240,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Cisco AnyConnect Secure Mobility Client",
               "methods": {
                 "manageability": {
                   "101": {
@@ -25285,7 +25284,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Cisco AnyConnect Secure Mobility Client"
             }
           }
         },
@@ -25318,8 +25318,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Total VPN",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Total VPN"
             }
           }
         },
@@ -25352,8 +25352,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "HMA! Pro VPN",
-              "methods": {}
+              "methods": {},
+              "sig_name": "HMA! Pro VPN"
             }
           }
         },
@@ -25438,7 +25438,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "FortiClient",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -25604,7 +25603,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "FortiClient"
             }
           }
         },
@@ -25637,7 +25637,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Pulse Connect Secure",
               "methods": {
                 "manageability": {
                   "101": {
@@ -25670,7 +25669,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Pulse Connect Secure"
             }
           }
         },
@@ -25807,7 +25807,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Avast One",
               "methods": {
                 "constant": {
                   "103": {
@@ -26170,7 +26169,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Avast One"
             }
           }
         },
@@ -26207,7 +26207,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Cisco Secure Client - AnyConnect VPN",
               "methods": {
                 "manageability": {
                   "101": {
@@ -26252,7 +26251,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Cisco Secure Client - AnyConnect VPN"
             }
           }
         },
@@ -26291,7 +26291,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "OpenVPN Connect",
               "methods": {
                 "manageability": {
                   "103": {
@@ -26307,7 +26306,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "OpenVPN Connect"
             }
           }
         },
@@ -26344,8 +26344,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ExpressVPN",
-              "methods": {}
+              "methods": {},
+              "sig_name": "ExpressVPN"
             }
           }
         },
@@ -26378,8 +26378,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Cato Client",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Cato Client"
             }
           }
         },
@@ -26412,8 +26412,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "NordLayer",
-              "methods": {}
+              "methods": {},
+              "sig_name": "NordLayer"
             }
           }
         },
@@ -26446,7 +26446,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "AWS VPN Client",
               "methods": {
                 "manageability": {
                   "102": {
@@ -26467,7 +26466,8 @@ SUPPORT_CHARTS = {
                     "name": "Run"
                   }
                 }
-              }
+              },
+              "sig_name": "AWS VPN Client"
             }
           }
         },
@@ -26504,7 +26504,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "GlobalProtect",
               "methods": {
                 "manageability": {
                   "100": {
@@ -26618,7 +26617,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "GlobalProtect"
             }
           }
         }
@@ -26687,7 +26687,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "VMware Fusion",
               "methods": {
                 "manageability": {
                   "100": {
@@ -26832,7 +26831,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "VMware Fusion"
             }
           }
         },
@@ -26869,7 +26869,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "VirtualBox",
               "methods": {
                 "manageability": {
                   "1017": {
@@ -26934,7 +26933,8 @@ SUPPORT_CHARTS = {
                     "name": "GetVMState"
                   }
                 }
-              }
+              },
+              "sig_name": "VirtualBox"
             }
           }
         },
@@ -26967,7 +26967,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Parallels Desktop",
               "methods": {
                 "manageability": {
                   "1017": {
@@ -26979,7 +26978,8 @@ SUPPORT_CHARTS = {
                     "name": "GetVMState"
                   }
                 }
-              }
+              },
+              "sig_name": "Parallels Desktop"
             }
           }
         },
@@ -27016,8 +27016,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "UTM",
-              "methods": {}
+              "methods": {},
+              "sig_name": "UTM"
             }
           }
         }
@@ -27078,7 +27078,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Cisco AnyConnect Secure Mobility Client",
               "methods": {
                 "manageability": {
                   "101": {
@@ -27123,7 +27122,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Cisco AnyConnect Secure Mobility Client"
             }
           }
         },
@@ -27160,8 +27160,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "腾讯电脑管家",
-              "methods": {}
+              "methods": {},
+              "sig_name": "腾讯电脑管家"
             }
           }
         },
@@ -27474,7 +27474,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "CrowdStrike Falcon",
               "methods": {
                 "constant": {
                   "102": {
@@ -27803,7 +27802,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "CrowdStrike Falcon"
             }
           }
         },
@@ -27856,7 +27856,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "OPSWAT Client",
               "methods": {
                 "manageability": {
                   "101": {
@@ -27915,7 +27914,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "OPSWAT Client"
             }
           }
         },
@@ -28144,7 +28144,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Microsoft Defender ATP",
               "methods": {
                 "constant": {
                   "103": {
@@ -28634,7 +28633,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Microsoft Defender ATP"
             }
           },
           "marketing_names": [
@@ -28770,7 +28770,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Cortex XDR",
               "methods": {
                 "constant": {
                   "103": {
@@ -29177,7 +29176,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Cortex XDR"
             }
           }
         },
@@ -29214,7 +29214,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Cisco Secure Client - AnyConnect VPN",
               "methods": {
                 "manageability": {
                   "101": {
@@ -29259,7 +29258,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Cisco Secure Client - AnyConnect VPN"
             }
           }
         },
@@ -29296,7 +29296,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Kaspersky Network Agent for Mac",
               "methods": {
                 "manageability": {
                   "100": {
@@ -29444,7 +29443,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Kaspersky Network Agent for Mac"
             }
           }
         },
@@ -29497,7 +29497,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "GoTo Resolve",
               "methods": {
                 "constant": {
                   "103": {
@@ -29655,7 +29654,8 @@ SUPPORT_CHARTS = {
                     "name": "GetComponents"
                   }
                 }
-              }
+              },
+              "sig_name": "GoTo Resolve"
             }
           }
         },
@@ -29700,7 +29700,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Trellix Agent for Mac",
               "methods": {
                 "constant": {
                   "103": {
@@ -29826,7 +29825,8 @@ SUPPORT_CHARTS = {
                     "name": "Run"
                   }
                 }
-              }
+              },
+              "sig_name": "Trellix Agent for Mac"
             }
           }
         },
@@ -29863,7 +29863,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Rapid7 Insight Agent",
               "methods": {
                 "constant": {
                   "102": {
@@ -30078,7 +30077,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Rapid7 Insight Agent"
             }
           }
         },
@@ -30115,7 +30115,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "GlobalProtect",
               "methods": {
                 "manageability": {
                   "100": {
@@ -30229,7 +30228,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "GlobalProtect"
             }
           }
         }
@@ -30349,7 +30349,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "TeamViewer",
               "methods": {
                 "manageability": {
                   "101": {
@@ -30388,7 +30387,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "TeamViewer"
             }
           }
         },
@@ -30453,7 +30453,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "VNC Viewer",
               "methods": {
                 "manageability": {
                   "100": {
@@ -30498,7 +30497,8 @@ SUPPORT_CHARTS = {
                     "name": "GetVersion"
                   }
                 }
-              }
+              },
+              "sig_name": "VNC Viewer"
             }
           }
         },
@@ -30535,8 +30535,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Junos Pulse",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Junos Pulse"
             }
           }
         },
@@ -30751,7 +30751,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Zoom",
               "methods": {
                 "manageability": {
                   "100": {
@@ -30809,7 +30808,8 @@ SUPPORT_CHARTS = {
                     "name": "GetVersion"
                   }
                 }
-              }
+              },
+              "sig_name": "Zoom"
             }
           }
         },
@@ -30842,8 +30842,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "sshuttle",
-              "methods": {}
+              "methods": {},
+              "sig_name": "sshuttle"
             }
           }
         },
@@ -30876,7 +30876,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "GoToMyPC",
               "methods": {
                 "manageability": {
                   "100": {
@@ -30897,7 +30896,8 @@ SUPPORT_CHARTS = {
                     "name": "GetVersion"
                   }
                 }
-              }
+              },
+              "sig_name": "GoToMyPC"
             }
           }
         },
@@ -30938,7 +30938,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "GoToMeeting",
               "methods": {
                 "manageability": {
                   "101": {
@@ -30971,7 +30970,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "GoToMeeting"
             }
           }
         },
@@ -31008,7 +31008,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "GoToAssist",
               "methods": {
                 "manageability": {
                   "103": {
@@ -31024,7 +31023,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "GoToAssist"
             }
           }
         },
@@ -31176,7 +31176,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Microsoft Teams",
               "methods": {
                 "manageability": {
                   "100": {
@@ -31272,7 +31271,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Microsoft Teams"
             },
             "100513": {
               "signature": 100513,
@@ -31299,7 +31299,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Microsoft Teams (work or school)",
               "methods": {
                 "manageability": {
                   "100": {
@@ -31396,7 +31395,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Microsoft Teams (work or school)"
             }
           }
         },
@@ -31465,7 +31465,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "VNC Server",
               "methods": {
                 "manageability": {
                   "100": {
@@ -31574,7 +31573,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "VNC Server"
             }
           }
         },
@@ -31619,7 +31619,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Citrix Receiver",
               "methods": {
                 "manageability": {
                   "101": {
@@ -31662,7 +31661,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Citrix Receiver"
             }
           },
           "marketing_names": [
@@ -31734,8 +31734,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "AnyDesk",
-              "methods": {}
+              "methods": {},
+              "sig_name": "AnyDesk"
             }
           }
         },
@@ -31788,7 +31788,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "GoTo Resolve",
               "methods": {
                 "constant": {
                   "103": {
@@ -31946,7 +31945,8 @@ SUPPORT_CHARTS = {
                     "name": "GetComponents"
                   }
                 }
-              }
+              },
+              "sig_name": "GoTo Resolve"
             }
           }
         },
@@ -31983,8 +31983,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "VMware Horizon Client",
-              "methods": {}
+              "methods": {},
+              "sig_name": "VMware Horizon Client"
             }
           }
         },
@@ -32025,7 +32025,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "FileWave Client",
               "methods": {
                 "manageability": {
                   "100": {
@@ -32229,7 +32228,8 @@ SUPPORT_CHARTS = {
                     "name": "IsAuthentic"
                   }
                 }
-              }
+              },
+              "sig_name": "FileWave Client"
             }
           }
         },
@@ -32262,8 +32262,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "LogMeIn Rescue Technician Console",
-              "methods": {}
+              "methods": {},
+              "sig_name": "LogMeIn Rescue Technician Console"
             }
           }
         },
@@ -32296,7 +32296,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "TeamViewer Host",
               "methods": {
                 "constant": {
                   "103": {
@@ -32305,7 +32304,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "TeamViewer Host"
             }
           }
         },
@@ -32338,7 +32338,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "BeyondTrust Remote Support Representative Console",
               "methods": {
                 "manageability": {
                   "100": {
@@ -32396,7 +32395,8 @@ SUPPORT_CHARTS = {
                     "name": "GetVersion"
                   }
                 }
-              }
+              },
+              "sig_name": "BeyondTrust Remote Support Representative Console"
             }
           }
         },
@@ -32441,7 +32441,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "BeyondTrust Remote Support Jump Client",
               "methods": {
                 "constant": {
                   "102": {
@@ -32511,7 +32510,8 @@ SUPPORT_CHARTS = {
                     "name": "GetVersion"
                   }
                 }
-              }
+              },
+              "sig_name": "BeyondTrust Remote Support Jump Client"
             }
           }
         },
@@ -32552,8 +32552,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Citrix Workspace",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Citrix Workspace"
             }
           },
           "marketing_names": [
@@ -32593,7 +32593,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Remote Desktop Manager",
               "methods": {
                 "manageability": {
                   "102": {
@@ -32614,7 +32613,8 @@ SUPPORT_CHARTS = {
                     "name": "Run"
                   }
                 }
-              }
+              },
+              "sig_name": "Remote Desktop Manager"
             }
           }
         },
@@ -32655,8 +32655,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "GoTo",
-              "methods": {}
+              "methods": {},
+              "sig_name": "GoTo"
             }
           }
         },
@@ -32689,8 +32689,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Omnissa Horizon Client",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Omnissa Horizon Client"
             }
           }
         },
@@ -32723,8 +32723,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Windows App",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Windows App"
             }
           }
         }
@@ -32770,7 +32770,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "BitTorrent",
               "methods": {
                 "manageability": {
                   "101": {
@@ -32804,7 +32803,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "BitTorrent"
             }
           }
         },
@@ -32843,7 +32843,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "µTorrent",
               "methods": {
                 "manageability": {
                   "101": {
@@ -32865,7 +32864,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "µTorrent"
             }
           }
         },
@@ -32902,8 +32902,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Acqlite",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Acqlite"
             }
           }
         },
@@ -32944,7 +32944,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "LimeWire",
               "methods": {
                 "manageability": {
                   "100": {
@@ -32952,7 +32951,8 @@ SUPPORT_CHARTS = {
                     "name": "GetVersion"
                   }
                 }
-              }
+              },
+              "sig_name": "LimeWire"
             }
           }
         },
@@ -32989,8 +32989,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "AIM for Mac",
-              "methods": {}
+              "methods": {},
+              "sig_name": "AIM for Mac"
             }
           }
         },
@@ -33027,8 +33027,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Transmission",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Transmission"
             }
           }
         },
@@ -33065,7 +33065,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ShakesPeer",
               "methods": {
                 "manageability": {
                   "101": {
@@ -33081,7 +33080,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "ShakesPeer"
             }
           }
         },
@@ -33118,8 +33118,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "BitTorrent Sync",
-              "methods": {}
+              "methods": {},
+              "sig_name": "BitTorrent Sync"
             }
           }
         },
@@ -33158,8 +33158,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "FrostWire",
-              "methods": {}
+              "methods": {},
+              "sig_name": "FrostWire"
             }
           }
         },
@@ -33202,7 +33202,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Popcorn Time",
               "methods": {
                 "manageability": {
                   "101": {
@@ -33218,7 +33217,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "Popcorn Time"
             }
           }
         },
@@ -33255,8 +33255,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Folx",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Folx"
             }
           }
         },
@@ -33299,7 +33299,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Vuze Bittorrent Client",
               "methods": {
                 "manageability": {
                   "100": {
@@ -33336,7 +33335,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Vuze Bittorrent Client"
             }
           }
         },
@@ -33377,8 +33377,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "SolarSeek",
-              "methods": {}
+              "methods": {},
+              "sig_name": "SolarSeek"
             }
           }
         },
@@ -33415,8 +33415,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Phex",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Phex"
             }
           }
         },
@@ -33459,8 +33459,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "aMule",
-              "methods": {}
+              "methods": {},
+              "sig_name": "aMule"
             }
           }
         }
@@ -33516,7 +33516,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Skype",
               "methods": {
                 "manageability": {
                   "100": {
@@ -33623,7 +33622,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Skype"
             }
           }
         },
@@ -33660,8 +33660,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Viber",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Viber"
             }
           }
         },
@@ -33698,8 +33698,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Yahoo! Messenger",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Yahoo! Messenger"
             }
           }
         },
@@ -33760,7 +33760,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Messages",
               "methods": {
                 "manageability": {
                   "100": {
@@ -33867,7 +33866,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Messages"
             }
           }
         },
@@ -33904,8 +33904,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "emesene",
-              "methods": {}
+              "methods": {},
+              "sig_name": "emesene"
             }
           }
         },
@@ -33942,8 +33942,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ICQ",
-              "methods": {}
+              "methods": {},
+              "sig_name": "ICQ"
             }
           }
         },
@@ -33980,8 +33980,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Yugma",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Yugma"
             }
           }
         },
@@ -34018,8 +34018,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Brosix",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Brosix"
             }
           }
         },
@@ -34060,7 +34060,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Zalo",
               "methods": {
                 "manageability": {
                   "100": {
@@ -34161,7 +34160,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Zalo"
             }
           }
         },
@@ -34526,7 +34526,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Slack",
               "methods": {
                 "manageability": {
                   "102": {
@@ -34564,7 +34563,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Slack"
             }
           }
         },
@@ -34601,8 +34601,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "IM+",
-              "methods": {}
+              "methods": {},
+              "sig_name": "IM+"
             }
           }
         },
@@ -34643,8 +34643,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Trillian",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Trillian"
             }
           }
         },
@@ -34681,7 +34681,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Cisco Jabber",
               "methods": {
                 "manageability": {
                   "100": {
@@ -34731,7 +34730,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Cisco Jabber"
             }
           }
         },
@@ -34768,8 +34768,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Output Messenger",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Output Messenger"
             }
           }
         },
@@ -34806,8 +34806,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Facebook Messenger 4 Mac",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Facebook Messenger 4 Mac"
             }
           }
         },
@@ -35022,7 +35022,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Zoom",
               "methods": {
                 "manageability": {
                   "100": {
@@ -35080,7 +35079,8 @@ SUPPORT_CHARTS = {
                     "name": "GetVersion"
                   }
                 }
-              }
+              },
+              "sig_name": "Zoom"
             }
           }
         },
@@ -35121,7 +35121,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Cisco Webex Meetings",
               "methods": {
                 "manageability": {
                   "100": {
@@ -35212,7 +35211,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Cisco Webex Meetings"
             }
           }
         },
@@ -35464,7 +35464,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Webex",
               "methods": {
                 "manageability": {
                   "100": {
@@ -35591,7 +35590,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Webex"
             }
           }
         },
@@ -35743,7 +35743,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Microsoft Teams",
               "methods": {
                 "manageability": {
                   "100": {
@@ -35839,7 +35838,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Microsoft Teams"
             },
             "100513": {
               "signature": 100513,
@@ -35866,7 +35866,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Microsoft Teams (work or school)",
               "methods": {
                 "manageability": {
                   "100": {
@@ -35963,7 +35962,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Microsoft Teams (work or school)"
             }
           }
         },
@@ -36000,7 +36000,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "8x8 Work",
               "methods": {
                 "manageability": {
                   "101": {
@@ -36033,7 +36032,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "8x8 Work"
             }
           }
         },
@@ -36082,7 +36082,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "WhatsApp",
               "methods": {
                 "manageability": {
                   "102": {
@@ -36115,7 +36114,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "WhatsApp"
             }
           }
         },
@@ -36152,8 +36152,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Amazon Chime",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Amazon Chime"
             }
           }
         },
@@ -36186,7 +36186,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Zoom Rooms",
               "methods": {
                 "manageability": {
                   "100": {
@@ -36257,7 +36256,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Zoom Rooms"
             }
           }
         },
@@ -36290,8 +36290,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "TeamViewer Meeting",
-              "methods": {}
+              "methods": {},
+              "sig_name": "TeamViewer Meeting"
             }
           }
         },
@@ -36332,8 +36332,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "GoTo",
-              "methods": {}
+              "methods": {},
+              "sig_name": "GoTo"
             }
           }
         },
@@ -36370,8 +36370,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Discord",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Discord"
             }
           }
         }
@@ -36426,8 +36426,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "SpiderOak",
-              "methods": {}
+              "methods": {},
+              "sig_name": "SpiderOak"
             }
           }
         },
@@ -36464,7 +36464,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Time Machine",
               "methods": {
                 "manageability": {
                   "1008": {
@@ -36573,7 +36572,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Time Machine"
             }
           }
         },
@@ -36614,7 +36614,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Backblaze Online Backup",
               "methods": {
                 "manageability": {
                   "1008": {
@@ -36622,7 +36621,8 @@ SUPPORT_CHARTS = {
                     "name": "GetBackupState"
                   }
                 }
-              }
+              },
+              "sig_name": "Backblaze Online Backup"
             }
           }
         },
@@ -36673,7 +36673,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Box Sync",
               "methods": {
                 "manageability": {
                   "100": {
@@ -36851,7 +36850,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Box Sync"
             }
           }
         },
@@ -36889,8 +36889,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Personal Backup",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Personal Backup"
             }
           }
         },
@@ -37267,7 +37267,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Dropbox",
               "methods": {
                 "manageability": {
                   "100": {
@@ -37431,7 +37430,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Dropbox"
             }
           }
         },
@@ -37474,7 +37474,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "CrashPlan",
               "methods": {
                 "manageability": {
                   "1008": {
@@ -37551,7 +37550,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "CrashPlan"
             }
           }
         },
@@ -37672,7 +37672,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Google Drive",
               "methods": {
                 "manageability": {
                   "1008": {
@@ -37767,7 +37766,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Google Drive"
             }
           }
         },
@@ -37800,8 +37800,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Knox",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Knox"
             }
           }
         },
@@ -37834,7 +37834,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ChronoSync",
               "methods": {
                 "manageability": {
                   "1008": {
@@ -37842,7 +37841,8 @@ SUPPORT_CHARTS = {
                     "name": "GetBackupState"
                   }
                 }
-              }
+              },
+              "sig_name": "ChronoSync"
             }
           }
         },
@@ -37875,7 +37875,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Tri-BACKUP 7",
               "methods": {
                 "manageability": {
                   "1008": {
@@ -37883,7 +37882,8 @@ SUPPORT_CHARTS = {
                     "name": "GetBackupState"
                   }
                 }
-              }
+              },
+              "sig_name": "Tri-BACKUP 7"
             }
           }
         },
@@ -37920,7 +37920,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "SuperDuper!",
               "methods": {
                 "removal": {
                   "40000": {
@@ -37928,7 +37927,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "SuperDuper!"
             }
           }
         },
@@ -37965,7 +37965,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Carbon Copy Cloner",
               "methods": {
                 "manageability": {
                   "101": {
@@ -37998,7 +37997,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Carbon Copy Cloner"
             }
           }
         },
@@ -38050,7 +38050,6 @@ SUPPORT_CHARTS = {
               },
               "whole_disk_encryption": false,
               "data_source": "Opswat",
-              "sig_name": "iDoctor",
               "methods": {
                 "manageability": {
                   "1008": {
@@ -38073,7 +38072,8 @@ SUPPORT_CHARTS = {
                     "name": "GetAntiphishingState"
                   }
                 }
-              }
+              },
+              "sig_name": "iDoctor"
             }
           }
         },
@@ -38110,8 +38110,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ZipCloud",
-              "methods": {}
+              "methods": {},
+              "sig_name": "ZipCloud"
             }
           }
         },
@@ -38153,8 +38153,8 @@ SUPPORT_CHARTS = {
               },
               "whole_disk_encryption": false,
               "data_source": "Opswat",
-              "sig_name": "EncryptStick",
-              "methods": {}
+              "methods": {},
+              "sig_name": "EncryptStick"
             }
           }
         },
@@ -38187,8 +38187,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "SmartBackup",
-              "methods": {}
+              "methods": {},
+              "sig_name": "SmartBackup"
             }
           }
         },
@@ -38221,7 +38221,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Synk",
               "methods": {
                 "manageability": {
                   "1008": {
@@ -38229,7 +38228,8 @@ SUPPORT_CHARTS = {
                     "name": "GetBackupState"
                   }
                 }
-              }
+              },
+              "sig_name": "Synk"
             }
           }
         },
@@ -38263,7 +38263,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Backup Vivo",
               "methods": {
                 "manageability": {
                   "100": {
@@ -38277,7 +38276,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Backup Vivo"
             }
           }
         },
@@ -38526,6 +38526,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100159,
               "version": "26.218.1108.0006"
+            },
+            {
+              "signature": 100159,
+              "version": "26.228.1122.0003"
             }
           ],
           "labels": [],
@@ -38553,7 +38557,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "OneDrive",
               "methods": {
                 "manageability": {
                   "100": {
@@ -38787,7 +38790,8 @@ SUPPORT_CHARTS = {
                     "name": "GetPlugins"
                   }
                 }
-              }
+              },
+              "sig_name": "OneDrive"
             }
           }
         },
@@ -38824,8 +38828,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "MozyHome",
-              "methods": {}
+              "methods": {},
+              "sig_name": "MozyHome"
             }
           }
         },
@@ -38883,7 +38887,6 @@ SUPPORT_CHARTS = {
               },
               "whole_disk_encryption": false,
               "data_source": "Opswat",
-              "sig_name": "MacKeeper",
               "methods": {
                 "manageability": {
                   "100": {
@@ -38962,7 +38965,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "MacKeeper"
             }
           }
         },
@@ -39023,7 +39027,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "IDrive",
               "methods": {
                 "manageability": {
                   "1008": {
@@ -39140,7 +39143,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "IDrive"
             }
           }
         },
@@ -39174,7 +39178,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "F-Secure Online Backup Service for Consumers",
               "methods": {
                 "manageability": {
                   "100": {
@@ -39182,7 +39185,8 @@ SUPPORT_CHARTS = {
                     "name": "GetVersion"
                   }
                 }
-              }
+              },
+              "sig_name": "F-Secure Online Backup Service for Consumers"
             }
           }
         },
@@ -39219,8 +39223,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "CloudBacko Home",
-              "methods": {}
+              "methods": {},
+              "sig_name": "CloudBacko Home"
             }
           }
         },
@@ -39253,8 +39257,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "JaBack",
-              "methods": {}
+              "methods": {},
+              "sig_name": "JaBack"
             }
           }
         },
@@ -39293,7 +39297,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Tonido",
               "methods": {
                 "manageability": {
                   "1008": {
@@ -39307,7 +39310,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Tonido"
             }
           }
         },
@@ -39344,7 +39348,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "MEGAsync",
               "methods": {
                 "manageability": {
                   "100": {
@@ -39418,7 +39421,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "MEGAsync"
             }
           }
         },
@@ -39451,8 +39455,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Mac Backup Guru",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Mac Backup Guru"
             }
           }
         },
@@ -39537,7 +39541,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Webroot SecureAnywhere",
               "methods": {
                 "constant": {
                   "1003": {
@@ -39849,7 +39852,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Webroot SecureAnywhere"
             }
           },
           "marketing_names": [
@@ -39900,7 +39904,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Nomadesk",
               "methods": {
                 "manageability": {
                   "1008": {
@@ -40076,7 +40079,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Nomadesk"
             }
           }
         },
@@ -40109,7 +40113,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "EaseUS Todo Backup",
               "methods": {
                 "manageability": {
                   "1008": {
@@ -40180,7 +40183,8 @@ SUPPORT_CHARTS = {
                     "name": "GetBackupState"
                   }
                 }
-              }
+              },
+              "sig_name": "EaseUS Todo Backup"
             }
           }
         },
@@ -40213,8 +40217,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Paragon Backup and Recovery",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Paragon Backup and Recovery"
             }
           }
         },
@@ -40251,7 +40255,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Nextcloud Desktop Client",
               "methods": {
                 "manageability": {
                   "100": {
@@ -40380,7 +40383,8 @@ SUPPORT_CHARTS = {
                     "name": "GetBackupState"
                   }
                 }
-              }
+              },
+              "sig_name": "Nextcloud Desktop Client"
             }
           }
         },
@@ -40417,7 +40421,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Druva inSync",
               "methods": {
                 "constant": {
                   "103": {
@@ -40426,7 +40429,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Druva inSync"
             }
           }
         }
@@ -40476,7 +40480,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Claude",
               "methods": {
                 "manageability": {
                   "100": {
@@ -40534,7 +40537,8 @@ SUPPORT_CHARTS = {
                     "name": "GetVersion"
                   }
                 }
-              }
+              },
+              "sig_name": "Claude"
             },
             "100615": {
               "signature": 100615,
@@ -40553,7 +40557,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Claude CLI",
               "methods": {
                 "constant": {
                   "101": {
@@ -40654,7 +40657,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Claude CLI"
             }
           }
         },
@@ -40695,7 +40699,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Browser Operator",
               "methods": {
                 "constant": {
                   "1025": {
@@ -40786,7 +40789,8 @@ SUPPORT_CHARTS = {
                     "name": "GetPlugins"
                   }
                 }
-              }
+              },
+              "sig_name": "Browser Operator"
             }
           }
         },
@@ -40823,8 +40827,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ChatGPT Atlas",
-              "methods": {}
+              "methods": {},
+              "sig_name": "ChatGPT Atlas"
             }
           }
         },
@@ -40861,7 +40865,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Dia",
               "methods": {
                 "manageability": {
                   "2000": {
@@ -40911,7 +40914,8 @@ SUPPORT_CHARTS = {
                     "name": "GetPlugins"
                   }
                 }
-              }
+              },
+              "sig_name": "Dia"
             }
           }
         },
@@ -40956,7 +40960,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Comet",
               "methods": {
                 "constant": {
                   "1025": {
@@ -41118,7 +41121,8 @@ SUPPORT_CHARTS = {
                     "name": "GetPlugins"
                   }
                 }
-              }
+              },
+              "sig_name": "Comet"
             }
           }
         },
@@ -41155,8 +41159,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Ollama",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Ollama"
             }
           }
         },
@@ -41189,8 +41193,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Copilot",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Copilot"
             }
           }
         },
@@ -41227,8 +41231,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ChatGPT",
-              "methods": {}
+              "methods": {},
+              "sig_name": "ChatGPT"
             }
           }
         },
@@ -41265,8 +41269,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Gemini",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Gemini"
             }
           }
         },
@@ -41299,8 +41303,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ClickUp",
-              "methods": {}
+              "methods": {},
+              "sig_name": "ClickUp"
             }
           }
         },
@@ -41333,8 +41337,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Canva",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Canva"
             }
           }
         },
@@ -41367,8 +41371,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Otter",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Otter"
             }
           }
         },
@@ -41401,8 +41405,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Motion",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Motion"
             }
           }
         },
@@ -41439,8 +41443,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Coda",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Coda"
             }
           }
         },
@@ -41477,8 +41481,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Fireflies",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Fireflies"
             }
           }
         },
@@ -41511,7 +41515,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Auggie",
               "methods": {
                 "constant": {
                   "101": {
@@ -41612,7 +41615,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Auggie"
             }
           }
         },
@@ -41653,8 +41657,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Devin Desktop",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Devin Desktop"
             }
           }
         },
@@ -41687,7 +41691,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Cody",
               "methods": {
                 "constant": {
                   "101": {
@@ -41788,7 +41791,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Cody"
             }
           }
         },
@@ -41825,8 +41829,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "MstyStudio",
-              "methods": {}
+              "methods": {},
+              "sig_name": "MstyStudio"
             }
           }
         },
@@ -41863,8 +41867,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "HuggingChat",
-              "methods": {}
+              "methods": {},
+              "sig_name": "HuggingChat"
             }
           }
         },
@@ -41897,7 +41901,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "GitHub Copilot CLI",
               "methods": {
                 "constant": {
                   "101": {
@@ -41998,7 +42001,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "GitHub Copilot CLI"
             }
           }
         },
@@ -42031,7 +42035,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Pieces",
               "methods": {
                 "manageability": {
                   "102": {
@@ -42052,7 +42055,8 @@ SUPPORT_CHARTS = {
                     "name": "Run"
                   }
                 }
-              }
+              },
+              "sig_name": "Pieces"
             }
           }
         },
@@ -42085,7 +42089,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Continue CLI",
               "methods": {
                 "constant": {
                   "101": {
@@ -42186,7 +42189,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Continue CLI"
             }
           }
         },
@@ -42219,7 +42223,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Amazon Quick",
               "methods": {
                 "manageability": {
                   "102": {
@@ -42240,7 +42243,8 @@ SUPPORT_CHARTS = {
                     "name": "Run"
                   }
                 }
-              }
+              },
+              "sig_name": "Amazon Quick"
             }
           }
         },
@@ -42277,7 +42281,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "MeetGeek",
               "methods": {
                 "manageability": {
                   "102": {
@@ -42298,7 +42301,8 @@ SUPPORT_CHARTS = {
                     "name": "Run"
                   }
                 }
-              }
+              },
+              "sig_name": "MeetGeek"
             }
           }
         },
@@ -42331,7 +42335,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Limitless",
               "methods": {
                 "manageability": {
                   "102": {
@@ -42352,7 +42355,8 @@ SUPPORT_CHARTS = {
                     "name": "Run"
                   }
                 }
-              }
+              },
+              "sig_name": "Limitless"
             }
           }
         },
@@ -42385,8 +42389,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Writer",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Writer"
             }
           }
         },
@@ -42419,8 +42423,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "LanguageTool",
-              "methods": {}
+              "methods": {},
+              "sig_name": "LanguageTool"
             }
           }
         },
@@ -42453,7 +42457,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Grain",
               "methods": {
                 "manageability": {
                   "101": {
@@ -42513,7 +42516,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Grain"
             }
           }
         },
@@ -42546,7 +42550,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Photoroom",
               "methods": {
                 "constant": {
                   "105": {
@@ -42698,7 +42701,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Photoroom"
             }
           }
         },
@@ -42731,7 +42735,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Ideogram",
               "methods": {
                 "constant": {
                   "105": {
@@ -42883,7 +42886,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Ideogram"
             }
           }
         },
@@ -42916,8 +42920,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Image Playground",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Image Playground"
             }
           }
         },
@@ -42950,7 +42954,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Aider",
               "methods": {
                 "constant": {
                   "101": {
@@ -43051,7 +43054,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Aider"
             }
           }
         },
@@ -43084,8 +43088,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "WritingTools",
-              "methods": {}
+              "methods": {},
+              "sig_name": "WritingTools"
             }
           }
         },
@@ -43118,7 +43122,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Circleback",
               "methods": {
                 "manageability": {
                   "101": {
@@ -43144,7 +43147,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "Circleback"
             }
           }
         },
@@ -43177,8 +43181,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "remove.bg",
-              "methods": {}
+              "methods": {},
+              "sig_name": "remove.bg"
             }
           }
         },
@@ -43211,8 +43215,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Copilot Money",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Copilot Money"
             }
           }
         },
@@ -43245,8 +43249,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Enchanted",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Enchanted"
             }
           }
         },
@@ -43283,7 +43287,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "HuggingFace CLI",
               "methods": {
                 "constant": {
                   "101": {
@@ -43384,7 +43387,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "HuggingFace CLI"
             }
           }
         },
@@ -43417,7 +43421,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ShellGPT",
               "methods": {
                 "constant": {
                   "101": {
@@ -43518,7 +43521,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "ShellGPT"
             }
           }
         },
@@ -43555,7 +43559,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "OpenAI CLI",
               "methods": {
                 "constant": {
                   "101": {
@@ -43656,7 +43659,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "OpenAI CLI"
             }
           }
         },
@@ -43689,7 +43693,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Playground For LM",
               "methods": {
                 "constant": {
                   "105": {
@@ -43841,7 +43844,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Playground For LM"
             }
           }
         },
@@ -43874,7 +43878,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Navi",
               "methods": {
                 "constant": {
                   "105": {
@@ -44026,7 +44029,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Navi"
             }
           }
         },
@@ -44059,8 +44063,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "MLX Studio",
-              "methods": {}
+              "methods": {},
+              "sig_name": "MLX Studio"
             }
           }
         },
@@ -44093,8 +44097,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Type Mac",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Type Mac"
             }
           }
         },
@@ -44127,8 +44131,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Mem",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Mem"
             }
           }
         }
@@ -44178,7 +44182,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "CCleaner",
               "methods": {
                 "manageability": {
                   "100": {
@@ -44285,7 +44288,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "CCleaner"
             }
           }
         },
@@ -44318,7 +44322,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "AppCleaner",
               "methods": {
                 "manageability": {
                   "101": {
@@ -44344,7 +44347,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "AppCleaner"
             }
           }
         }
@@ -44467,7 +44471,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Cybereason ActiveProbe",
               "methods": {
                 "constant": {
                   "103": {
@@ -44692,7 +44695,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "Cybereason ActiveProbe"
             }
           }
         },
@@ -44759,7 +44763,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Cybereason ActiveProbe Antimalware",
               "methods": {
                 "constant": {
                   "103": {
@@ -44935,7 +44938,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "Cybereason ActiveProbe Antimalware"
             }
           }
         },
@@ -44974,7 +44978,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ThreatBook Agent",
               "methods": {
                 "constant": {
                   "103": {
@@ -45223,7 +45226,8 @@ SUPPORT_CHARTS = {
                     "name": "Run"
                   }
                 }
-              }
+              },
+              "sig_name": "ThreatBook Agent"
             }
           }
         }
@@ -45647,7 +45651,6 @@ SUPPORT_CHARTS = {
               },
               "whole_disk_encryption": true,
               "data_source": "Opswat",
-              "sig_name": "FileVault",
               "methods": {
                 "manageability": {
                   "100": {
@@ -45835,7 +45838,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "FileVault"
             }
           }
         },
@@ -45869,7 +45873,6 @@ SUPPORT_CHARTS = {
               },
               "whole_disk_encryption": true,
               "data_source": "Opswat",
-              "sig_name": "Symantec Encryption Desktop",
               "methods": {
                 "manageability": {
                   "1009": {
@@ -45877,7 +45880,8 @@ SUPPORT_CHARTS = {
                     "name": "GetEncryptionState"
                   }
                 }
-              }
+              },
+              "sig_name": "Symantec Encryption Desktop"
             }
           }
         },
@@ -45911,8 +45915,8 @@ SUPPORT_CHARTS = {
               },
               "whole_disk_encryption": false,
               "data_source": "Opswat",
-              "sig_name": "Protect Files",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Protect Files"
             }
           }
         },
@@ -45946,8 +45950,8 @@ SUPPORT_CHARTS = {
               },
               "whole_disk_encryption": false,
               "data_source": "Opswat",
-              "sig_name": "Concealer",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Concealer"
             }
           }
         },
@@ -45981,8 +45985,8 @@ SUPPORT_CHARTS = {
               },
               "whole_disk_encryption": false,
               "data_source": "Opswat",
-              "sig_name": "MEO File Encryption Software",
-              "methods": {}
+              "methods": {},
+              "sig_name": "MEO File Encryption Software"
             }
           }
         },
@@ -46016,7 +46020,6 @@ SUPPORT_CHARTS = {
               },
               "whole_disk_encryption": false,
               "data_source": "Opswat",
-              "sig_name": "AutoKrypt",
               "methods": {
                 "manageability": {
                   "1009": {
@@ -46024,7 +46027,8 @@ SUPPORT_CHARTS = {
                     "name": "GetEncryptionState"
                   }
                 }
-              }
+              },
+              "sig_name": "AutoKrypt"
             }
           }
         },
@@ -46076,7 +46080,6 @@ SUPPORT_CHARTS = {
               },
               "whole_disk_encryption": false,
               "data_source": "Opswat",
-              "sig_name": "iDoctor",
               "methods": {
                 "manageability": {
                   "1008": {
@@ -46099,7 +46102,8 @@ SUPPORT_CHARTS = {
                     "name": "GetAntiphishingState"
                   }
                 }
-              }
+              },
+              "sig_name": "iDoctor"
             }
           }
         },
@@ -46133,8 +46137,8 @@ SUPPORT_CHARTS = {
               },
               "whole_disk_encryption": false,
               "data_source": "Opswat",
-              "sig_name": "MacFort",
-              "methods": {}
+              "methods": {},
+              "sig_name": "MacFort"
             }
           }
         },
@@ -46176,8 +46180,8 @@ SUPPORT_CHARTS = {
               },
               "whole_disk_encryption": false,
               "data_source": "Opswat",
-              "sig_name": "EncryptStick",
-              "methods": {}
+              "methods": {},
+              "sig_name": "EncryptStick"
             }
           }
         },
@@ -46236,7 +46240,6 @@ SUPPORT_CHARTS = {
               },
               "whole_disk_encryption": false,
               "data_source": "Opswat",
-              "sig_name": "MacKeeper",
               "methods": {
                 "manageability": {
                   "100": {
@@ -46315,7 +46318,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "MacKeeper"
             }
           }
         },
@@ -46416,7 +46420,6 @@ SUPPORT_CHARTS = {
               },
               "whole_disk_encryption": true,
               "data_source": "Opswat",
-              "sig_name": "Check Point Endpoint Security",
               "methods": {
                 "manageability": {
                   "100": {
@@ -46783,7 +46786,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Check Point Endpoint Security"
             }
           }
         },
@@ -46818,7 +46822,6 @@ SUPPORT_CHARTS = {
               },
               "whole_disk_encryption": true,
               "data_source": "Opswat",
-              "sig_name": "Sophos SafeGuard",
               "methods": {
                 "manageability": {
                   "1009": {
@@ -46826,7 +46829,8 @@ SUPPORT_CHARTS = {
                     "name": "GetEncryptionState"
                   }
                 }
-              }
+              },
+              "sig_name": "Sophos SafeGuard"
             }
           }
         },
@@ -47090,7 +47094,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Bitdefender Endpoint Security for Mac",
               "methods": {
                 "constant": {
                   "103": {
@@ -47355,7 +47358,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "Bitdefender Endpoint Security for Mac"
             }
           },
           "marketing_names": [
@@ -47392,7 +47396,6 @@ SUPPORT_CHARTS = {
               },
               "whole_disk_encryption": true,
               "data_source": "Opswat",
-              "sig_name": "Dell Data Protection | Encryption",
               "methods": {
                 "manageability": {
                   "1009": {
@@ -47456,7 +47459,8 @@ SUPPORT_CHARTS = {
                     "name": "GetEncryptionState"
                   }
                 }
-              }
+              },
+              "sig_name": "Dell Data Protection | Encryption"
             }
           }
         },
@@ -47612,7 +47616,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Sophos Endpoint",
               "methods": {
                 "constant": {
                   "103": {
@@ -47885,7 +47888,8 @@ SUPPORT_CHARTS = {
                     "name": "Run"
                   }
                 }
-              }
+              },
+              "sig_name": "Sophos Endpoint"
             }
           }
         },
@@ -47929,8 +47933,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "SimplySecure",
-              "methods": {}
+              "methods": {},
+              "sig_name": "SimplySecure"
             }
           }
         },
@@ -47975,7 +47979,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Nomadesk",
               "methods": {
                 "manageability": {
                   "1008": {
@@ -48151,7 +48154,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Nomadesk"
             }
           }
         },
@@ -48196,7 +48200,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Endpoint Protector Client",
               "methods": {
                 "constant": {
                   "103": {
@@ -48229,7 +48232,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "Endpoint Protector Client"
             }
           }
         },
@@ -48273,7 +48277,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ESET Full Disk Encryption",
               "methods": {
                 "constant": {
                   "1009": {
@@ -48282,7 +48285,8 @@ SUPPORT_CHARTS = {
                     "name": "GetEncryptionState"
                   }
                 }
-              }
+              },
+              "sig_name": "ESET Full Disk Encryption"
             }
           }
         },
@@ -48315,8 +48319,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "VeraCrypt",
-              "methods": {}
+              "methods": {},
+              "sig_name": "VeraCrypt"
             }
           }
         },
@@ -48349,7 +48353,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Kruptos 2 Professional",
               "methods": {
                 "manageability": {
                   "1009": {
@@ -48433,7 +48436,8 @@ SUPPORT_CHARTS = {
                     "name": "GetEncryptionState"
                   }
                 }
-              }
+              },
+              "sig_name": "Kruptos 2 Professional"
             }
           }
         },
@@ -48466,8 +48470,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "AxCrypt",
-              "methods": {}
+              "methods": {},
+              "sig_name": "AxCrypt"
             }
           }
         },
@@ -48512,7 +48516,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Exosphere",
               "methods": {
                 "constant": {
                   "103": {
@@ -48679,7 +48682,8 @@ SUPPORT_CHARTS = {
                     "name": "GetLastScanTime"
                   }
                 }
-              }
+              },
+              "sig_name": "Exosphere"
             }
           }
         }
@@ -49196,7 +49200,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Google Chrome",
               "methods": {
                 "manageability": {
                   "100": {
@@ -49467,7 +49470,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Google Chrome"
             }
           }
         },
@@ -49724,7 +49728,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Opera",
               "methods": {
                 "manageability": {
                   "100": {
@@ -49884,7 +49887,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Opera"
             }
           }
         },
@@ -50210,7 +50214,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Safari",
               "methods": {
                 "manageability": {
                   "100": {
@@ -50359,7 +50362,8 @@ SUPPORT_CHARTS = {
                     "name": "GetPlugins"
                   }
                 }
-              }
+              },
+              "sig_name": "Safari"
             }
           }
         },
@@ -50988,7 +50992,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Firefox",
               "methods": {
                 "manageability": {
                   "100": {
@@ -51171,7 +51174,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Firefox"
             }
           }
         },
@@ -51204,8 +51208,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "AVG LinkScanner",
-              "methods": {}
+              "methods": {},
+              "sig_name": "AVG LinkScanner"
             }
           }
         },
@@ -51250,7 +51254,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "SeaMonkey",
               "methods": {
                 "manageability": {
                   "101": {
@@ -51293,7 +51296,8 @@ SUPPORT_CHARTS = {
                     "name": "GetAntiphishingState"
                   }
                 }
-              }
+              },
+              "sig_name": "SeaMonkey"
             }
           }
         },
@@ -51367,7 +51371,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ESET Cyber Security Pro",
               "methods": {
                 "manageability": {
                   "100": {
@@ -51691,7 +51694,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "ESET Cyber Security Pro"
             }
           }
         },
@@ -51784,7 +51788,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ESET Cyber Security",
               "methods": {
                 "constant": {
                   "103": {
@@ -52186,7 +52189,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "ESET Cyber Security"
             }
           }
         },
@@ -52239,7 +52243,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Norton Internet Security",
               "methods": {
                 "manageability": {
                   "100": {
@@ -52474,7 +52477,8 @@ SUPPORT_CHARTS = {
                     "name": "Scan"
                   }
                 }
-              }
+              },
+              "sig_name": "Norton Internet Security"
             }
           }
         },
@@ -52560,7 +52564,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "VirusBarrier",
               "methods": {
                 "constant": {
                   "103": {
@@ -52749,7 +52752,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "VirusBarrier"
             }
           }
         },
@@ -52815,7 +52819,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Kaspersky Internet Security",
               "methods": {
                 "constant": {
                   "103": {
@@ -53169,7 +53172,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Kaspersky Internet Security"
             }
           }
         },
@@ -53230,7 +53234,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Sophos Anti-Virus",
               "methods": {
                 "manageability": {
                   "100": {
@@ -53482,7 +53485,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Sophos Anti-Virus"
             }
           }
         },
@@ -53591,7 +53595,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Vivaldi",
               "methods": {
                 "manageability": {
                   "101": {
@@ -53663,7 +53666,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Vivaldi"
             }
           }
         },
@@ -53700,8 +53704,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Norman Antivirus for Mac",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Norman Antivirus for Mac"
             }
           }
         },
@@ -53753,7 +53757,6 @@ SUPPORT_CHARTS = {
               },
               "whole_disk_encryption": false,
               "data_source": "Opswat",
-              "sig_name": "iDoctor",
               "methods": {
                 "manageability": {
                   "1008": {
@@ -53776,7 +53779,8 @@ SUPPORT_CHARTS = {
                     "name": "GetAntiphishingState"
                   }
                 }
-              }
+              },
+              "sig_name": "iDoctor"
             }
           }
         },
@@ -53845,7 +53849,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Trend Micro Internet Security for Mac",
               "methods": {
                 "manageability": {
                   "100": {
@@ -54042,7 +54045,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Trend Micro Internet Security for Mac"
             }
           },
           "marketing_names": [
@@ -54105,7 +54109,6 @@ SUPPORT_CHARTS = {
               },
               "whole_disk_encryption": false,
               "data_source": "Opswat",
-              "sig_name": "MacKeeper",
               "methods": {
                 "manageability": {
                   "100": {
@@ -54184,7 +54187,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "MacKeeper"
             }
           }
         },
@@ -54226,7 +54230,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Kaspersky Anti-Virus",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -54382,7 +54385,8 @@ SUPPORT_CHARTS = {
                     "name": "GetAntiphishingState"
                   }
                 }
-              }
+              },
+              "sig_name": "Kaspersky Anti-Virus"
             }
           },
           "marketing_names": [
@@ -54458,7 +54462,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ESET Endpoint Antivirus",
               "methods": {
                 "manageability": {
                   "100": {
@@ -54824,7 +54827,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "ESET Endpoint Antivirus"
             }
           }
         },
@@ -54881,7 +54885,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Trend Micro Security",
               "methods": {
                 "constant": {
                   "103": {
@@ -55112,7 +55115,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "Trend Micro Security"
             }
           }
         },
@@ -55217,7 +55221,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Sophos Home",
               "methods": {
                 "constant": {
                   "1005": {
@@ -55487,7 +55490,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Sophos Home"
             }
           }
         },
@@ -55564,7 +55568,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "McAfee Endpoint Security for Mac",
               "methods": {
                 "constant": {
                   "1003": {
@@ -55745,7 +55748,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "McAfee Endpoint Security for Mac"
             }
           }
         },
@@ -55850,7 +55854,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Norton Security",
               "methods": {
                 "constant": {
                   "103": {
@@ -56067,7 +56070,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Norton Security"
             }
           }
         },
@@ -56138,6 +56142,10 @@ SUPPORT_CHARTS = {
               },
               "signature": 100256,
               "version": "10.0.2200.0"
+            },
+            {
+              "signature": 100256,
+              "version": "10.0.2800.0"
             }
           ],
           "labels": [],
@@ -56169,7 +56177,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ESET Endpoint Security",
               "methods": {
                 "constant": {
                   "103": {
@@ -56653,7 +56660,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "ESET Endpoint Security"
             }
           },
           "marketing_names": [
@@ -56889,7 +56897,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Bitdefender Endpoint Security for Mac",
               "methods": {
                 "constant": {
                   "103": {
@@ -57154,7 +57161,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "Bitdefender Endpoint Security for Mac"
             }
           },
           "marketing_names": [
@@ -57242,7 +57250,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Webroot SecureAnywhere",
               "methods": {
                 "constant": {
                   "1003": {
@@ -57554,7 +57561,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Webroot SecureAnywhere"
             }
           },
           "marketing_names": [
@@ -57618,6 +57626,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100279,
               "version": "12.2.1.191"
+            },
+            {
+              "signature": 100279,
+              "version": "14.0.0.389"
             }
           ],
           "labels": [],
@@ -57645,7 +57657,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Kaspersky Endpoint Security",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -57956,6 +57967,23 @@ SUPPORT_CHARTS = {
                     },
                     "name": "GetAntiphishingState"
                   },
+                  "102": {
+                    "id": 102,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": []
+                      },
+                      "admin_required": false,
+                      "notes": "Loading the kavd LaunchDaemon (when not loaded) needs root; unelevated callers get ACCESS_DENIED in that case only."
+                    },
+                    "name": "Run"
+                  },
                   "1022": {
                     "id": 1022,
                     "meta_data": {
@@ -58017,7 +58045,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Kaspersky Endpoint Security"
             }
           }
         },
@@ -58054,8 +58083,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "腾讯电脑管家",
-              "methods": {}
+              "methods": {},
+              "sig_name": "腾讯电脑管家"
             }
           }
         },
@@ -58096,8 +58125,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "MaxTotalSecurity",
-              "methods": {}
+              "methods": {},
+              "sig_name": "MaxTotalSecurity"
             }
           }
         },
@@ -58158,7 +58187,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "F-Secure Computer Protection for Mac",
               "methods": {
                 "manageability": {
                   "100": {
@@ -58401,7 +58429,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "F-Secure Computer Protection for Mac"
             }
           }
         },
@@ -58454,7 +58483,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "F-Secure Client Security for Mac",
               "methods": {
                 "manageability": {
                   "100": {
@@ -58697,7 +58725,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "F-Secure Client Security for Mac"
             }
           }
         },
@@ -58742,7 +58771,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ウイルスバスター for Mac",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -58863,7 +58891,8 @@ SUPPORT_CHARTS = {
                     "name": "Run"
                   }
                 }
-              }
+              },
+              "sig_name": "ウイルスバスター for Mac"
             }
           }
         },
@@ -58904,7 +58933,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Seqrite Endpoint Security",
               "methods": {
                 "constant": {
                   "103": {
@@ -59194,7 +59222,8 @@ SUPPORT_CHARTS = {
                     "name": "EnableRTP"
                   }
                 }
-              }
+              },
+              "sig_name": "Seqrite Endpoint Security"
             }
           }
         },
@@ -59231,8 +59260,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Firefox Nightly",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Firefox Nightly"
             }
           }
         },
@@ -59269,7 +59298,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Firefox Developer Edition",
               "methods": {
                 "manageability": {
                   "100": {
@@ -59327,7 +59355,8 @@ SUPPORT_CHARTS = {
                     "name": "GetVersion"
                   }
                 }
-              }
+              },
+              "sig_name": "Firefox Developer Edition"
             }
           }
         },
@@ -59376,7 +59405,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Kaspersky Security Cloud",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -59717,7 +59745,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Kaspersky Security Cloud"
             }
           }
         },
@@ -59774,7 +59803,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Apex One (Mac) Security Agent",
               "methods": {
                 "constant": {
                   "103": {
@@ -60005,7 +60033,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "Apex One (Mac) Security Agent"
             }
           }
         },
@@ -60090,7 +60119,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "FortiClient",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -60256,7 +60284,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "FortiClient"
             }
           }
         },
@@ -60297,7 +60326,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "F-Secure Computer Protection and Rapid Detection & Response for Mac",
               "methods": {
                 "manageability": {
                   "100": {
@@ -60428,7 +60456,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "F-Secure Computer Protection and Rapid Detection & Response for Mac"
             }
           }
         },
@@ -60469,7 +60498,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Panda Adaptive Defense 360",
               "methods": {
                 "constant": {
                   "103": {
@@ -60637,7 +60665,8 @@ SUPPORT_CHARTS = {
                     "name": "GetDefinitionState"
                   }
                 }
-              }
+              },
+              "sig_name": "Panda Adaptive Defense 360"
             }
           },
           "marketing_names": [
@@ -60683,7 +60712,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Norton 360",
               "methods": {
                 "manageability": {
                   "100": {
@@ -60951,7 +60979,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "Norton 360"
             }
           }
         },
@@ -61088,7 +61117,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Avast One",
               "methods": {
                 "constant": {
                   "103": {
@@ -61451,7 +61479,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Avast One"
             }
           }
         },
@@ -61496,7 +61525,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Avast Secure Browser",
               "methods": {
                 "manageability": {
                   "1010": {
@@ -61517,7 +61545,8 @@ SUPPORT_CHARTS = {
                     "name": "GetAntiphishingState"
                   }
                 }
-              }
+              },
+              "sig_name": "Avast Secure Browser"
             }
           }
         },
@@ -61562,7 +61591,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Cyber Eye Security Agent",
               "methods": {
                 "constant": {
                   "103": {
@@ -61792,7 +61820,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "Cyber Eye Security Agent"
             }
           }
         },
@@ -61861,7 +61890,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Trend Micro Deep Security Agent",
               "methods": {
                 "constant": {
                   "103": {
@@ -62142,7 +62170,8 @@ SUPPORT_CHARTS = {
                     "name": "GetAntiphishingState"
                   }
                 }
-              }
+              },
+              "sig_name": "Trend Micro Deep Security Agent"
             }
           }
         },
@@ -62587,7 +62616,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Microsoft Edge",
               "methods": {
                 "manageability": {
                   "100": {
@@ -62754,7 +62782,8 @@ SUPPORT_CHARTS = {
                     "name": "GetPlugins"
                   }
                 }
-              }
+              },
+              "sig_name": "Microsoft Edge"
             }
           }
         },
@@ -62803,7 +62832,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Kaspersky Plus",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -63174,7 +63202,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Kaspersky Plus"
             }
           },
           "marketing_names": [
@@ -63223,7 +63252,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Brave",
               "methods": {
                 "manageability": {
                   "100": {
@@ -63360,7 +63388,8 @@ SUPPORT_CHARTS = {
                     "name": "GetPlugins"
                   }
                 }
-              }
+              },
+              "sig_name": "Brave"
             }
           }
         },
@@ -63401,8 +63430,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "SeaMonkey (deprecated)",
-              "methods": {}
+              "methods": {},
+              "sig_name": "SeaMonkey (deprecated)"
             }
           }
         },
@@ -63471,7 +63500,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Trellix Endpoint Security for Mac",
               "methods": {
                 "constant": {
                   "103": {
@@ -63926,7 +63954,8 @@ SUPPORT_CHARTS = {
                     "name": "IsAuthentic"
                   }
                 }
-              }
+              },
+              "sig_name": "Trellix Endpoint Security for Mac"
             }
           }
         },
@@ -63987,7 +64016,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "WithSecure Elements EPP for Computers",
               "methods": {
                 "constant": {
                   "103": {
@@ -64188,7 +64216,8 @@ SUPPORT_CHARTS = {
                     "name": "Run"
                   }
                 }
-              }
+              },
+              "sig_name": "WithSecure Elements EPP for Computers"
             }
           },
           "marketing_names": [
@@ -64229,7 +64258,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Qualys Endpoint Protection Platform",
               "methods": {
                 "constant": {
                   "103": {
@@ -64381,7 +64409,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "Qualys Endpoint Protection Platform"
             }
           }
         },
@@ -64422,7 +64451,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "WithSecure Client Security for Mac",
               "methods": {
                 "constant": {
                   "102": {
@@ -64611,7 +64639,8 @@ SUPPORT_CHARTS = {
                     "name": "GetDefinitionState"
                   }
                 }
-              }
+              },
+              "sig_name": "WithSecure Client Security for Mac"
             }
           }
         },
@@ -64648,7 +64677,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Seqrite Endpoint Protection",
               "methods": {
                 "constant": {
                   "103": {
@@ -65026,7 +65054,8 @@ SUPPORT_CHARTS = {
                     "name": "IsAuthentic"
                   }
                 }
-              }
+              },
+              "sig_name": "Seqrite Endpoint Protection"
             }
           }
         },
@@ -65067,7 +65096,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Browser Operator",
               "methods": {
                 "constant": {
                   "1025": {
@@ -65158,7 +65186,8 @@ SUPPORT_CHARTS = {
                     "name": "GetPlugins"
                   }
                 }
-              }
+              },
+              "sig_name": "Browser Operator"
             }
           }
         },
@@ -65203,7 +65232,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Comet",
               "methods": {
                 "constant": {
                   "1025": {
@@ -65365,7 +65393,8 @@ SUPPORT_CHARTS = {
                     "name": "GetPlugins"
                   }
                 }
-              }
+              },
+              "sig_name": "Comet"
             }
           }
         },
@@ -65402,7 +65431,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "WatchGuard Endpoint Security Elite",
               "methods": {
                 "constant": {
                   "103": {
@@ -65532,7 +65560,8 @@ SUPPORT_CHARTS = {
                     "name": "GetDefinitionState"
                   }
                 }
-              }
+              },
+              "sig_name": "WatchGuard Endpoint Security Elite"
             }
           }
         },
@@ -65573,7 +65602,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "WatchGuard Endpoint Security 360",
               "methods": {
                 "constant": {
                   "103": {
@@ -65719,7 +65747,8 @@ SUPPORT_CHARTS = {
                     "name": "GetDefinitionState"
                   }
                 }
-              }
+              },
+              "sig_name": "WatchGuard Endpoint Security 360"
             }
           }
         },
@@ -65760,7 +65789,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "WatchGuard Endpoint Security Prime",
               "methods": {
                 "constant": {
                   "103": {
@@ -65906,7 +65934,8 @@ SUPPORT_CHARTS = {
                     "name": "GetDefinitionState"
                   }
                 }
-              }
+              },
+              "sig_name": "WatchGuard Endpoint Security Prime"
             }
           }
         },
@@ -65943,7 +65972,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "WatchGuard Endpoint Security Basic",
               "methods": {
                 "constant": {
                   "103": {
@@ -66147,7 +66175,8 @@ SUPPORT_CHARTS = {
                     "name": "IsAuthentic"
                   }
                 }
-              }
+              },
+              "sig_name": "WatchGuard Endpoint Security Basic"
             }
           }
         },
@@ -66184,7 +66213,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "TrendAI™ Security Agent",
               "methods": {
                 "constant": {
                   "103": {
@@ -66579,7 +66607,8 @@ SUPPORT_CHARTS = {
                     "name": "Run"
                   }
                 }
-              }
+              },
+              "sig_name": "TrendAI™ Security Agent"
             }
           }
         }
@@ -66753,7 +66782,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "AVG AntiVirus",
               "methods": {
                 "manageability": {
                   "100": {
@@ -67051,7 +67079,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "AVG AntiVirus"
             }
           }
         },
@@ -67088,7 +67117,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "McAfee Security",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -67210,7 +67238,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "McAfee Security"
             }
           }
         },
@@ -67284,7 +67313,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ESET Cyber Security Pro",
               "methods": {
                 "manageability": {
                   "100": {
@@ -67608,7 +67636,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "ESET Cyber Security Pro"
             }
           }
         },
@@ -67696,7 +67725,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "F-Secure Anti-Virus for Mac",
               "methods": {
                 "constant": {
                   "103": {
@@ -67840,7 +67868,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "F-Secure Anti-Virus for Mac"
             }
           }
         },
@@ -67888,7 +67917,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "McAfee Endpoint Protection for Mac",
               "methods": {
                 "manageability": {
                   "100": {
@@ -68032,7 +68060,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "McAfee Endpoint Protection for Mac"
             }
           },
           "marketing_names": [
@@ -68068,7 +68097,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Dr․Web for Mac OS X",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -68091,7 +68119,8 @@ SUPPORT_CHARTS = {
                     "name": "EnableRTP"
                   }
                 }
-              }
+              },
+              "sig_name": "Dr․Web for Mac OS X"
             }
           }
         },
@@ -68188,7 +68217,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ESET Cyber Security",
               "methods": {
                 "constant": {
                   "103": {
@@ -68590,7 +68618,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "ESET Cyber Security"
             }
           }
         },
@@ -68624,7 +68653,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ESET NOD32 Antivirus",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -68831,7 +68859,8 @@ SUPPORT_CHARTS = {
                     "name": "Scan"
                   }
                 }
-              }
+              },
+              "sig_name": "ESET NOD32 Antivirus"
             }
           },
           "marketing_names": [
@@ -68887,7 +68916,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Norton Internet Security",
               "methods": {
                 "manageability": {
                   "100": {
@@ -69122,7 +69150,8 @@ SUPPORT_CHARTS = {
                     "name": "Scan"
                   }
                 }
-              }
+              },
+              "sig_name": "Norton Internet Security"
             }
           }
         },
@@ -69219,7 +69248,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "VirusBarrier",
               "methods": {
                 "constant": {
                   "103": {
@@ -69408,7 +69436,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "VirusBarrier"
             }
           }
         },
@@ -69469,7 +69498,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ClamXav",
               "methods": {
                 "constant": {
                   "103": {
@@ -69851,7 +69879,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "ClamXav"
             }
           }
         },
@@ -69917,7 +69946,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Kaspersky Internet Security",
               "methods": {
                 "constant": {
                   "103": {
@@ -70271,7 +70299,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Kaspersky Internet Security"
             }
           }
         },
@@ -70323,7 +70352,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Avira Mac Security",
               "methods": {
                 "manageability": {
                   "100": {
@@ -70530,7 +70558,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Avira Mac Security"
             },
             "100358": {
               "signature": 100358,
@@ -70549,7 +70578,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Avira Security",
               "methods": {
                 "constant": {
                   "1000": {
@@ -70558,7 +70586,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRealTimeProtectionState"
                   }
                 }
-              }
+              },
+              "sig_name": "Avira Security"
             }
           }
         },
@@ -70691,7 +70720,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Bitdefender Antivirus for Mac",
               "methods": {
                 "constant": {
                   "103": {
@@ -70927,7 +70955,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Bitdefender Antivirus for Mac"
             }
           }
         },
@@ -70981,7 +71010,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "G Data AntiVirus",
               "methods": {
                 "constant": {
                   "103": {
@@ -71324,7 +71352,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "G Data AntiVirus"
             }
           }
         },
@@ -71361,7 +71390,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Comodo Antivirus for Mac",
               "methods": {
                 "constant": {
                   "1003": {
@@ -71461,7 +71489,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Comodo Antivirus for Mac"
             }
           }
         },
@@ -71502,7 +71531,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Panda Antivirus",
               "methods": {
                 "manageability": {
                   "100": {
@@ -71711,7 +71739,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Panda Antivirus"
             }
           }
         },
@@ -71828,7 +71857,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "McAfee Internet Security",
               "methods": {
                 "manageability": {
                   "100": {
@@ -72137,7 +72165,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "McAfee Internet Security"
             }
           }
         },
@@ -72201,7 +72230,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Sophos Anti-Virus",
               "methods": {
                 "manageability": {
                   "100": {
@@ -72453,7 +72481,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Sophos Anti-Virus"
             }
           }
         },
@@ -72490,8 +72519,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Norman Antivirus for Mac",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Norman Antivirus for Mac"
             }
           }
         },
@@ -72528,7 +72557,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "System Center 2012 Endpoint Protection for Mac",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -72589,7 +72617,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "System Center 2012 Endpoint Protection for Mac"
             }
           }
         },
@@ -72658,7 +72687,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Trend Micro Internet Security for Mac",
               "methods": {
                 "manageability": {
                   "100": {
@@ -72855,7 +72883,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Trend Micro Internet Security for Mac"
             }
           },
           "marketing_names": [
@@ -73007,7 +73036,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Avast Mac Security",
               "methods": {
                 "constant": {
                   "103": {
@@ -73370,7 +73398,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Avast Mac Security"
             }
           },
           "marketing_names": [
@@ -73417,7 +73446,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "McAfee All Access - Internet Security",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -73638,7 +73666,8 @@ SUPPORT_CHARTS = {
                     "name": "GetFirewallState"
                   }
                 }
-              }
+              },
+              "sig_name": "McAfee All Access - Internet Security"
             }
           },
           "marketing_names": [
@@ -73676,8 +73705,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ProtectMac AntiVirus",
-              "methods": {}
+              "methods": {},
+              "sig_name": "ProtectMac AntiVirus"
             }
           }
         },
@@ -74168,7 +74197,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Gatekeeper",
               "methods": {
                 "constant": {
                   "1001": {
@@ -74284,7 +74312,8 @@ SUPPORT_CHARTS = {
                     "name": "EnableRTP"
                   }
                 }
-              }
+              },
+              "sig_name": "Gatekeeper"
             }
           }
         },
@@ -74322,7 +74351,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Norton AntiVirus 12+",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -74503,7 +74531,8 @@ SUPPORT_CHARTS = {
                     "name": "Scan"
                   }
                 }
-              }
+              },
+              "sig_name": "Norton AntiVirus 12+"
             },
             "100357": {
               "signature": 100357,
@@ -74526,7 +74555,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Norton AntiVirus",
               "methods": {
                 "manageability": {
                   "100": {
@@ -74790,7 +74818,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Norton AntiVirus"
             }
           }
         },
@@ -74823,8 +74852,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Chili Antivirus for Mac",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Chili Antivirus for Mac"
             }
           }
         },
@@ -74882,7 +74911,6 @@ SUPPORT_CHARTS = {
               },
               "whole_disk_encryption": false,
               "data_source": "Opswat",
-              "sig_name": "MacKeeper",
               "methods": {
                 "manageability": {
                   "100": {
@@ -74961,7 +74989,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "MacKeeper"
             }
           }
         },
@@ -75102,7 +75131,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Symantec Endpoint Protection",
               "methods": {
                 "constant": {
                   "1007": {
@@ -75444,7 +75472,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Symantec Endpoint Protection"
             }
           }
         },
@@ -75477,8 +75506,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "eScan Anti Virus Security",
-              "methods": {}
+              "methods": {},
+              "sig_name": "eScan Anti Virus Security"
             }
           }
         },
@@ -75521,7 +75550,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Malwarebytes Anti-Malware",
               "methods": {
                 "removal": {
                   "40000": {
@@ -75529,7 +75557,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Malwarebytes Anti-Malware"
             }
           }
         },
@@ -75563,7 +75592,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Symantec AntiVirus",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -75617,7 +75645,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRealTimeProtectionState"
                   }
                 }
-              }
+              },
+              "sig_name": "Symantec AntiVirus"
             }
           }
         },
@@ -75718,7 +75747,6 @@ SUPPORT_CHARTS = {
               },
               "whole_disk_encryption": true,
               "data_source": "Opswat",
-              "sig_name": "Check Point Endpoint Security",
               "methods": {
                 "manageability": {
                   "100": {
@@ -76085,7 +76113,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Check Point Endpoint Security"
             }
           }
         },
@@ -76142,7 +76171,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Bitdefender Virus Scanner",
               "methods": {
                 "constant": {
                   "1000": {
@@ -76337,7 +76365,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Bitdefender Virus Scanner"
             }
           }
         },
@@ -76411,7 +76440,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "CylancePROTECT",
               "methods": {
                 "constant": {
                   "1006": {
@@ -76513,7 +76541,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "CylancePROTECT"
             }
           }
         },
@@ -76555,7 +76584,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Kaspersky Anti-Virus",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -76711,7 +76739,8 @@ SUPPORT_CHARTS = {
                     "name": "GetAntiphishingState"
                   }
                 }
-              }
+              },
+              "sig_name": "Kaspersky Anti-Virus"
             }
           },
           "marketing_names": [
@@ -76797,7 +76826,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ESET Endpoint Antivirus",
               "methods": {
                 "manageability": {
                   "100": {
@@ -77163,7 +77191,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "ESET Endpoint Antivirus"
             }
           }
         },
@@ -77226,7 +77255,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Trend Micro Security",
               "methods": {
                 "constant": {
                   "103": {
@@ -77457,7 +77485,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "Trend Micro Security"
             }
           }
         },
@@ -77562,7 +77591,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Sophos Home",
               "methods": {
                 "constant": {
                   "1005": {
@@ -77832,7 +77860,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Sophos Home"
             }
           }
         },
@@ -77865,7 +77894,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "iAntiVirus",
               "methods": {
                 "manageability": {
                   "1001": {
@@ -77879,7 +77907,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "iAntiVirus"
             }
           }
         },
@@ -77916,7 +77945,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Bitdefender Virus Scanner Plus",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -77958,7 +77986,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Bitdefender Virus Scanner Plus"
             }
           }
         },
@@ -78045,7 +78074,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "McAfee Endpoint Security for Mac",
               "methods": {
                 "constant": {
                   "1003": {
@@ -78226,7 +78254,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "McAfee Endpoint Security for Mac"
             }
           }
         },
@@ -78259,8 +78288,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Dr.Web Light",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Dr.Web Light"
             }
           }
         },
@@ -78293,7 +78322,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "MacScan",
               "methods": {
                 "manageability": {
                   "1004": {
@@ -78301,7 +78329,8 @@ SUPPORT_CHARTS = {
                     "name": "GetLastScanTime"
                   }
                 }
-              }
+              },
+              "sig_name": "MacScan"
             }
           }
         },
@@ -78420,7 +78449,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Norton Security",
               "methods": {
                 "constant": {
                   "103": {
@@ -78637,7 +78665,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Norton Security"
             }
           }
         },
@@ -78676,8 +78705,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "BitMedic AntiVirus - Malware & Adware Security",
-              "methods": {}
+              "methods": {},
+              "sig_name": "BitMedic AntiVirus - Malware & Adware Security"
             }
           }
         },
@@ -78755,6 +78784,10 @@ SUPPORT_CHARTS = {
               },
               "signature": 100256,
               "version": "10.0.2200.0"
+            },
+            {
+              "signature": 100256,
+              "version": "10.0.2800.0"
             }
           ],
           "labels": [],
@@ -78786,7 +78819,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ESET Endpoint Security",
               "methods": {
                 "constant": {
                   "103": {
@@ -79270,7 +79302,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "ESET Endpoint Security"
             }
           },
           "marketing_names": [
@@ -79316,7 +79349,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "VIPRE Business for Mac Agent",
               "methods": {
                 "manageability": {
                   "100": {
@@ -79421,7 +79453,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "VIPRE Business for Mac Agent"
             }
           }
         },
@@ -79703,7 +79736,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Bitdefender Endpoint Security for Mac",
               "methods": {
                 "constant": {
                   "103": {
@@ -79968,7 +80000,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "Bitdefender Endpoint Security for Mac"
             }
           },
           "marketing_names": [
@@ -80012,7 +80045,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Flextivity",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -80097,7 +80129,8 @@ SUPPORT_CHARTS = {
                     "name": "GetFirewallState"
                   }
                 }
-              }
+              },
+              "sig_name": "Flextivity"
             }
           }
         },
@@ -80193,7 +80226,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Webroot SecureAnywhere",
               "methods": {
                 "constant": {
                   "1003": {
@@ -80505,7 +80537,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Webroot SecureAnywhere"
             }
           },
           "marketing_names": [
@@ -80580,6 +80613,10 @@ SUPPORT_CHARTS = {
               "certification": "platinum",
               "signature": 100279,
               "version": "12.2.1.191"
+            },
+            {
+              "signature": 100279,
+              "version": "14.0.0.389"
             }
           ],
           "labels": [],
@@ -80607,7 +80644,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Kaspersky Endpoint Security",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -80918,6 +80954,23 @@ SUPPORT_CHARTS = {
                     },
                     "name": "GetAntiphishingState"
                   },
+                  "102": {
+                    "id": 102,
+                    "meta_data": {
+                      "param_support": {
+                        "input": {
+                          "instance_id": {
+                            "_supported": false,
+                            "_optional": true
+                          }
+                        },
+                        "output": []
+                      },
+                      "admin_required": false,
+                      "notes": "Loading the kavd LaunchDaemon (when not loaded) needs root; unelevated callers get ACCESS_DENIED in that case only."
+                    },
+                    "name": "Run"
+                  },
                   "1022": {
                     "id": 1022,
                     "meta_data": {
@@ -80979,7 +81032,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Kaspersky Endpoint Security"
             }
           }
         },
@@ -81012,7 +81066,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Max Secure AntiVirus",
               "methods": {
                 "manageability": {
                   "1004": {
@@ -81020,7 +81073,8 @@ SUPPORT_CHARTS = {
                     "name": "GetLastScanTime"
                   }
                 }
-              }
+              },
+              "sig_name": "Max Secure AntiVirus"
             }
           }
         },
@@ -81057,7 +81111,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "MacBooster",
               "methods": {
                 "manageability": {
                   "100": {
@@ -81065,7 +81118,8 @@ SUPPORT_CHARTS = {
                     "name": "GetVersion"
                   }
                 }
-              }
+              },
+              "sig_name": "MacBooster"
             }
           }
         },
@@ -81107,8 +81161,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "MaxTotalSecurity",
-              "methods": {}
+              "methods": {},
+              "sig_name": "MaxTotalSecurity"
             }
           }
         },
@@ -81203,7 +81257,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Cisco Advanced Malware Protection for Endpoints",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -81231,7 +81284,8 @@ SUPPORT_CHARTS = {
                     "name": "GetScanState"
                   }
                 }
-              }
+              },
+              "sig_name": "Cisco Advanced Malware Protection for Endpoints"
             },
             "100327": {
               "signature": 100327,
@@ -81250,7 +81304,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Cisco Advanced Malware Protection for Endpoints 1.5+",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -81484,7 +81537,8 @@ SUPPORT_CHARTS = {
                     "name": "GetScanState"
                   }
                 }
-              }
+              },
+              "sig_name": "Cisco Advanced Malware Protection for Endpoints 1.5+"
             },
             "100393": {
               "signature": 100393,
@@ -81503,7 +81557,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Cisco Advanced Malware Protection for Endpoints 1.14+",
               "methods": {
                 "manageability": {
                   "100": {
@@ -81860,7 +81913,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Cisco Advanced Malware Protection for Endpoints 1.14+"
             }
           }
         },
@@ -81893,8 +81947,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "AntiVirus Thor",
-              "methods": {}
+              "methods": {},
+              "sig_name": "AntiVirus Thor"
             }
           }
         },
@@ -81948,8 +82002,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Endurance Antivirus",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Endurance Antivirus"
             }
           },
           "marketing_names": [
@@ -82314,7 +82368,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Sentinel Agent",
               "methods": {
                 "constant": {
                   "103": {
@@ -82632,7 +82685,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Sentinel Agent"
             }
           }
         },
@@ -82694,7 +82748,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Traps",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -82800,7 +82853,8 @@ SUPPORT_CHARTS = {
                     "name": "GetDefinitionState"
                   }
                 }
-              }
+              },
+              "sig_name": "Traps"
             }
           }
         },
@@ -82834,8 +82888,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Combo Cleaner: Antivirus and System Optimizer",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Combo Cleaner: Antivirus and System Optimizer"
             }
           }
         },
@@ -82883,7 +82937,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Carbon Black Defense",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -83034,7 +83087,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Carbon Black Defense"
             }
           }
         },
@@ -83415,7 +83469,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "CrowdStrike Falcon",
               "methods": {
                 "constant": {
                   "102": {
@@ -83744,7 +83797,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "CrowdStrike Falcon"
             }
           }
         },
@@ -83883,7 +83937,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Malwarebytes",
               "methods": {
                 "constant": {
                   "1000": {
@@ -83903,7 +83956,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Malwarebytes"
             },
             "100372": {
               "signature": 100372,
@@ -83922,7 +83976,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Malwarebytes 4+",
               "methods": {
                 "manageability": {
                   "100": {
@@ -84213,7 +84266,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Malwarebytes 4+"
             }
           }
         },
@@ -84258,7 +84312,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "G DATA Security Client",
               "methods": {
                 "constant": {
                   "103": {
@@ -84383,7 +84436,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "G DATA Security Client"
             }
           }
         },
@@ -84448,7 +84502,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "F-Secure Computer Protection for Mac",
               "methods": {
                 "manageability": {
                   "100": {
@@ -84691,7 +84744,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "F-Secure Computer Protection for Mac"
             }
           }
         },
@@ -84760,7 +84814,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Carbon Black Response",
               "methods": {
                 "manageability": {
                   "100": {
@@ -84978,7 +85031,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Carbon Black Response"
             }
           },
           "marketing_names": [
@@ -85015,8 +85069,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "CyberByte Antivirus",
-              "methods": {}
+              "methods": {},
+              "sig_name": "CyberByte Antivirus"
             }
           }
         },
@@ -85080,7 +85134,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Quick Heal Total Security",
               "methods": {
                 "manageability": {
                   "100": {
@@ -85391,7 +85444,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Quick Heal Total Security"
             }
           }
         },
@@ -85445,7 +85499,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "F-Secure Client Security for Mac",
               "methods": {
                 "manageability": {
                   "100": {
@@ -85688,7 +85741,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "F-Secure Client Security for Mac"
             }
           }
         },
@@ -85733,7 +85787,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ウイルスバスター for Mac",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -85854,7 +85907,8 @@ SUPPORT_CHARTS = {
                     "name": "Run"
                   }
                 }
-              }
+              },
+              "sig_name": "ウイルスバスター for Mac"
             }
           }
         },
@@ -85892,7 +85946,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "360 Skylar",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -86007,7 +86060,8 @@ SUPPORT_CHARTS = {
                     "name": "GetDefinitionState"
                   }
                 }
-              }
+              },
+              "sig_name": "360 Skylar"
             }
           }
         },
@@ -86110,7 +86164,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "McAfee Total Protection",
               "methods": {
                 "constant": {
                   "103": {
@@ -86401,7 +86454,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "McAfee Total Protection"
             }
           }
         },
@@ -86534,7 +86588,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "McAfee AntiVirus Plus",
               "methods": {
                 "constant": {
                   "103": {
@@ -86826,7 +86879,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "McAfee AntiVirus Plus"
             }
           }
         },
@@ -86959,7 +87013,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "McAfee LiveSafe™",
               "methods": {
                 "constant": {
                   "103": {
@@ -87267,7 +87320,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "McAfee LiveSafe™"
             }
           }
         },
@@ -87309,7 +87363,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Symantec Endpoint Protection Cloud",
               "methods": {
                 "constant": {
                   "1007": {
@@ -87571,7 +87624,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Symantec Endpoint Protection Cloud"
             }
           }
         },
@@ -87629,7 +87683,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Avast Business Antivirus",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -87827,7 +87880,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Avast Business Antivirus"
             }
           },
           "marketing_names": [
@@ -87873,7 +87927,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Mcafee Multi Access - Internet Security",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -88090,7 +88143,8 @@ SUPPORT_CHARTS = {
                     "name": "EnableRTP"
                   }
                 }
-              }
+              },
+              "sig_name": "Mcafee Multi Access - Internet Security"
             }
           }
         },
@@ -88182,7 +88236,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "FireEye Endpoint Agent",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -88338,7 +88391,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "FireEye Endpoint Agent"
             }
           }
         },
@@ -88372,7 +88426,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Antivirus Zap",
               "methods": {
                 "manageability": {
                   "102": {
@@ -88388,7 +88441,8 @@ SUPPORT_CHARTS = {
                     "name": "Run"
                   }
                 }
-              }
+              },
+              "sig_name": "Antivirus Zap"
             }
           }
         },
@@ -88430,7 +88484,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Seqrite Endpoint Security",
               "methods": {
                 "constant": {
                   "103": {
@@ -88720,7 +88773,8 @@ SUPPORT_CHARTS = {
                     "name": "EnableRTP"
                   }
                 }
-              }
+              },
+              "sig_name": "Seqrite Endpoint Security"
             }
           }
         },
@@ -88753,7 +88807,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Advanced Threat Protection",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -88826,7 +88879,8 @@ SUPPORT_CHARTS = {
                     "name": "GetDefinitionState"
                   }
                 }
-              }
+              },
+              "sig_name": "Advanced Threat Protection"
             }
           }
         },
@@ -88925,7 +88979,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Cybereason ActiveProbe",
               "methods": {
                 "constant": {
                   "103": {
@@ -89150,7 +89203,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "Cybereason ActiveProbe"
             }
           }
         },
@@ -89201,7 +89255,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Kaspersky Security Cloud",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -89542,7 +89595,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Kaspersky Security Cloud"
             }
           }
         },
@@ -89605,7 +89659,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Apex One (Mac) Security Agent",
               "methods": {
                 "constant": {
                   "103": {
@@ -89836,7 +89889,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "Apex One (Mac) Security Agent"
             }
           }
         },
@@ -90009,7 +90063,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Sophos Endpoint",
               "methods": {
                 "constant": {
                   "103": {
@@ -90282,7 +90335,8 @@ SUPPORT_CHARTS = {
                     "name": "Run"
                   }
                 }
-              }
+              },
+              "sig_name": "Sophos Endpoint"
             }
           }
         },
@@ -90376,7 +90430,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "FortiClient",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -90542,7 +90595,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "FortiClient"
             }
           }
         },
@@ -90680,7 +90734,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "CleanMyMac X",
               "methods": {
                 "constant": {
                   "103": {
@@ -90929,7 +90982,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "CleanMyMac X"
             }
           }
         },
@@ -90971,7 +91025,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "F-Secure Computer Protection and Rapid Detection & Response for Mac",
               "methods": {
                 "manageability": {
                   "100": {
@@ -91102,7 +91155,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "F-Secure Computer Protection and Rapid Detection & Response for Mac"
             }
           }
         },
@@ -91135,8 +91189,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Antivirus X-Out",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Antivirus X-Out"
             }
           }
         },
@@ -91413,7 +91467,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Microsoft Defender ATP",
               "methods": {
                 "constant": {
                   "103": {
@@ -91903,7 +91956,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Microsoft Defender ATP"
             }
           },
           "marketing_names": [
@@ -91951,7 +92005,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Total Defense Antivirus for Mac",
               "methods": {
                 "constant": {
                   "103": {
@@ -92140,7 +92193,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "Total Defense Antivirus for Mac"
             }
           }
         },
@@ -92173,7 +92227,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Avira Free Antivirus",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -92370,7 +92423,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "Avira Free Antivirus"
             }
           }
         },
@@ -92411,7 +92465,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Panda Adaptive Defense 360",
               "methods": {
                 "constant": {
                   "103": {
@@ -92579,7 +92632,8 @@ SUPPORT_CHARTS = {
                     "name": "GetDefinitionState"
                   }
                 }
-              }
+              },
+              "sig_name": "Panda Adaptive Defense 360"
             }
           },
           "marketing_names": [
@@ -92625,7 +92679,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Norton 360",
               "methods": {
                 "manageability": {
                   "100": {
@@ -92893,7 +92946,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "Norton 360"
             }
           }
         },
@@ -93050,7 +93104,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Cortex XDR",
               "methods": {
                 "constant": {
                   "103": {
@@ -93457,7 +93510,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Cortex XDR"
             }
           }
         },
@@ -93490,8 +93544,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "PC Matic",
-              "methods": {}
+              "methods": {},
+              "sig_name": "PC Matic"
             }
           }
         },
@@ -93544,7 +93598,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Endgame Sensor",
               "methods": {
                 "constant": {
                   "102": {
@@ -93750,7 +93803,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Endgame Sensor"
             }
           }
         },
@@ -93811,7 +93865,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Dr.Web for MacOS",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -93986,7 +94039,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Dr.Web for MacOS"
             }
           }
         },
@@ -94025,7 +94079,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Antivirus Sniper",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -94131,7 +94184,8 @@ SUPPORT_CHARTS = {
                     "name": "GetDefinitionState"
                   }
                 }
-              }
+              },
+              "sig_name": "Antivirus Sniper"
             }
           }
         },
@@ -94170,7 +94224,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "VIPRE Endpoint Security",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -94305,7 +94358,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "VIPRE Endpoint Security"
             }
           }
         },
@@ -94386,7 +94440,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Trend Micro Antivirus",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -94639,7 +94692,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Trend Micro Antivirus"
             }
           }
         },
@@ -94736,7 +94790,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Avira Free Security",
               "methods": {
                 "manageability": {
                   "101": {
@@ -94787,7 +94840,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Avira Free Security"
             }
           }
         },
@@ -94824,7 +94878,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Malwarebytes Endpoint Protection",
               "methods": {
                 "constant": {
                   "102": {
@@ -95021,7 +95074,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Malwarebytes Endpoint Protection"
             }
           }
         },
@@ -95101,7 +95155,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Jamf Protect",
               "methods": {
                 "constant": {
                   "101": {
@@ -95308,7 +95361,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Jamf Protect"
             }
           }
         },
@@ -95345,7 +95399,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Fortinet Endpoint Detection And Response",
               "methods": {
                 "manageability": {
                   "100": {
@@ -95546,7 +95599,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Fortinet Endpoint Detection And Response"
             }
           }
         },
@@ -95615,7 +95669,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Cybereason ActiveProbe Antimalware",
               "methods": {
                 "constant": {
                   "103": {
@@ -95791,7 +95844,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "Cybereason ActiveProbe Antimalware"
             }
           }
         },
@@ -95824,7 +95878,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "CynetEPS",
               "methods": {
                 "manageability": {
                   "100": {
@@ -96083,7 +96136,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "CynetEPS"
             }
           }
         },
@@ -96191,7 +96245,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Elastic Agent",
               "methods": {
                 "manageability": {
                   "100": {
@@ -96446,7 +96499,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Elastic Agent"
             }
           }
         },
@@ -96583,7 +96637,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Avast One",
               "methods": {
                 "constant": {
                   "103": {
@@ -96946,7 +96999,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Avast One"
             }
           }
         },
@@ -97519,7 +97573,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Xprotect",
               "methods": {
                 "constant": {
                   "102": {
@@ -97756,7 +97809,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Xprotect"
             }
           }
         },
@@ -97904,7 +97958,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "F-Secure SAFE",
               "methods": {
                 "constant": {
                   "103": {
@@ -98092,7 +98145,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "F-Secure SAFE"
             }
           },
           "marketing_names": [
@@ -98159,7 +98213,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Cisco Secure Endpoint",
               "methods": {
                 "constant": {
                   "103": {
@@ -98528,7 +98581,8 @@ SUPPORT_CHARTS = {
                     "name": "GetScanState"
                   }
                 }
-              }
+              },
+              "sig_name": "Cisco Secure Endpoint"
             }
           }
         },
@@ -98562,7 +98616,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ReaQta EDR",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -98744,7 +98797,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "ReaQta EDR"
             }
           }
         },
@@ -98792,7 +98846,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Cyber Eye Security Agent",
               "methods": {
                 "constant": {
                   "103": {
@@ -99022,7 +99075,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "Cyber Eye Security Agent"
             }
           }
         },
@@ -99096,7 +99150,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Carbon Black Cloud",
               "methods": {
                 "manageability": {
                   "100": {
@@ -99310,7 +99363,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Carbon Black Cloud"
             }
           }
         },
@@ -99388,7 +99442,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Trend Micro Deep Security Agent",
               "methods": {
                 "constant": {
                   "103": {
@@ -99669,7 +99722,8 @@ SUPPORT_CHARTS = {
                     "name": "GetAntiphishingState"
                   }
                 }
-              }
+              },
+              "sig_name": "Trend Micro Deep Security Agent"
             }
           }
         },
@@ -99720,7 +99774,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Kaspersky Plus",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -100091,7 +100144,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Kaspersky Plus"
             }
           },
           "marketing_names": [
@@ -100132,7 +100186,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "360 Total Security",
               "methods": {
                 "constant": {
                   "103": {
@@ -100211,7 +100264,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "360 Total Security"
             }
           }
         },
@@ -100260,7 +100314,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "iBoostUp",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -100523,7 +100576,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "iBoostUp"
             }
           }
         },
@@ -100592,7 +100646,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Trellix Endpoint Security for Mac",
               "methods": {
                 "constant": {
                   "103": {
@@ -101047,7 +101100,8 @@ SUPPORT_CHARTS = {
                     "name": "IsAuthentic"
                   }
                 }
-              }
+              },
+              "sig_name": "Trellix Endpoint Security for Mac"
             }
           }
         },
@@ -101080,7 +101134,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "COMODO Client - Security",
               "methods": {
                 "manageability": {
                   "100": {
@@ -101395,7 +101448,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "COMODO Client - Security"
             }
           }
         },
@@ -101428,8 +101482,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Carbon Black App Control Agent",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Carbon Black App Control Agent"
             }
           }
         },
@@ -101462,8 +101516,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "SpyHunter",
-              "methods": {}
+              "methods": {},
+              "sig_name": "SpyHunter"
             }
           }
         },
@@ -101528,7 +101582,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "WithSecure Elements EPP for Computers",
               "methods": {
                 "constant": {
                   "103": {
@@ -101729,7 +101782,8 @@ SUPPORT_CHARTS = {
                     "name": "Run"
                   }
                 }
-              }
+              },
+              "sig_name": "WithSecure Elements EPP for Computers"
             }
           },
           "marketing_names": [
@@ -101778,7 +101832,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Exosphere",
               "methods": {
                 "constant": {
                   "103": {
@@ -101945,7 +101998,8 @@ SUPPORT_CHARTS = {
                     "name": "GetLastScanTime"
                   }
                 }
-              }
+              },
+              "sig_name": "Exosphere"
             }
           }
         },
@@ -101983,7 +102037,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Qualys Endpoint Protection Platform",
               "methods": {
                 "constant": {
                   "103": {
@@ -102135,7 +102188,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "Qualys Endpoint Protection Platform"
             }
           }
         },
@@ -102178,7 +102232,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "WithSecure Client Security for Mac",
               "methods": {
                 "constant": {
                   "102": {
@@ -102367,7 +102420,8 @@ SUPPORT_CHARTS = {
                     "name": "GetDefinitionState"
                   }
                 }
-              }
+              },
+              "sig_name": "WithSecure Client Security for Mac"
             }
           }
         },
@@ -102520,7 +102574,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Norton",
               "methods": {
                 "constant": {
                   "103": {
@@ -102650,7 +102703,8 @@ SUPPORT_CHARTS = {
                     "name": "GetDefinitionState"
                   }
                 }
-              }
+              },
+              "sig_name": "Norton"
             }
           }
         },
@@ -102664,6 +102718,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100553,
               "version": "1.7.0.178"
+            },
+            {
+              "signature": 100553,
+              "version": "2.1.1.4171"
             }
           ],
           "labels": [],
@@ -102687,7 +102745,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ThreatDown Endpoint Agent",
               "methods": {
                 "constant": {
                   "102": {
@@ -102876,7 +102933,8 @@ SUPPORT_CHARTS = {
                     "name": "GetDefinitionState"
                   }
                 }
-              }
+              },
+              "sig_name": "ThreatDown Endpoint Agent"
             }
           }
         },
@@ -102915,7 +102973,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Datto EDR Agent",
               "methods": {
                 "constant": {
                   "102": {
@@ -103152,7 +103209,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Datto EDR Agent"
             }
           }
         },
@@ -103190,7 +103248,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Datto AV",
               "methods": {
                 "constant": {
                   "102": {
@@ -103427,7 +103484,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Datto AV"
             }
           }
         },
@@ -103465,7 +103523,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Seqrite Endpoint Protection",
               "methods": {
                 "constant": {
                   "103": {
@@ -103843,7 +103900,8 @@ SUPPORT_CHARTS = {
                     "name": "IsAuthentic"
                   }
                 }
-              }
+              },
+              "sig_name": "Seqrite Endpoint Protection"
             }
           }
         },
@@ -103881,7 +103939,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Rapid7 Insight Agent",
               "methods": {
                 "constant": {
                   "102": {
@@ -104096,7 +104153,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Rapid7 Insight Agent"
             }
           }
         },
@@ -104129,7 +104187,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "SnapAgent",
               "methods": {
                 "manageability": {
                   "100": {
@@ -104269,7 +104326,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "SnapAgent"
             }
           }
         },
@@ -104306,7 +104364,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "WatchGuard Endpoint Security Elite",
               "methods": {
                 "constant": {
                   "103": {
@@ -104436,7 +104493,8 @@ SUPPORT_CHARTS = {
                     "name": "GetDefinitionState"
                   }
                 }
-              }
+              },
+              "sig_name": "WatchGuard Endpoint Security Elite"
             }
           }
         },
@@ -104479,7 +104537,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Iru Agent",
               "methods": {
                 "constant": {
                   "103": {
@@ -104829,7 +104886,8 @@ SUPPORT_CHARTS = {
                     "name": "IsAuthentic"
                   }
                 }
-              }
+              },
+              "sig_name": "Iru Agent"
             }
           }
         },
@@ -104872,7 +104930,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "WatchGuard Endpoint Security 360",
               "methods": {
                 "constant": {
                   "103": {
@@ -105018,7 +105075,8 @@ SUPPORT_CHARTS = {
                     "name": "GetDefinitionState"
                   }
                 }
-              }
+              },
+              "sig_name": "WatchGuard Endpoint Security 360"
             }
           }
         },
@@ -105061,7 +105119,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "WatchGuard Endpoint Security Prime",
               "methods": {
                 "constant": {
                   "103": {
@@ -105207,7 +105264,8 @@ SUPPORT_CHARTS = {
                     "name": "GetDefinitionState"
                   }
                 }
-              }
+              },
+              "sig_name": "WatchGuard Endpoint Security Prime"
             }
           }
         },
@@ -105245,7 +105303,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "WatchGuard Endpoint Security Basic",
               "methods": {
                 "constant": {
                   "103": {
@@ -105449,7 +105506,8 @@ SUPPORT_CHARTS = {
                     "name": "IsAuthentic"
                   }
                 }
-              }
+              },
+              "sig_name": "WatchGuard Endpoint Security Basic"
             }
           }
         },
@@ -105490,7 +105548,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Endpoint Security Agent",
               "methods": {
                 "constant": {
                   "103": {
@@ -105863,7 +105920,8 @@ SUPPORT_CHARTS = {
                     "name": "IsAuthentic"
                   }
                 }
-              }
+              },
+              "sig_name": "Endpoint Security Agent"
             }
           }
         },
@@ -105900,7 +105958,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "TrendAI™ Security Agent",
               "methods": {
                 "constant": {
                   "103": {
@@ -106295,7 +106352,8 @@ SUPPORT_CHARTS = {
                     "name": "Run"
                   }
                 }
-              }
+              },
+              "sig_name": "TrendAI™ Security Agent"
             }
           }
         },
@@ -106329,7 +106387,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Sunbird",
               "methods": {
                 "constant": {
                   "103": {
@@ -106549,7 +106606,8 @@ SUPPORT_CHARTS = {
                     "name": "IsAuthentic"
                   }
                 }
-              }
+              },
+              "sig_name": "Sunbird"
             }
           }
         },
@@ -106589,7 +106647,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ThreatBook Agent",
               "methods": {
                 "constant": {
                   "103": {
@@ -106838,7 +106895,8 @@ SUPPORT_CHARTS = {
                     "name": "Run"
                   }
                 }
-              }
+              },
+              "sig_name": "ThreatBook Agent"
             }
           }
         },
@@ -106872,7 +106930,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Trellix EDRF",
               "methods": {
                 "constant": {
                   "103": {
@@ -107199,7 +107256,8 @@ SUPPORT_CHARTS = {
                     "name": "IsAuthentic"
                   }
                 }
-              }
+              },
+              "sig_name": "Trellix EDRF"
             }
           }
         },
@@ -107236,7 +107294,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "QI-ANXIN Tianqing",
               "methods": {
                 "constant": {
                   "103": {
@@ -107347,7 +107404,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "QI-ANXIN Tianqing"
             }
           }
         }
@@ -107860,7 +107918,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Google Chrome",
               "methods": {
                 "manageability": {
                   "100": {
@@ -108131,7 +108188,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Google Chrome"
             }
           }
         },
@@ -108388,7 +108446,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Opera",
               "methods": {
                 "manageability": {
                   "100": {
@@ -108548,7 +108605,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Opera"
             }
           }
         },
@@ -108585,7 +108643,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Maxthon",
               "methods": {
                 "manageability": {
                   "1011": {
@@ -108599,7 +108656,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Maxthon"
             }
           }
         },
@@ -108925,7 +108983,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Safari",
               "methods": {
                 "manageability": {
                   "100": {
@@ -109074,7 +109131,8 @@ SUPPORT_CHARTS = {
                     "name": "GetPlugins"
                   }
                 }
-              }
+              },
+              "sig_name": "Safari"
             }
           }
         },
@@ -109703,7 +109761,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Firefox",
               "methods": {
                 "manageability": {
                   "100": {
@@ -109886,7 +109943,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Firefox"
             }
           }
         },
@@ -109931,7 +109989,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "SeaMonkey",
               "methods": {
                 "manageability": {
                   "101": {
@@ -109974,7 +110031,8 @@ SUPPORT_CHARTS = {
                     "name": "GetAntiphishingState"
                   }
                 }
-              }
+              },
+              "sig_name": "SeaMonkey"
             }
           }
         },
@@ -110007,7 +110065,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Camino",
               "methods": {
                 "manageability": {
                   "1011": {
@@ -110015,7 +110072,8 @@ SUPPORT_CHARTS = {
                     "name": "IsDefaultBrowser"
                   }
                 }
-              }
+              },
+              "sig_name": "Camino"
             }
           }
         },
@@ -110048,7 +110106,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "iCab",
               "methods": {
                 "manageability": {
                   "1011": {
@@ -110056,7 +110113,8 @@ SUPPORT_CHARTS = {
                     "name": "IsDefaultBrowser"
                   }
                 }
-              }
+              },
+              "sig_name": "iCab"
             }
           }
         },
@@ -110089,7 +110147,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "NetSurf",
               "methods": {
                 "manageability": {
                   "100": {
@@ -110101,7 +110158,8 @@ SUPPORT_CHARTS = {
                     "name": "IsDefaultBrowser"
                   }
                 }
-              }
+              },
+              "sig_name": "NetSurf"
             }
           }
         },
@@ -110134,7 +110192,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Sleipnir",
               "methods": {
                 "manageability": {
                   "1011": {
@@ -110142,7 +110199,8 @@ SUPPORT_CHARTS = {
                     "name": "IsDefaultBrowser"
                   }
                 }
-              }
+              },
+              "sig_name": "Sleipnir"
             }
           }
         },
@@ -110175,7 +110233,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "OmniWeb",
               "methods": {
                 "manageability": {
                   "1011": {
@@ -110183,7 +110240,8 @@ SUPPORT_CHARTS = {
                     "name": "IsDefaultBrowser"
                   }
                 }
-              }
+              },
+              "sig_name": "OmniWeb"
             }
           }
         },
@@ -110216,8 +110274,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Shiira",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Shiira"
             }
           }
         },
@@ -110326,7 +110384,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Vivaldi",
               "methods": {
                 "manageability": {
                   "101": {
@@ -110398,7 +110455,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Vivaldi"
             }
           }
         },
@@ -110431,8 +110489,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Cốc Cốc",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Cốc Cốc"
             }
           }
         },
@@ -110465,8 +110523,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Torch",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Torch"
             }
           }
         },
@@ -110499,8 +110557,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Tor Browser",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Tor Browser"
             }
           }
         },
@@ -110533,7 +110591,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Stainless",
               "methods": {
                 "manageability": {
                   "1011": {
@@ -110541,7 +110598,8 @@ SUPPORT_CHARTS = {
                     "name": "IsDefaultBrowser"
                   }
                 }
-              }
+              },
+              "sig_name": "Stainless"
             }
           }
         },
@@ -110578,8 +110636,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Firefox Nightly",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Firefox Nightly"
             }
           }
         },
@@ -110616,7 +110674,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Firefox Developer Edition",
               "methods": {
                 "manageability": {
                   "100": {
@@ -110674,7 +110731,8 @@ SUPPORT_CHARTS = {
                     "name": "GetVersion"
                   }
                 }
-              }
+              },
+              "sig_name": "Firefox Developer Edition"
             }
           }
         },
@@ -110719,7 +110777,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Avast Secure Browser",
               "methods": {
                 "manageability": {
                   "1010": {
@@ -110740,7 +110797,8 @@ SUPPORT_CHARTS = {
                     "name": "GetAntiphishingState"
                   }
                 }
-              }
+              },
+              "sig_name": "Avast Secure Browser"
             }
           }
         },
@@ -111185,7 +111243,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Microsoft Edge",
               "methods": {
                 "manageability": {
                   "100": {
@@ -111352,7 +111409,8 @@ SUPPORT_CHARTS = {
                     "name": "GetPlugins"
                   }
                 }
-              }
+              },
+              "sig_name": "Microsoft Edge"
             }
           }
         },
@@ -111397,7 +111455,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Brave",
               "methods": {
                 "manageability": {
                   "100": {
@@ -111534,7 +111591,8 @@ SUPPORT_CHARTS = {
                     "name": "GetPlugins"
                   }
                 }
-              }
+              },
+              "sig_name": "Brave"
             }
           }
         },
@@ -111575,8 +111633,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "SeaMonkey (deprecated)",
-              "methods": {}
+              "methods": {},
+              "sig_name": "SeaMonkey (deprecated)"
             }
           }
         },
@@ -111617,7 +111675,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Browser Operator",
               "methods": {
                 "constant": {
                   "1025": {
@@ -111708,7 +111765,8 @@ SUPPORT_CHARTS = {
                     "name": "GetPlugins"
                   }
                 }
-              }
+              },
+              "sig_name": "Browser Operator"
             }
           }
         },
@@ -111745,8 +111803,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ChatGPT Atlas",
-              "methods": {}
+              "methods": {},
+              "sig_name": "ChatGPT Atlas"
             }
           }
         },
@@ -111783,7 +111841,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Dia",
               "methods": {
                 "manageability": {
                   "2000": {
@@ -111833,7 +111890,8 @@ SUPPORT_CHARTS = {
                     "name": "GetPlugins"
                   }
                 }
-              }
+              },
+              "sig_name": "Dia"
             }
           }
         },
@@ -111878,7 +111936,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Comet",
               "methods": {
                 "constant": {
                   "1025": {
@@ -112040,7 +112097,8 @@ SUPPORT_CHARTS = {
                     "name": "GetPlugins"
                   }
                 }
-              }
+              },
+              "sig_name": "Comet"
             }
           }
         }
@@ -112539,7 +112597,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Mac OS X Builtin Firewall",
               "methods": {
                 "constant": {
                   "102": {
@@ -112734,7 +112791,8 @@ SUPPORT_CHARTS = {
                     "name": "SetFirewallState"
                   }
                 }
-              }
+              },
+              "sig_name": "Mac OS X Builtin Firewall"
             }
           }
         },
@@ -112771,7 +112829,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "McAfee Security",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -112893,7 +112950,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "McAfee Security"
             }
           }
         },
@@ -112967,7 +113025,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ESET Cyber Security Pro",
               "methods": {
                 "manageability": {
                   "100": {
@@ -113291,7 +113348,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "ESET Cyber Security Pro"
             }
           }
         },
@@ -113372,7 +113430,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "F-Secure Anti-Virus for Mac",
               "methods": {
                 "constant": {
                   "103": {
@@ -113516,7 +113573,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "F-Secure Anti-Virus for Mac"
             }
           }
         },
@@ -113564,7 +113622,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "McAfee Endpoint Protection for Mac",
               "methods": {
                 "manageability": {
                   "100": {
@@ -113708,7 +113765,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "McAfee Endpoint Protection for Mac"
             }
           },
           "marketing_names": [
@@ -113764,7 +113822,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Norton Internet Security",
               "methods": {
                 "manageability": {
                   "100": {
@@ -113999,7 +114056,8 @@ SUPPORT_CHARTS = {
                     "name": "Scan"
                   }
                 }
-              }
+              },
+              "sig_name": "Norton Internet Security"
             }
           }
         },
@@ -114085,7 +114143,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "VirusBarrier",
               "methods": {
                 "constant": {
                   "103": {
@@ -114274,7 +114331,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "VirusBarrier"
             }
           }
         },
@@ -114313,7 +114371,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "NetBarrier",
               "methods": {
                 "manageability": {
                   "100": {
@@ -114335,7 +114392,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "NetBarrier"
             }
           }
         },
@@ -114436,7 +114494,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "McAfee Internet Security",
               "methods": {
                 "manageability": {
                   "100": {
@@ -114745,7 +114802,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "McAfee Internet Security"
             }
           }
         },
@@ -114787,7 +114845,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "McAfee All Access - Internet Security",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -115008,7 +115065,8 @@ SUPPORT_CHARTS = {
                     "name": "GetFirewallState"
                   }
                 }
-              }
+              },
+              "sig_name": "McAfee All Access - Internet Security"
             }
           },
           "marketing_names": [
@@ -115050,7 +115108,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Norton AntiVirus 12+",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -115231,7 +115288,8 @@ SUPPORT_CHARTS = {
                     "name": "Scan"
                   }
                 }
-              }
+              },
+              "sig_name": "Norton AntiVirus 12+"
             },
             "100357": {
               "signature": 100357,
@@ -115254,7 +115312,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Norton AntiVirus",
               "methods": {
                 "manageability": {
                   "100": {
@@ -115518,7 +115575,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Norton AntiVirus"
             }
           }
         },
@@ -115551,8 +115609,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "WaterRoof",
-              "methods": {}
+              "methods": {},
+              "sig_name": "WaterRoof"
             }
           }
         },
@@ -115585,7 +115643,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "IceFloor",
               "methods": {
                 "manageability": {
                   "1007": {
@@ -115635,7 +115692,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "IceFloor"
             }
           }
         },
@@ -115756,7 +115814,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Symantec Endpoint Protection",
               "methods": {
                 "constant": {
                   "1007": {
@@ -116098,7 +116155,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Symantec Endpoint Protection"
             }
           }
         },
@@ -116198,7 +116256,6 @@ SUPPORT_CHARTS = {
               },
               "whole_disk_encryption": true,
               "data_source": "Opswat",
-              "sig_name": "Check Point Endpoint Security",
               "methods": {
                 "manageability": {
                   "100": {
@@ -116565,7 +116622,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Check Point Endpoint Security"
             }
           }
         },
@@ -116642,7 +116700,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "McAfee Endpoint Security for Mac",
               "methods": {
                 "constant": {
                   "1003": {
@@ -116823,7 +116880,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "McAfee Endpoint Security for Mac"
             }
           }
         },
@@ -116960,7 +117018,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Little Snitch",
               "methods": {
                 "manageability": {
                   "100": {
@@ -117158,7 +117215,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Little Snitch"
             }
           }
         },
@@ -117191,7 +117249,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "DoorStop X",
               "methods": {
                 "manageability": {
                   "1007": {
@@ -117202,7 +117259,8 @@ SUPPORT_CHARTS = {
                     "name": "GetFirewallState"
                   }
                 }
-              }
+              },
+              "sig_name": "DoorStop X"
             }
           }
         },
@@ -117307,7 +117365,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Norton Security",
               "methods": {
                 "constant": {
                   "103": {
@@ -117524,7 +117581,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Norton Security"
             }
           }
         },
@@ -117595,6 +117653,10 @@ SUPPORT_CHARTS = {
               },
               "signature": 100256,
               "version": "10.0.2200.0"
+            },
+            {
+              "signature": 100256,
+              "version": "10.0.2800.0"
             }
           ],
           "labels": [],
@@ -117626,7 +117688,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ESET Endpoint Security",
               "methods": {
                 "constant": {
                   "103": {
@@ -118110,7 +118171,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "ESET Endpoint Security"
             }
           },
           "marketing_names": [
@@ -118154,7 +118216,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Flextivity",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -118239,7 +118300,8 @@ SUPPORT_CHARTS = {
                     "name": "GetFirewallState"
                   }
                 }
-              }
+              },
+              "sig_name": "Flextivity"
             }
           }
         },
@@ -118555,7 +118617,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Sentinel Agent",
               "methods": {
                 "constant": {
                   "103": {
@@ -118873,7 +118934,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Sentinel Agent"
             }
           }
         },
@@ -119186,7 +119248,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "CrowdStrike Falcon",
               "methods": {
                 "constant": {
                   "102": {
@@ -119515,7 +119576,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "CrowdStrike Falcon"
             }
           }
         },
@@ -119560,7 +119622,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "G DATA Security Client",
               "methods": {
                 "constant": {
                   "103": {
@@ -119685,7 +119746,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "G DATA Security Client"
             }
           }
         },
@@ -119746,7 +119808,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "F-Secure Computer Protection for Mac",
               "methods": {
                 "manageability": {
                   "100": {
@@ -119989,7 +120050,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "F-Secure Computer Protection for Mac"
             }
           }
         },
@@ -120042,7 +120104,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "F-Secure Client Security for Mac",
               "methods": {
                 "manageability": {
                   "100": {
@@ -120285,7 +120346,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "F-Secure Client Security for Mac"
             }
           }
         },
@@ -120374,7 +120436,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "McAfee Total Protection",
               "methods": {
                 "constant": {
                   "103": {
@@ -120665,7 +120726,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "McAfee Total Protection"
             }
           }
         },
@@ -120778,7 +120840,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "McAfee AntiVirus Plus",
               "methods": {
                 "constant": {
                   "103": {
@@ -121070,7 +121131,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "McAfee AntiVirus Plus"
             }
           }
         },
@@ -121183,7 +121245,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "McAfee LiveSafe™",
               "methods": {
                 "constant": {
                   "103": {
@@ -121491,7 +121552,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "McAfee LiveSafe™"
             }
           }
         },
@@ -121532,7 +121594,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Symantec Endpoint Protection Cloud",
               "methods": {
                 "constant": {
                   "1007": {
@@ -121794,7 +121855,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Symantec Endpoint Protection Cloud"
             }
           }
         },
@@ -121835,7 +121897,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Mcafee Multi Access - Internet Security",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -122052,7 +122113,8 @@ SUPPORT_CHARTS = {
                     "name": "EnableRTP"
                   }
                 }
-              }
+              },
+              "sig_name": "Mcafee Multi Access - Internet Security"
             }
           }
         },
@@ -122137,7 +122199,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "FortiClient",
               "methods": {
                 "manageability": {
                   "1000": {
@@ -122303,7 +122364,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "FortiClient"
             }
           }
         },
@@ -122344,7 +122406,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "F-Secure Computer Protection and Rapid Detection & Response for Mac",
               "methods": {
                 "manageability": {
                   "100": {
@@ -122475,7 +122536,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "F-Secure Computer Protection and Rapid Detection & Response for Mac"
             }
           }
         },
@@ -122516,7 +122578,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Norton 360",
               "methods": {
                 "manageability": {
                   "100": {
@@ -122784,7 +122845,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "Norton 360"
             }
           }
         },
@@ -122917,7 +122979,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Cortex XDR",
               "methods": {
                 "constant": {
                   "103": {
@@ -123324,7 +123385,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Cortex XDR"
             }
           }
         },
@@ -123469,7 +123531,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "F-Secure SAFE",
               "methods": {
                 "constant": {
                   "103": {
@@ -123657,7 +123718,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "F-Secure SAFE"
             }
           },
           "marketing_names": [
@@ -123951,7 +124013,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Packet Filter",
               "methods": {
                 "constant": {
                   "101": {
@@ -124208,7 +124269,8 @@ SUPPORT_CHARTS = {
                     "name": "GetComponents"
                   }
                 }
-              }
+              },
+              "sig_name": "Packet Filter"
             }
           }
         },
@@ -124277,7 +124339,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Trellix Endpoint Security for Mac",
               "methods": {
                 "constant": {
                   "103": {
@@ -124732,7 +124793,8 @@ SUPPORT_CHARTS = {
                     "name": "IsAuthentic"
                   }
                 }
-              }
+              },
+              "sig_name": "Trellix Endpoint Security for Mac"
             }
           }
         },
@@ -124793,7 +124855,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "WithSecure Elements EPP for Computers",
               "methods": {
                 "constant": {
                   "103": {
@@ -124994,7 +125055,8 @@ SUPPORT_CHARTS = {
                     "name": "Run"
                   }
                 }
-              }
+              },
+              "sig_name": "WithSecure Elements EPP for Computers"
             }
           },
           "marketing_names": [
@@ -125149,7 +125211,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Norton",
               "methods": {
                 "constant": {
                   "103": {
@@ -125279,7 +125340,8 @@ SUPPORT_CHARTS = {
                     "name": "GetDefinitionState"
                   }
                 }
-              }
+              },
+              "sig_name": "Norton"
             }
           }
         },
@@ -125320,7 +125382,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Endpoint Security Agent",
               "methods": {
                 "constant": {
                   "103": {
@@ -125693,7 +125754,8 @@ SUPPORT_CHARTS = {
                     "name": "IsAuthentic"
                   }
                 }
-              }
+              },
+              "sig_name": "Endpoint Security Agent"
             }
           }
         },
@@ -125730,7 +125792,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "QI-ANXIN Tianqing",
               "methods": {
                 "constant": {
                   "103": {
@@ -125841,7 +125902,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "QI-ANXIN Tianqing"
             }
           }
         }
@@ -125897,7 +125959,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Skype",
               "methods": {
                 "manageability": {
                   "100": {
@@ -126004,7 +126065,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Skype"
             }
           }
         },
@@ -126041,8 +126103,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Viber",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Viber"
             }
           }
         },
@@ -126079,8 +126141,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Yahoo! Messenger",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Yahoo! Messenger"
             }
           }
         },
@@ -126141,7 +126203,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Messages",
               "methods": {
                 "manageability": {
                   "100": {
@@ -126248,7 +126309,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Messages"
             }
           }
         },
@@ -126285,8 +126347,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "AIM for Mac",
-              "methods": {}
+              "methods": {},
+              "sig_name": "AIM for Mac"
             }
           }
         },
@@ -126323,8 +126385,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "emesene",
-              "methods": {}
+              "methods": {},
+              "sig_name": "emesene"
             }
           }
         },
@@ -126361,8 +126423,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ICQ",
-              "methods": {}
+              "methods": {},
+              "sig_name": "ICQ"
             }
           }
         },
@@ -126395,8 +126457,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "LiveChat",
-              "methods": {}
+              "methods": {},
+              "sig_name": "LiveChat"
             }
           }
         },
@@ -126429,8 +126491,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Piip",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Piip"
             }
           }
         },
@@ -126463,8 +126525,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "QQ",
-              "methods": {}
+              "methods": {},
+              "sig_name": "QQ"
             }
           }
         },
@@ -126501,8 +126563,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "HipChat",
-              "methods": {}
+              "methods": {},
+              "sig_name": "HipChat"
             }
           }
         },
@@ -126539,8 +126601,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Yugma",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Yugma"
             }
           }
         },
@@ -126577,8 +126639,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Brosix",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Brosix"
             }
           }
         },
@@ -126619,7 +126681,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Zalo",
               "methods": {
                 "manageability": {
                   "100": {
@@ -126720,7 +126781,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Zalo"
             }
           }
         },
@@ -127085,7 +127147,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Slack",
               "methods": {
                 "manageability": {
                   "102": {
@@ -127123,7 +127184,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Slack"
             }
           }
         },
@@ -127156,8 +127218,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Bleep",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Bleep"
             }
           }
         },
@@ -127194,8 +127256,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Palringo",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Palringo"
             }
           }
         },
@@ -127228,8 +127290,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Softros LAN Messenger",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Softros LAN Messenger"
             }
           }
         },
@@ -127266,8 +127328,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "IM+",
-              "methods": {}
+              "methods": {},
+              "sig_name": "IM+"
             }
           }
         },
@@ -127300,8 +127362,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "OMessenger",
-              "methods": {}
+              "methods": {},
+              "sig_name": "OMessenger"
             }
           }
         },
@@ -127334,8 +127396,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Colloquy",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Colloquy"
             }
           }
         },
@@ -127376,8 +127438,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "SolarSeek",
-              "methods": {}
+              "methods": {},
+              "sig_name": "SolarSeek"
             }
           }
         },
@@ -127410,8 +127472,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ISL Pronto",
-              "methods": {}
+              "methods": {},
+              "sig_name": "ISL Pronto"
             }
           }
         },
@@ -127452,8 +127514,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Trillian",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Trillian"
             }
           }
         },
@@ -127490,7 +127552,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "CD Messenger",
               "methods": {
                 "manageability": {
                   "100": {
@@ -127502,7 +127563,8 @@ SUPPORT_CHARTS = {
                     "name": "GetRunningState"
                   }
                 }
-              }
+              },
+              "sig_name": "CD Messenger"
             }
           }
         },
@@ -127535,8 +127597,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "AOL Desktop for Mac",
-              "methods": {}
+              "methods": {},
+              "sig_name": "AOL Desktop for Mac"
             }
           }
         },
@@ -127569,8 +127631,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Sky Mac",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Sky Mac"
             }
           }
         },
@@ -127607,7 +127669,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Cisco Jabber",
               "methods": {
                 "manageability": {
                   "100": {
@@ -127657,7 +127718,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Cisco Jabber"
             }
           }
         },
@@ -127694,8 +127756,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Output Messenger",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Output Messenger"
             }
           }
         },
@@ -127728,8 +127790,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "iCall",
-              "methods": {}
+              "methods": {},
+              "sig_name": "iCall"
             }
           }
         },
@@ -127762,8 +127824,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Live2Support",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Live2Support"
             }
           }
         },
@@ -127796,8 +127858,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Fat Chat",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Fat Chat"
             }
           }
         },
@@ -127840,8 +127902,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "aMule",
-              "methods": {}
+              "methods": {},
+              "sig_name": "aMule"
             }
           }
         },
@@ -127878,8 +127940,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Facebook Messenger 4 Mac",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Facebook Messenger 4 Mac"
             }
           }
         },
@@ -128094,7 +128156,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Zoom",
               "methods": {
                 "manageability": {
                   "100": {
@@ -128152,7 +128213,8 @@ SUPPORT_CHARTS = {
                     "name": "GetVersion"
                   }
                 }
-              }
+              },
+              "sig_name": "Zoom"
             }
           }
         },
@@ -128193,7 +128255,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Cisco Webex Meetings",
               "methods": {
                 "manageability": {
                   "100": {
@@ -128284,7 +128345,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Cisco Webex Meetings"
             }
           }
         },
@@ -128536,7 +128598,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Webex",
               "methods": {
                 "manageability": {
                   "100": {
@@ -128663,7 +128724,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Webex"
             }
           }
         },
@@ -128815,7 +128877,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Microsoft Teams",
               "methods": {
                 "manageability": {
                   "100": {
@@ -128911,7 +128972,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Microsoft Teams"
             },
             "100513": {
               "signature": 100513,
@@ -128938,7 +129000,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Microsoft Teams (work or school)",
               "methods": {
                 "manageability": {
                   "100": {
@@ -129035,7 +129096,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Microsoft Teams (work or school)"
             }
           }
         },
@@ -129072,7 +129134,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Tweetbot",
               "methods": {
                 "manageability": {
                   "101": {
@@ -129105,7 +129166,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Tweetbot"
             }
           }
         },
@@ -129142,7 +129204,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "8x8 Work",
               "methods": {
                 "manageability": {
                   "101": {
@@ -129175,7 +129236,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "8x8 Work"
             }
           }
         },
@@ -129224,7 +129286,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "WhatsApp",
               "methods": {
                 "manageability": {
                   "102": {
@@ -129257,7 +129318,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "WhatsApp"
             }
           }
         },
@@ -129294,8 +129356,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "BlueJeans",
-              "methods": {}
+              "methods": {},
+              "sig_name": "BlueJeans"
             }
           }
         },
@@ -129332,8 +129394,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Amazon Chime",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Amazon Chime"
             }
           }
         },
@@ -129374,7 +129436,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Messenger",
               "methods": {
                 "manageability": {
                   "100": {
@@ -129496,7 +129557,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Messenger"
             }
           }
         },
@@ -129541,7 +129603,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Telegram",
               "methods": {
                 "manageability": {
                   "101": {
@@ -129627,7 +129688,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Telegram"
             }
           }
         },
@@ -129664,8 +129726,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "RingCentral",
-              "methods": {}
+              "methods": {},
+              "sig_name": "RingCentral"
             }
           }
         },
@@ -129698,8 +129760,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Signal",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Signal"
             }
           }
         },
@@ -129736,8 +129798,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "FaceTime",
-              "methods": {}
+              "methods": {},
+              "sig_name": "FaceTime"
             }
           }
         },
@@ -129774,8 +129836,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Discord",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Discord"
             }
           }
         }
@@ -129819,8 +129881,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "SpiderOak",
-              "methods": {}
+              "methods": {},
+              "sig_name": "SpiderOak"
             }
           }
         },
@@ -129861,7 +129923,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Backblaze Online Backup",
               "methods": {
                 "manageability": {
                   "1008": {
@@ -129869,7 +129930,8 @@ SUPPORT_CHARTS = {
                     "name": "GetBackupState"
                   }
                 }
-              }
+              },
+              "sig_name": "Backblaze Online Backup"
             }
           }
         },
@@ -129920,7 +129982,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Box Sync",
               "methods": {
                 "manageability": {
                   "100": {
@@ -130098,7 +130159,8 @@ SUPPORT_CHARTS = {
                     "name": "GetInstallationDirectories"
                   }
                 }
-              }
+              },
+              "sig_name": "Box Sync"
             }
           }
         },
@@ -130475,7 +130537,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Dropbox",
               "methods": {
                 "manageability": {
                   "100": {
@@ -130639,7 +130700,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Dropbox"
             }
           }
         },
@@ -130682,7 +130744,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "CrashPlan",
               "methods": {
                 "manageability": {
                   "1008": {
@@ -130759,7 +130820,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "CrashPlan"
             }
           }
         },
@@ -130880,7 +130942,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Google Drive",
               "methods": {
                 "manageability": {
                   "1008": {
@@ -130975,7 +131036,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Google Drive"
             }
           }
         },
@@ -131300,7 +131362,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "iCloud",
               "methods": {
                 "manageability": {
                   "100": {
@@ -131316,7 +131377,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "iCloud"
             },
             "100424": {
               "signature": 100424,
@@ -131335,7 +131397,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "iCloud",
               "methods": {
                 "constant": {
                   "102": {
@@ -131575,7 +131636,8 @@ SUPPORT_CHARTS = {
                     "name": "IsAuthentic"
                   }
                 }
-              }
+              },
+              "sig_name": "iCloud"
             }
           }
         },
@@ -131608,8 +131670,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Bitcasa Drive",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Bitcasa Drive"
             }
           }
         },
@@ -131642,8 +131704,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "CloudMe Sync",
-              "methods": {}
+              "methods": {},
+              "sig_name": "CloudMe Sync"
             }
           }
         },
@@ -131676,8 +131738,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Egnyte Desktop Sync",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Egnyte Desktop Sync"
             }
           }
         },
@@ -131714,8 +131776,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "BitTorrent Sync",
-              "methods": {}
+              "methods": {},
+              "sig_name": "BitTorrent Sync"
             }
           }
         },
@@ -131748,8 +131810,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Dump Truck",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Dump Truck"
             }
           }
         },
@@ -131782,8 +131844,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Wuala",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Wuala"
             }
           }
         },
@@ -131816,8 +131878,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Google Photos Backup",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Google Photos Backup"
             }
           }
         },
@@ -131850,8 +131912,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "kiteworks",
-              "methods": {}
+              "methods": {},
+              "sig_name": "kiteworks"
             }
           }
         },
@@ -131884,8 +131946,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Copy",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Copy"
             }
           }
         },
@@ -132134,6 +132196,10 @@ SUPPORT_CHARTS = {
             {
               "signature": 100159,
               "version": "26.218.1108.0006"
+            },
+            {
+              "signature": 100159,
+              "version": "26.228.1122.0003"
             }
           ],
           "labels": [],
@@ -132161,7 +132227,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "OneDrive",
               "methods": {
                 "manageability": {
                   "100": {
@@ -132395,7 +132460,8 @@ SUPPORT_CHARTS = {
                     "name": "GetPlugins"
                   }
                 }
-              }
+              },
+              "sig_name": "OneDrive"
             }
           }
         },
@@ -132432,8 +132498,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "MozyHome",
-              "methods": {}
+              "methods": {},
+              "sig_name": "MozyHome"
             }
           }
         },
@@ -132494,7 +132560,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "IDrive",
               "methods": {
                 "manageability": {
                   "1008": {
@@ -132611,7 +132676,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "IDrive"
             }
           }
         },
@@ -132648,8 +132714,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "CloudBacko Home",
-              "methods": {}
+              "methods": {},
+              "sig_name": "CloudBacko Home"
             }
           }
         },
@@ -132682,8 +132748,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Verizon Cloud",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Verizon Cloud"
             }
           }
         },
@@ -132722,7 +132788,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Tonido",
               "methods": {
                 "manageability": {
                   "1008": {
@@ -132736,7 +132801,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "Tonido"
             }
           }
         },
@@ -132773,7 +132839,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "MEGAsync",
               "methods": {
                 "manageability": {
                   "100": {
@@ -132847,7 +132912,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "MEGAsync"
             }
           }
         },
@@ -132884,8 +132950,8 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Box Drive",
-              "methods": {}
+              "methods": {},
+              "sig_name": "Box Drive"
             }
           }
         },
@@ -132926,7 +132992,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "ownCloud client",
               "methods": {
                 "removal": {
                   "40000": {
@@ -132934,7 +132999,8 @@ SUPPORT_CHARTS = {
                     "name": "Uninstall"
                   }
                 }
-              }
+              },
+              "sig_name": "ownCloud client"
             }
           }
         },
@@ -132971,7 +133037,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Nextcloud Desktop Client",
               "methods": {
                 "manageability": {
                   "100": {
@@ -133100,7 +133165,8 @@ SUPPORT_CHARTS = {
                     "name": "GetBackupState"
                   }
                 }
-              }
+              },
+              "sig_name": "Nextcloud Desktop Client"
             }
           }
         },
@@ -133137,7 +133203,6 @@ SUPPORT_CHARTS = {
                 }
               },
               "data_source": "Opswat",
-              "sig_name": "Druva inSync",
               "methods": {
                 "constant": {
                   "103": {
@@ -133146,7 +133211,8 @@ SUPPORT_CHARTS = {
                     "name": "TerminateProcesses"
                   }
                 }
-              }
+              },
+              "sig_name": "Druva inSync"
             }
           }
         }
@@ -133154,6 +133220,6 @@ SUPPORT_CHARTS = {
       "name": "CLOUD_STORAGE"
     }
   },
-  "timestamp": "1797583078",
+  "timestamp": "1798517807",
   "support_chart_type": "CATEGORY"
 }
